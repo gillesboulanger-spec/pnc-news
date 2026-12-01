@@ -1,0 +1,1104 @@
+{
+  "date": "2026-12-01",
+  "count": 57,
+  "stories": [
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "15 Victorian inventions still used everyday - and number 2 might surprise you",
+      "source": "express.co.uk",
+      "language": "English",
+      "seen": "2026-11-30T11:30:00+00:00",
+      "url": "https://www.express.co.uk/news/weird/2270390/victorian-inventions-brits-didnt-realise",
+      "all_sources": [
+        {
+          "outlet": "express.co.uk",
+          "url": "https://www.express.co.uk/news/weird/2270390/victorian-inventions-brits-didnt-realise",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "After Losing Her Sister to Suicide, This Adivasi Woman Is Bringing Mental Health Support to 3 Lakh Villagers",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-11-30T08:00:37+05:30",
+      "url": "https://thebetterindia.com/health-care/sumitra-gagrai-ekjut-mental-health-support-jharkhand-12851968",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/health-care/sumitra-gagrai-ekjut-mental-health-support-jharkhand-12851968",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Ancient skulls challenge decades of thinking about human evolution",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-11-30T20:32:12-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Andy Burnham told stick to being PM as he attempts to fill jacket potato",
+      "source": "stratford-herald.com",
+      "language": "English",
+      "seen": "2026-11-30T21:45:00+00:00",
+      "url": "https://www.stratford-herald.com/national/andy-burnham-told-stick-to-being-pm-as-he-attempts-to-fill-jacket-potato-174961/",
+      "all_sources": [
+        {
+          "outlet": "stratford-herald.com",
+          "url": "https://www.stratford-herald.com/national/andy-burnham-told-stick-to-being-pm-as-he-attempts-to-fill-jacket-potato-174961/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "New Zealand",
+      "title": "Balance of power: why Qiulae Wong golden opportunity also carries real risk - 01 - Dec - 2026",
+      "source": "home.nzcity.co.nz",
+      "language": "English",
+      "seen": "2026-11-30T21:45:00+00:00",
+      "url": "https://home.nzcity.co.nz/news/article.aspx?id=459015",
+      "all_sources": [
+        {
+          "outlet": "home.nzcity.co.nz",
+          "url": "https://home.nzcity.co.nz/news/article.aspx?id=459015",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Canada",
+      "title": "Calgary puppeteer collective wins prestigious $100K Siminovitch theatre prize",
+      "source": "kelownadailycourier.ca",
+      "language": "English",
+      "seen": "2026-12-01T04:30:00+00:00",
+      "url": "https://www.kelownadailycourier.ca/entertainment/national_entertainment/article_59d494ed-03f7-5699-af32-860d69143b6c.html",
+      "all_sources": [
+        {
+          "outlet": "kelownadailycourier.ca",
+          "url": "https://www.kelownadailycourier.ca/entertainment/national_entertainment/article_59d494ed-03f7-5699-af32-860d69143b6c.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Chalk streams set to be restored as part of project",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-12-01T06:22:38+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo?at_medium=RSS&at_campaign=rss",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Chile’s Darwin’s rheas make a comeback through a women-led rewilding effort",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-01T08:41:24+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/chiles-darwins-rheas-make-a-comeback-through-a-women-led-rewilding-effort/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/chiles-darwins-rheas-make-a-comeback-through-a-women-led-rewilding-effort/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Cop31 was a failure, and a disaster for us in the global south. Britain can put things right | Mohamed Adow",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-01T08:00:17+00:00",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/01/cop-31-failure-andy-burnham-ed-miliband-labour-climate-crisis",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/cop-31-failure-andy-burnham-ed-miliband-labour-climate-crisis",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Dine with a Doc features dementia caregiver support at holiday luncheon",
+      "source": "suncommercial.com",
+      "language": "English",
+      "seen": "2026-12-01T02:30:00+00:00",
+      "url": "https://www.suncommercial.com/news/article_cc84561d-4e95-526b-9728-cfb907dfbb17.html",
+      "all_sources": [
+        {
+          "outlet": "suncommercial.com",
+          "url": "https://www.suncommercial.com/news/article_cc84561d-4e95-526b-9728-cfb907dfbb17.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Elton, Floyd, Jackson and more",
+      "source": "q1075.com",
+      "language": "English",
+      "seen": "2026-12-01T00:30:00+00:00",
+      "url": "https://q1075.com/this-day-in-top-40-history-november-30/",
+      "all_sources": [
+        {
+          "outlet": "q1075.com",
+          "url": "https://q1075.com/this-day-in-top-40-history-november-30/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Australia",
+      "title": "En Vogue Return To Australia For First February Gardens Show - Noise11 Music News",
+      "source": "noise11.com",
+      "language": "English",
+      "seen": "2026-12-01T02:30:00+00:00",
+      "url": "https://www.noise11.com/news/en-vogue-melbourne-gardens-2027-20261201",
+      "all_sources": [
+        {
+          "outlet": "noise11.com",
+          "url": "https://www.noise11.com/news/en-vogue-melbourne-gardens-2027-20261201",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Canada",
+      "title": "Familiar Chemainus scenes bring new life to long term care facility",
+      "source": "cowichanvalleycitizen.com",
+      "language": "English",
+      "seen": "2026-11-30T22:30:00+00:00",
+      "url": "https://cowichanvalleycitizen.com/2026/11/30/familiar-chemainus-scenes-bring-new-life-to-long-term-care-facility/",
+      "all_sources": [
+        {
+          "outlet": "cowichanvalleycitizen.com",
+          "url": "https://cowichanvalleycitizen.com/2026/11/30/familiar-chemainus-scenes-bring-new-life-to-long-term-care-facility/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Five new frogs just dropped in the Indian Himalayas. And one of them eats snails whole",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-11-30T05:55:20+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/11/five-new-frogs-just-dropped-in-the-indian-himalayas-and-one-of-them-eats-snails-whole/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/11/five-new-frogs-just-dropped-in-the-indian-himalayas-and-one-of-them-eats-snails-whole/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "From Typecast to Award-Winning Actress | Lijomol Jose",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-11-30T21:00:25+05:30",
+      "url": "https://thebetterindia.com/videos/film/from-typecast-to-award-winning-actress-lijomol-jose-12854581",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/videos/film/from-typecast-to-award-winning-actress-lijomol-jose-12854581",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "From life on Nairobi streets, a Kenyan DJ wows crowds with his wooden deck | Entertainment",
+      "source": "miamitimesonline.com",
+      "language": "English",
+      "seen": "2026-11-30T21:30:00+00:00",
+      "url": "https://www.miamitimesonline.com/lifestyles/entertainment/from-life-on-nairobi-s-streets-a-kenyan-dj-wows-crowds-with-his-wooden-deck/article_f077f659-43c1-4553-a58c-961f3cf7ce64.html",
+      "all_sources": [
+        {
+          "outlet": "miamitimesonline.com",
+          "url": "https://www.miamitimesonline.com/lifestyles/entertainment/from-life-on-nairobi-s-streets-a-kenyan-dj-wows-crowds-with-his-wooden-deck/article_f077f659-43c1-4553-a58c-961f3cf7ce64.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "He Played 52 Characters Alone! 2,000+ Shows Later...",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-11-30T13:18:14+05:30",
+      "url": "https://thebetterindia.com/videos/performing-arts/he-played-52-characters-alone-2000-shows-later-12853777",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/videos/performing-arts/he-played-52-characters-alone-2000-shows-later-12853777",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Hidden bat diversity in the tropical Americas points to overlooked conservation risks",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-11-30T21:57:19+00:00",
+      "url": "https://news.mongabay.com/2026/11/hidden-bat-diversity-in-the-tropical-americas-points-to-overlooked-conservation-risks/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/11/hidden-bat-diversity-in-the-tropical-americas-points-to-overlooked-conservation-risks/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Hop - on Demonstrates Advanced AI Media Infrastructure Through News. Digitalage. com as Global Media Economy Projected to Reach $4. 2 Trillion",
+      "source": "pittsburghstar.com",
+      "language": "English",
+      "seen": "2026-11-30T21:45:00+00:00",
+      "url": "http://www.pittsburghstar.com/news/279475803/hop-on-demonstrates-advanced-ai-media-infrastructure-through-news-digitalagecom-as-global-media-economy-projected-to-reach-42-trillion",
+      "all_sources": [
+        {
+          "outlet": "pittsburghstar.com",
+          "url": "http://www.pittsburghstar.com/news/279475803/hop-on-demonstrates-advanced-ai-media-infrastructure-through-news-digitalagecom-as-global-media-economy-projected-to-reach-42-trillion",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "How a brain care test can help reduce occurrences of dementia",
+      "source": "wfdd.org",
+      "language": "English",
+      "seen": "2026-11-30T21:45:00+00:00",
+      "url": "https://www.wfdd.org/health-safety/2026-11-30/how-a-brain-care-test-can-help-reduce-occurrences-of-dementia",
+      "all_sources": [
+        {
+          "outlet": "wfdd.org",
+          "url": "https://www.wfdd.org/health-safety/2026-11-30/how-a-brain-care-test-can-help-reduce-occurrences-of-dementia",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "In Myanmar’s Kachin state, local red panda conservation faces trials and tribulations",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-11-30T06:00:01+00:00",
+      "url": "https://news.mongabay.com/2026/11/in-myanmars-kachin-state-local-red-panda-conservation-faces-trials-and-tribulations/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/11/in-myanmars-kachin-state-local-red-panda-conservation-faces-trials-and-tribulations/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Indigenous nonprofit uses ‘cultural burning’ and aviation to restore Australian desert land",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-01T03:47:18+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Inventor Resources - Wired PR News",
+      "source": "wiredprnews.com",
+      "language": "English",
+      "seen": "2026-12-01T00:30:00+00:00",
+      "url": "https://www.wiredprnews.com/category/inventor-resources/",
+      "all_sources": [
+        {
+          "outlet": "wiredprnews.com",
+          "url": "https://www.wiredprnews.com/category/inventor-resources/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Is Rs 1.24 Lakh a Fair Salary for an MP?",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-01T14:53:16+05:30",
+      "url": "https://thebetterindia.com/governance/mp-salary-parliament-monthly-pay-delimitation-bill-india-12856221",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/governance/mp-salary-parliament-monthly-pay-delimitation-bill-india-12856221",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Australia",
+      "title": "Jomon Vincent takes nine wickets for South Dubbo Hornets | Daily Liberal",
+      "source": "dailyliberal.com.au",
+      "language": "English",
+      "seen": "2026-11-30T21:45:00+00:00",
+      "url": "https://www.dailyliberal.com.au/story/9400302/jomon-vincent-takes-nine-wickets-for-south-dubbo-hornets/",
+      "all_sources": [
+        {
+          "outlet": "dailyliberal.com.au",
+          "url": "https://www.dailyliberal.com.au/story/9400302/jomon-vincent-takes-nine-wickets-for-south-dubbo-hornets/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Kerala’s ‘Work From Forest’ Plan Sounds Tempting. We Asked 3 Experts What It Could Mean for Wildlife",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-01T09:23:37+05:30",
+      "url": "https://thebetterindia.com/wildlife/kerala-work-from-forest-initiative-wildlife-conservation-12854345",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/wildlife/kerala-work-from-forest-initiative-wildlife-conservation-12854345",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Lear’s macaw recovery may be stalling after two decades of growth in Brazil",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-11-30T09:27:43+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/11/lears-macaw-recovery-may-be-stalling-after-two-decades-of-growth-in-brazil/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/11/lears-macaw-recovery-may-be-stalling-after-two-decades-of-growth-in-brazil/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Liberia lost billions in past mining revenues. Will the next boom benefit local communities? (commentary)",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-11-30T21:49:56+00:00",
+      "url": "https://news.mongabay.com/2026/11/liberia-lost-billions-in-past-mining-revenues-will-the-next-boom-benefit-local-communities-commentary/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/11/liberia-lost-billions-in-past-mining-revenues-will-the-next-boom-benefit-local-communities-commentary/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "same article in 4 outlets (one source) - needs a second source",
+      "outlets": 4,
+      "country": "United States",
+      "title": "Miranda Lambert Says Ella Langley Is the Next Country Legend",
+      "source": "bigcountry969.com",
+      "language": "English",
+      "seen": "2026-11-30T21:45:00+00:00",
+      "url": "https://bigcountry969.com/ixp/204/p/miranda-lambert-ella-langley-country-music-legend/",
+      "all_sources": [
+        {
+          "outlet": "bigcountry969.com",
+          "url": "https://bigcountry969.com/ixp/204/p/miranda-lambert-ella-langley-country-music-legend/",
+          "kind": "news"
+        },
+        {
+          "outlet": "wyrk.com",
+          "url": "https://wyrk.com/ixp/204/p/miranda-lambert-ella-langley-country-music-legend/",
+          "kind": "news"
+        },
+        {
+          "outlet": "lonestar995fm.com",
+          "url": "https://lonestar995fm.com/ixp/204/p/miranda-lambert-ella-langley-country-music-legend/",
+          "kind": "news"
+        },
+        {
+          "outlet": "wgna.com",
+          "url": "https://wgna.com/ixp/204/p/miranda-lambert-ella-langley-country-music-legend/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
+      "source": "Global Voices",
+      "language": "English",
+      "seen": "2026-11-30T07:46:06+00:00",
+      "url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
+      "all_sources": [
+        {
+          "outlet": "Global Voices",
+          "url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "New-to-science deep-sea shark species found in Indian Ocean",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-11-30T11:15:08+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/11/new-to-science-deep-sea-shark-species-found-in-indian-ocean/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/11/new-to-science-deep-sea-shark-species-found-in-indian-ocean/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-11-30T19:06:49-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Railway Station Turns Train Wind Into Power!",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-01T10:05:19+05:30",
+      "url": "https://thebetterindia.com/videos/railway-station-turns-train-wind-into-power-12855409",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/videos/railway-station-turns-train-wind-into-power-12855409",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Rs 30 Lakh, Hemp Walls & Solar Power: How This Couple Built a Sustainable Himalayan Home",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-01T12:00:37+05:30",
+      "url": "https://thebetterindia.com/startup/hemp-homes-sustainable-construction-gohemp-uttrakhand-startup-india-12819857",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/startup/hemp-homes-sustainable-construction-gohemp-uttrakhand-startup-india-12819857",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Scientist, 100, protects rare plant 70 years on",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-11-30T06:09:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o?at_medium=RSS&at_campaign=rss",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-11-29T20:02:24-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Shark photographer of the year 2026 – in pictures",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-11-30T08:40:32+00:00",
+      "url": "https://www.theguardian.com/environment/gallery/2026/nov/30/shark-photographer-of-the-year-2026-in-pictures",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/gallery/2026/nov/30/shark-photographer-of-the-year-2026-in-pictures",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "India",
+      "title": "Sikkim rail connectivity moves closer as Sivok - Rangpo project achieves major tunnel breakthrough",
+      "source": "mangalorean.com",
+      "language": "English",
+      "seen": "2026-12-01T04:30:00+00:00",
+      "url": "https://www.mangalorean.com/sikkim-rail-connectivity-moves-closer-as-sivok-rangpo-project-achieves-major-tunnel-breakthrough/",
+      "all_sources": [
+        {
+          "outlet": "mangalorean.com",
+          "url": "https://www.mangalorean.com/sikkim-rail-connectivity-moves-closer-as-sivok-rangpo-project-achieves-major-tunnel-breakthrough/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Small community projects are helping bring the world’s lost oyster reefs back",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-01T09:30:50+00:00",
+      "url": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "St Mary Hospice hosts Christmas celebration in Ambleside",
+      "source": "thewestmorlandgazette.co.uk",
+      "language": "English",
+      "seen": "2026-12-01T06:30:00+00:00",
+      "url": "https://www.thewestmorlandgazette.co.uk/news/26775353.st-marys-hospice-hosts-christmas-celebration-ambleside/",
+      "all_sources": [
+        {
+          "outlet": "thewestmorlandgazette.co.uk",
+          "url": "https://www.thewestmorlandgazette.co.uk/news/26775353.st-marys-hospice-hosts-christmas-celebration-ambleside/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Sugar checked. Follow up done. Is weight still part of diabetes care?",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-01T14:00:15+05:30",
+      "url": "https://thebetterindia.com/videos/lifestyle/sugar-checked-follow-up-done-is-weight-still-part-of-diabetes-care-12856357",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/videos/lifestyle/sugar-checked-follow-up-done-is-weight-still-part-of-diabetes-care-12856357",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Canada",
+      "title": "The Invite and John Malkovich win at Gotham Awards, the first big bash of awards season – Winnipeg Free Press",
+      "source": "winnipegfreepress.com",
+      "language": "English",
+      "seen": "2026-12-01T04:30:00+00:00",
+      "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/11/30/the-invite-and-john-malkovich-win-at-gotham-awards-the-first-big-bash-of-awards-season",
+      "all_sources": [
+        {
+          "outlet": "winnipegfreepress.com",
+          "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/11/30/the-invite-and-john-malkovich-win-at-gotham-awards-the-first-big-bash-of-awards-season",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "The habitat haven that risks becoming a wildlife island",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-12-01T06:09:59+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crx204wg4zj8o?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/crx204wg4zj8o?at_medium=RSS&at_campaign=rss",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "They Demanded a Thar as Dowry. Dad Sent a Toy Car!",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-11-30T16:49:14+05:30",
+      "url": "https://thebetterindia.com/videos/lifestyle/they-demanded-a-thar-as-dowry-dad-sent-a-toy-car-12853778",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/videos/lifestyle/they-demanded-a-thar-as-dowry-dad-sent-a-toy-car-12853778",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Tigers reclaim lost territory in Thailand as conservation efforts start to pay off",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-11-30T02:01:32+00:00",
+      "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "US energy projects are getting dirtier as House considers fast-track approvals",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-11-30T17:00:01+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Using AI as a learning partner | AI Samarth",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-11-30T18:00:18+05:30",
+      "url": "https://thebetterindia.com/videos/using-ai-as-a-learning-partner-ai-samarth-12856161",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/videos/using-ai-as-a-learning-partner-ai-samarth-12856161",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Venezuela’s transition journey: A narrative on the crucial role of the judiciary",
+      "source": "Global Voices",
+      "language": "English",
+      "seen": "2026-11-30T18:57:15+00:00",
+      "url": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
+      "all_sources": [
+        {
+          "outlet": "Global Voices",
+          "url": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Want to Grow Winter Greens at Home? 3 Gardeners Share Their Tips",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-01T11:00:37+05:30",
+      "url": "https://thebetterindia.com/gardening/grow-spinach-methi-coriander-at-home-winter-12854086",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/gardening/grow-spinach-methi-coriander-at-home-winter-12854086",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "We Broke Down the Delimitation Bill So Simply, Even a Teenager Would Get It",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-11-30T16:46:49+05:30",
+      "url": "https://thebetterindia.com/governance/what-is-delimitation-lok-sabha-explained-india-parliament-12853636",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/governance/what-is-delimitation-lok-sabha-explained-india-parliament-12853636",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "We met a Vodun priestess while reporting in Benin",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-01T07:23:29+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/we-met-a-vodun-priestess-while-reporting-in-benin/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/we-met-a-vodun-priestess-while-reporting-in-benin/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "What If Your Bus Could Help Clean the Air? Meet the Startup Building Rooftop Purifiers",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-11-30T12:02:53+05:30",
+      "url": "https://thebetterindia.com/startup/vehicle-rooftop-air-purifier-wind-panel-aerobos-environmental-solutions-startup-12852354",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/startup/vehicle-rooftop-air-purifier-wind-panel-aerobos-environmental-solutions-startup-12852354",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "When a Teacher Left Home To Teach Kids Near India-China Border, The Better India Readers Raised Rs 85K for His School",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-11-30T11:18:32+05:30",
+      "url": "https://thebetterindia.com/impact/teacher-ali-asqar-arunachal-pradesh-school-education-the-better-india-impact-12846095",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/impact/teacher-ali-asqar-arunachal-pradesh-school-education-the-better-india-impact-12846095",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-11-30T00:20:52+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Wyoming Dementia Together Program offers guidance for navigating holidays",
+      "source": "buffalobulletin.com",
+      "language": "English",
+      "seen": "2026-11-30T21:45:00+00:00",
+      "url": "https://www.buffalobulletin.com/news/wyoming-dementia-together-program-offers-guidance-for-navigating-holidays/article_35dbb398-8d2e-4cd2-9580-26d05ba35608.html",
+      "all_sources": [
+        {
+          "outlet": "buffalobulletin.com",
+          "url": "https://www.buffalobulletin.com/news/wyoming-dementia-together-program-offers-guidance-for-navigating-holidays/article_35dbb398-8d2e-4cd2-9580-26d05ba35608.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "‘I Thought My Ambitions Were Over’: How This Man Rebuilt His Life After an HIV Diagnosis",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-11-30T15:40:52+05:30",
+      "url": "https://thebetterindia.com/health-care/living-with-hiv-india-newly-diagnosed-world-aids-day-12853189",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/health-care/living-with-hiv-india-newly-diagnosed-world-aids-day-12853189",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "‘On the ocean, you can’t doubt yourself’: first Hawaiian women traditional navigators on sailing, storms and kuleana",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-11-30T12:00:54+00:00",
+      "url": "https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo",
+          "kind": "primary"
+        }
+      ]
+    }
+  ]
+}
