@@ -1,0 +1,842 @@
+{
+  "date": "2026-12-06",
+  "count": 44,
+  "stories": [
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "'Worse Than What I Went Through With Cancer': How a 2-Time Survivor Found Her Purpose in the Himalayas",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-05T13:15:37+05:30",
+      "url": "https://thebetterindia.com/changemakers/cancer-healing-journey-holistic-wellness-brand-anahata-organic-raa-foundation-baroda-radhika-talati-12864986",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/changemakers/cancer-healing-journey-holistic-wellness-brand-anahata-organic-raa-foundation-baroda-radhika-talati-12864986",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "2026 Rewind: OTT Shows That Brought India’s Untold Stories, Social Issues & Real-Life Heroes to the Screen",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-05T12:00:00+05:30",
+      "url": "https://thebetterindia.com/culture/best-indian-web-series-2026-ott-watchlist-12866357",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/culture/best-indian-web-series-2026-ott-watchlist-12866357",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "7 Movies From 2026 That Are Even Better Than Project Hail Mary",
+      "source": "screenrant.com",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://screenrant.com/2026-movies-better-than-project-hail-mary/",
+      "all_sources": [
+        {
+          "outlet": "screenrant.com",
+          "url": "https://screenrant.com/2026-movies-better-than-project-hail-mary/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Africa’s rarest birds just hatched in UK zoo",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-04T16:02:29+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/africas-rarest-birds-just-hatched-in-uk-zoo/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/africas-rarest-birds-just-hatched-in-uk-zoo/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "An extinct human species survived where scientists thought it couldn’t",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-04T18:23:46-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-05T00:21:30-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "New Zealand",
+      "title": "Bad Taste - Side Quest Album Release w / So And So and The Main Event - Porridge Watson, Whanganui",
+      "source": "undertheradar.co.nz",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://www.undertheradar.co.nz/gig/105708/Bad-Taste---Side-Quest-Album-Release-w-So-And-So-and-The-Main-Event.utr",
+      "all_sources": [
+        {
+          "outlet": "undertheradar.co.nz",
+          "url": "https://www.undertheradar.co.nz/gig/105708/Bad-Taste---Side-Quest-Album-Release-w-So-And-So-and-The-Main-Event.utr",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Bicester inclusive cafe opens after hitting fundraising target",
+      "source": "bbc.co.uk",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwr7gl1jepvpo",
+      "all_sources": [
+        {
+          "outlet": "bbc.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cwr7gl1jepvpo",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Burnham delays water industry bill after demanding route to public ownership",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-04T19:37:56+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "India",
+      "title": "Canadian land trust launched the biggest fundraising campaign in its history to protect a rare landscape; its November 29 annual gathering celebrated the permanent protection of 430 acres near Lake Dalrymple",
+      "source": "timesofindia.indiatimes.com",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://timesofindia.indiatimes.com/world/canada/couchiching-conservancy-secures-430-acres-of-rare-alvar-habitat-in-historic-fundraising-campaign-to-protect-lake-dalrymples-unique-ecosystem/articleshow/136412476.cms",
+      "all_sources": [
+        {
+          "outlet": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/world/canada/couchiching-conservancy-secures-430-acres-of-rare-alvar-habitat-in-historic-fundraising-campaign-to-protect-lake-dalrymples-unique-ecosystem/articleshow/136412476.cms",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Chennai's Missing Tiger From Vandaloor: 4 Times India Safely Rescued Wild Animals That Escaped Zoos",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-05T23:57:23+05:30",
+      "url": "https://thebetterindia.com/wildlife/chennai-vandalur-zoo-tiger-escape-rescue-stories-12870008",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/wildlife/chennai-vandalur-zoo-tiger-escape-rescue-stories-12870008",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Donors soak United Way with $20, 000+ in generosity during roof sit",
+      "source": "doorcountydailynews.com",
+      "language": "English",
+      "seen": "2026-12-05T21:30:00+00:00",
+      "url": "https://doorcountydailynews.com/news/969697",
+      "all_sources": [
+        {
+          "outlet": "doorcountydailynews.com",
+          "url": "https://doorcountydailynews.com/news/969697",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "GALLERY: Preview the Ocean City Holiday Historic Home Tour",
+      "source": "pressofatlanticcity.com",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://pressofatlanticcity.com/news/local/collection_fb5478d4-7a03-48a9-b670-cca9de322f65.html",
+      "all_sources": [
+        {
+          "outlet": "pressofatlanticcity.com",
+          "url": "https://pressofatlanticcity.com/news/local/collection_fb5478d4-7a03-48a9-b670-cca9de322f65.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Generous Montanans make KPAX Holiday Food Drive a huge success",
+      "source": "kpax.com",
+      "language": "English",
+      "seen": "2026-12-05T21:30:00+00:00",
+      "url": "https://www.kpax.com/news/local-news/generous-montanans-make-kpax-holiday-food-drive-a-huge-success",
+      "all_sources": [
+        {
+          "outlet": "kpax.com",
+          "url": "https://www.kpax.com/news/local-news/generous-montanans-make-kpax-holiday-food-drive-a-huge-success",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Bangladesh",
+      "title": "Govt drafts rules to lease idle state assets to investors",
+      "source": "thedailystar.net",
+      "language": "English",
+      "seen": "2026-12-05T21:30:00+00:00",
+      "url": "https://www.thedailystar.net/business/economy/news/govt-drafts-rules-lease-idle-state-assets-investors-4353611",
+      "all_sources": [
+        {
+          "outlet": "thedailystar.net",
+          "url": "https://www.thedailystar.net/business/economy/news/govt-drafts-rules-lease-idle-state-assets-investors-4353611",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "King Charles sweet 5 - word reply after being called darling by royal fan | Royal | News",
+      "source": "express.co.uk",
+      "language": "English",
+      "seen": "2026-12-05T21:30:00+00:00",
+      "url": "https://www.express.co.uk/news/royal/2271927/king-charles-sweet-reply-royal-fan",
+      "all_sources": [
+        {
+          "outlet": "express.co.uk",
+          "url": "https://www.express.co.uk/news/royal/2271927/king-charles-sweet-reply-royal-fan",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Lagos data centers tap strained aquifers as millions struggle for clean water",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-04T15:44:45+00:00",
+      "url": "https://news.mongabay.com/2026/12/lagos-data-centers-tap-strained-aquifers-as-millions-struggle-for-clean-water/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/lagos-data-centers-tap-strained-aquifers-as-millions-struggle-for-clean-water/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Light it up, Nevada City!: Chabad hosts 11th annual public menorah lighting",
+      "source": "theunion.com",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://www.theunion.com/news/light-it-up-nevada-city-chabad-hosts-11th-annual-public-menorah-lighting/article_0772a74a-8233-4c31-87c8-f95d7ff0d526.html",
+      "all_sources": [
+        {
+          "outlet": "theunion.com",
+          "url": "https://www.theunion.com/news/light-it-up-nevada-city-chabad-hosts-11th-annual-public-menorah-lighting/article_0772a74a-8233-4c31-87c8-f95d7ff0d526.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Lorraine Lowdown",
+      "source": "theunion.com",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://www.theunion.com/news/lorraines-lowdown/article_03d2f196-16a9-405e-89ad-83fd4a00a056.html",
+      "all_sources": [
+        {
+          "outlet": "theunion.com",
+          "url": "https://www.theunion.com/news/lorraines-lowdown/article_03d2f196-16a9-405e-89ad-83fd4a00a056.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Lost: Seabird chicks that ingest plastic less likely to return to colony to breed",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-04T16:53:20+00:00",
+      "url": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "MCCF awards grants to local groups | Journal Review",
+      "source": "journalreview.com",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "http://www.journalreview.com/stories/mccf-awards-grants-to-local-groups,417140",
+      "all_sources": [
+        {
+          "outlet": "journalreview.com",
+          "url": "http://www.journalreview.com/stories/mccf-awards-grants-to-local-groups,417140",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Madonna opens up about her sexuality alongside bold photoshoot",
+      "source": "hola.com",
+      "language": "English",
+      "seen": "2026-12-05T21:30:00+00:00",
+      "url": "https://www.hola.com/us/celebrities/20261205939265/madonna-opens-up-about-her-sexuality-alongside-bold-photoshoot/",
+      "all_sources": [
+        {
+          "outlet": "hola.com",
+          "url": "https://www.hola.com/us/celebrities/20261205939265/madonna-opens-up-about-her-sexuality-alongside-bold-photoshoot/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "India",
+      "title": "Mating Olive Ridley turtles sighted off Gahirmatha coast",
+      "source": "timesofindia.indiatimes.com",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/mating-olive-ridley-turtles-sighted-off-gahirmatha-coast/articleshow/136479587.cms",
+      "all_sources": [
+        {
+          "outlet": "timesofindia.indiatimes.com",
+          "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/mating-olive-ridley-turtles-sighted-off-gahirmatha-coast/articleshow/136479587.cms",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Merry Cemetary: A Colorful Expression of Faith",
+      "source": "theepochtimes.com",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://www.theepochtimes.com/bright/merry-cemetary-a-colorful-expression-of-faith-6130164",
+      "all_sources": [
+        {
+          "outlet": "theepochtimes.com",
+          "url": "https://www.theepochtimes.com/bright/merry-cemetary-a-colorful-expression-of-faith-6130164",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Ireland",
+      "title": "More Christmas book gift ideas, including Hector Ó hEochagáin Irish Words for Every Occasion",
+      "source": "anglocelt.ie",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://www.anglocelt.ie/2026/12/05/more-christmas-book-gift-ideas-including-hector-o-heochagains-irish-words-for-every-occasion/",
+      "all_sources": [
+        {
+          "outlet": "anglocelt.ie",
+          "url": "https://www.anglocelt.ie/2026/12/05/more-christmas-book-gift-ideas-including-hector-o-heochagains-irish-words-for-every-occasion/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-05T12:50:11-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Canada",
+      "title": "NetNewsLedger - Museum of Neon Art Partners Spotlight: Sign Restoration Craftsmanship",
+      "source": "netnewsledger.com",
+      "language": "English",
+      "seen": "2026-12-05T21:30:00+00:00",
+      "url": "https://www.netnewsledger.com/2026/12/05/museum-of-neon-art-partners-spotlight-sign-restoration-craftsmanship/",
+      "all_sources": [
+        {
+          "outlet": "netnewsledger.com",
+          "url": "https://www.netnewsledger.com/2026/12/05/museum-of-neon-art-partners-spotlight-sign-restoration-craftsmanship/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-04T13:28:02-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Renegade Paws Rescue brings adoptable dogs to Savannah Abercorn Street for holiday fundraiser",
+      "source": "wjcl.com",
+      "language": "English",
+      "seen": "2026-12-05T21:30:00+00:00",
+      "url": "https://www.wjcl.com/article/adoptable-dogs-clarys-cafe-2026/74620018",
+      "all_sources": [
+        {
+          "outlet": "wjcl.com",
+          "url": "https://www.wjcl.com/article/adoptable-dogs-clarys-cafe-2026/74620018",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-04T20:51:28+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Santa Workshop comes to life in downtown Crawfordsville",
+      "source": "journalreview.com",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "http://www.journalreview.com/stories/santas-workshop-comes-to-life-in-downtown-crawfordsville,417141",
+      "all_sources": [
+        {
+          "outlet": "journalreview.com",
+          "url": "http://www.journalreview.com/stories/santas-workshop-comes-to-life-in-downtown-crawfordsville,417141",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-04T18:09:11-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Serbia has changed; now democracy must take root",
+      "source": "Global Voices",
+      "language": "English",
+      "seen": "2026-12-05T08:16:47+00:00",
+      "url": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
+      "all_sources": [
+        {
+          "outlet": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Seven women personnel form first ever female commando team of RPF",
+      "source": "bignewsnetwork.com",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "http://www.bignewsnetwork.com/news/279485254/seven-women-personnel-form-first-ever-female-commando-team-of-rpf",
+      "all_sources": [
+        {
+          "outlet": "bignewsnetwork.com",
+          "url": "http://www.bignewsnetwork.com/news/279485254/seven-women-personnel-form-first-ever-female-commando-team-of-rpf",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Slayyyter Releases Nine New Songs With Wor$t Man in America",
+      "source": "power1057.com",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://www.power1057.com/2026/12/05/slayyyter-releases-nine-new-songs-with-wort-man-in-america/",
+      "all_sources": [
+        {
+          "outlet": "power1057.com",
+          "url": "https://www.power1057.com/2026/12/05/slayyyter-releases-nine-new-songs-with-wort-man-in-america/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Sri Lanka’s wild elephants’ social networks are fracturing. Researchers say it’s a warning sign",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-04T15:33:59+00:00",
+      "url": "https://news.mongabay.com/2026/12/sri-lankas-wild-elephants-social-networks-are-fracturing-researchers-say-its-a-warning-sign/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/sri-lankas-wild-elephants-social-networks-are-fracturing-researchers-say-its-a-warning-sign/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Malawi",
+      "title": "Temwa African crown, Malawi bigger test",
+      "source": "maravipost.com",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://www.maravipost.com/temwas-african-crown-malawis-bigger-test/",
+      "all_sources": [
+        {
+          "outlet": "maravipost.com",
+          "url": "https://www.maravipost.com/temwas-african-crown-malawis-bigger-test/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "The Joy Of Neighbors Helping Neighbors: The Newtown Fund",
+      "source": "newtownbee.com",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://www.newtownbee.com/12052026/the-joy-of-neighbors-helping-neighbors-the-newtown-fund/",
+      "all_sources": [
+        {
+          "outlet": "newtownbee.com",
+          "url": "https://www.newtownbee.com/12052026/the-joy-of-neighbors-helping-neighbors-the-newtown-fund/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "The tokens of kindness Dani Butler will be remembered by",
+      "source": "missionlocal.org",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://missionlocal.org/2026/12/dani-butler-was-everyones-friend/",
+      "all_sources": [
+        {
+          "outlet": "missionlocal.org",
+          "url": "https://missionlocal.org/2026/12/dani-butler-was-everyones-friend/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "New Zealand",
+      "title": "Triggar Happy - Leigh Sawmill Cafe, Leigh",
+      "source": "undertheradar.co.nz",
+      "language": "English",
+      "seen": "2026-12-05T12:30:00+00:00",
+      "url": "https://www.undertheradar.co.nz/gig/105278/Triggar-Happy.utr",
+      "all_sources": [
+        {
+          "outlet": "undertheradar.co.nz",
+          "url": "https://www.undertheradar.co.nz/gig/105278/Triggar-Happy.utr",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Volunteers plant hundreds of wildflowers for bees",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-12-05T07:13:55+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo?at_medium=RSS&at_campaign=rss",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "What Happens to the Fish That Odisha’s Fishermen Bring Home? Inside Their Traditional Coastal Kitchens",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-05T08:00:37+05:30",
+      "url": "https://thebetterindia.com/food/odisha-coastal-food-fishing-village-traditions-12866679",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/food/odisha-coastal-food-fishing-village-traditions-12866679",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Wildlife charity launches winter bird appeal",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-12-05T11:13:59+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "World Soil Day: Sustainability for the soil that sustains us",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-05T00:06:38+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/",
+          "kind": "primary"
+        }
+      ]
+    }
+  ]
+}
