@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-08",
+  "count": 23,
+  "stories": [
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "AP Breakthrough Entertainer: IShowSpeed whirlwind year included World Cup history and Africa tour",
+      "source": "rockymounttelegram.com",
+      "language": "English",
+      "seen": "2026-12-07T11:45:00+00:00",
+      "url": "http://www.rockymounttelegram.com/news/national/ap-breakthrough-entertainer-ishowspeeds-whirlwind-year-included-world-cup-history-and-africa-tour/article_5be40591-1c4f-511b-970b-9ab9b9843e1d.html",
+      "all_sources": [
+        {
+          "outlet": "rockymounttelegram.com",
+          "url": "http://www.rockymounttelegram.com/news/national/ap-breakthrough-entertainer-ishowspeeds-whirlwind-year-included-world-cup-history-and-africa-tour/article_5be40591-1c4f-511b-970b-9ab9b9843e1d.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "After Nearly 10 Years in Govt Service, This Doctor Quit To Help 100+ NGOs Find Funds & Volunteers",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-07T11:00:37+05:30",
+      "url": "https://thebetterindia.com/web-stories/changemakers/former-government-doctor-ngos-volunteers-funding-12862549",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/web-stories/changemakers/former-government-doctor-ngos-volunteers-funding-12862549",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-07T12:00:24+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Ex-Corporate Professional Swaps Boardrooms for Kutch Salt Pans to Show Travellers a Side of India Itineraries Miss",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-07T08:58:35+05:30",
+      "url": "https://thebetterindia.com/startup/chirag-munjani-left-corporate-career-startup-rural-tourism-india-12865805",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/startup/chirag-munjani-left-corporate-career-startup-rural-tourism-india-12865805",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-07T19:00:38+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "How Handmade Wedding Gifts Passed From Mothers to Daughters Have Kept Goa’s Crochet Craft Alive",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-07T20:30:37+05:30",
+      "url": "https://thebetterindia.com/culture/goan-crochet-craft-wedding-tradition-gi-tag-12874123",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/culture/goan-crochet-craft-wedding-tradition-gi-tag-12874123",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "How Mongabay became more than I imagined",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-08T04:28:34+00:00",
+      "url": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "How one trafficked gorilla shows that wildlife crime is everyone’s business (commentary)",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-07T19:25:14+00:00",
+      "url": "https://news.mongabay.com/2026/12/how-one-trafficked-gorilla-shows-why-wildlife-crime-is-everyones-business-commentary/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/how-one-trafficked-gorilla-shows-why-wildlife-crime-is-everyones-business-commentary/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Ice shuts schools in Serbia as cold snap grips southeastern Europe",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-07T20:52:40+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/ice-shuts-schools-in-serbia-as-cold-snap-grips-southeastern-europe/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/ice-shuts-schools-in-serbia-as-cold-snap-grips-southeastern-europe/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "In India, uncertain fish catch affects fisherwomen’s identity and mental health",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-07T15:41:09+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/in-india-uncertain-fish-catch-affects-fisherwomens-identity-and-mental-health/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/in-india-uncertain-fish-catch-affects-fisherwomens-identity-and-mental-health/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "India",
+      "title": "India space sector offers major investment opportunities, says SES Co - Founder",
+      "source": "calcuttanews.net",
+      "language": "English",
+      "seen": "2026-12-07T11:45:00+00:00",
+      "url": "http://www.calcuttanews.net/news/279488308/india-space-sector-offers-major-investment-opportunities-says-ses-co-founder",
+      "all_sources": [
+        {
+          "outlet": "calcuttanews.net",
+          "url": "http://www.calcuttanews.net/news/279488308/india-space-sector-offers-major-investment-opportunities-says-ses-co-founder",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Labour’s Rosebank rebels should obsess about EVs instead | Nils Pratley",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-08T06:00:52+00:00",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-rosebank-zev-mandate-carbon-emissions",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-rosebank-zev-mandate-carbon-emissions",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Meet The Associated Pres Breakthrough Entertainers of 2026",
+      "source": "rockymounttelegram.com",
+      "language": "English",
+      "seen": "2026-12-07T11:45:00+00:00",
+      "url": "http://www.rockymounttelegram.com/news/national/meet-the-associated-press-breakthrough-entertainers-of-2026/article_bbc824e7-883f-51a4-8e90-145cb5af5238.html",
+      "all_sources": [
+        {
+          "outlet": "rockymounttelegram.com",
+          "url": "http://www.rockymounttelegram.com/news/national/meet-the-associated-press-breakthrough-entertainers-of-2026/article_bbc824e7-883f-51a4-8e90-145cb5af5238.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Norway’s towering ‘queen of the forest’ comes to London for Christmas",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-07T06:00:18+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/trafalgar-square-london-christmas-tree-norway-queen-of-forest-in-pictures-aoe",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/07/trafalgar-square-london-christmas-tree-norway-queen-of-forest-in-pictures-aoe",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Photos: Thousands of small fires worsen winter fog in Nepal",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-07T12:09:59+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/photos-thousands-of-small-fires-worsen-winter-fog-in-nepal/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/photos-thousands-of-small-fires-worsen-winter-fog-in-nepal/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Seoul welcomes back growing number of otters after habitat rehabilitation",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-08T04:00:58+00:00",
+      "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "This Gujarat Woman & Her Team Used 3000 Kg of Factory Waste to Turn a Crumbling Anganwadi Into a Happy Classroom",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-07T17:05:00+05:30",
+      "url": "https://thebetterindia.com/sustainability/gujarat-anganwadi-greenbanana-industrial-waste-sustainable-construction-12874029",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/sustainability/gujarat-anganwadi-greenbanana-industrial-waste-sustainable-construction-12874029",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "This Jaipur Designer Worked With Charpai Weavers to Turn Food Wrappers Into Art at India Biennale",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-07T15:14:18+05:30",
+      "url": "https://thebetterindia.com/sustainability/charpai-sarai-india-biennale-food-wrappers-12873608",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/sustainability/charpai-sarai-india-biennale-food-wrappers-12873608",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-06T17:57:23-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Uzbekistan Is Writing a New Chapter for Young Readers",
+      "source": "Reasons to be Cheerful",
+      "language": "English",
+      "seen": "2026-12-07T08:00:40+00:00",
+      "url": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
+      "all_sources": [
+        {
+          "outlet": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Warrington senior carer wins national dementia care award",
+      "source": "warringtonguardian.co.uk",
+      "language": "English",
+      "seen": "2026-12-07T11:45:00+00:00",
+      "url": "https://www.warringtonguardian.co.uk/news/26789441.warrington-senior-carer-wins-national-dementia-care-award/",
+      "all_sources": [
+        {
+          "outlet": "warringtonguardian.co.uk",
+          "url": "https://www.warringtonguardian.co.uk/news/26789441.warrington-senior-carer-wins-national-dementia-care-award/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "What Happens When Your Daughter Gets Her Period at School? 10 Things Parents Have a Right to Ask For",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-08T11:00:37+05:30",
+      "url": "https://thebetterindia.com/web-stories/health-care/supreme-court-menstrual-health-facilities-schools-parent-checklist-12874556",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/web-stories/health-care/supreme-court-menstrual-health-facilities-schools-parent-checklist-12874556",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "You Paid Your Traffic Fine. But Where Does That Money Actually Go?",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-08T12:06:41+05:30",
+      "url": "https://thebetterindia.com/governance/where-does-traffic-challan-money-go-india-12876007",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/governance/where-does-traffic-challan-money-go-india-12876007",
+          "kind": "lead"
+        }
+      ]
+    }
+  ]
+}
