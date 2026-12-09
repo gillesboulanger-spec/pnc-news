@@ -1,0 +1,1123 @@
+{
+  "date": "2026-12-09",
+  "count": 58,
+  "stories": [
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "2026 Rewind: Creators Who Used Their Voices, Talent & Ideas To Make A Difference This Year",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-08T19:30:37+05:30",
+      "url": "https://thebetterindia.com/changemakers/indian-creators-who-made-a-difference-2026-bittu-tabahi-dharna-durga-12877664",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/changemakers/indian-creators-who-made-a-difference-2026-bittu-tabahi-dharna-durga-12877664",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "2027 Golden Globe Awards: See the Full List of Nominees",
+      "source": "hot969boston.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://hot969boston.com/2026/12/08/2027-golden-globe-awards-see-the-full-list-of-nominees/",
+      "all_sources": [
+        {
+          "outlet": "hot969boston.com",
+          "url": "https://hot969boston.com/2026/12/08/2027-golden-globe-awards-see-the-full-list-of-nominees/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "same article in 3 outlets (one source) - needs a second source",
+      "outlets": 3,
+      "country": "United States",
+      "title": "5 Country Music Festival Lineups Crushing It In 2027",
+      "source": "bigfrog104.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://bigfrog104.com/ixp/204/p/best-country-music-festival-lineups-2027/",
+      "all_sources": [
+        {
+          "outlet": "bigfrog104.com",
+          "url": "https://bigfrog104.com/ixp/204/p/best-country-music-festival-lineups-2027/",
+          "kind": "news"
+        },
+        {
+          "outlet": "wgna.com",
+          "url": "https://wgna.com/ixp/204/p/best-country-music-festival-lineups-2027/",
+          "kind": "news"
+        },
+        {
+          "outlet": "wkdq.com",
+          "url": "https://wkdq.com/ixp/204/p/best-country-music-festival-lineups-2027/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-08T23:00:51+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "A resurgence for the soap that grows on trees",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-12-09T00:00:08+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "AI Era Demands Continuous Cyber Recovery (eBook)",
+      "source": "govinfosecurity.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://www.govinfosecurity.com/whitepapers/ai-era-demands-continuous-cyber-recovery-ebook-w-16965",
+      "all_sources": [
+        {
+          "outlet": "govinfosecurity.com",
+          "url": "https://www.govinfosecurity.com/whitepapers/ai-era-demands-continuous-cyber-recovery-ebook-w-16965",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Agri - Mark named 2026 Shipper of Choice award recipient | Vermont Business Magazine",
+      "source": "vermontbiz.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://vermontbiz.com/news/2026/december/08/agri-mark-named-2026-shipper-choice-award-recipient",
+      "all_sources": [
+        {
+          "outlet": "vermontbiz.com",
+          "url": "https://vermontbiz.com/news/2026/december/08/agri-mark-named-2026-shipper-choice-award-recipient",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Analysis finds 10 lands used by uncontacted peoples with the most intact primary forests",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-09T06:15:00+00:00",
+      "url": "https://news.mongabay.com/custom-story/2026/12/analysis-finds-10-lands-used-by-uncontacted-peoples-with-the-most-intact-primary-forests/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/custom-story/2026/12/analysis-finds-10-lands-used-by-uncontacted-peoples-with-the-most-intact-primary-forests/",
+          "kind": "primary"
+        },
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/custom-story/2026/12/new-global-analysis-maps-lands-used-by-uncontacted-peoples-with-the-most-forest-loss/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "As the Caspian Sea shrinks, conservation alone won’t save its seals (commentary)",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-08T17:55:07+00:00",
+      "url": "https://news.mongabay.com/2026/12/as-the-caspian-sea-shrinks-conservation-alone-wont-save-its-seals-commentary/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/as-the-caspian-sea-shrinks-conservation-alone-wont-save-its-seals-commentary/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-08T22:53:33-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "At UN talks, Indigenous water management offers to bridge gaps in environmental policy",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-08T22:03:27+00:00",
+      "url": "https://news.mongabay.com/podcast/2026/12/at-un-talks-indigenous-water-management-offers-to-bridge-gaps-in-environmental-policy/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/podcast/2026/12/at-un-talks-indigenous-water-management-offers-to-bridge-gaps-in-environmental-policy/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
+      "source": "Global Voices",
+      "language": "English",
+      "seen": "2026-12-08T00:00:00+00:00",
+      "url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety/",
+      "all_sources": [
+        {
+          "outlet": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Burnham festive fayre draws families for Santa arrival | Maldon and Burnham Standard",
+      "source": "maldonandburnhamstandard.co.uk",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://www.maldonandburnhamstandard.co.uk/news/26798123.burnham-festive-fayre-draws-families-santa-arrival/",
+      "all_sources": [
+        {
+          "outlet": "maldonandburnhamstandard.co.uk",
+          "url": "https://www.maldonandburnhamstandard.co.uk/news/26798123.burnham-festive-fayre-draws-families-santa-arrival/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-12-09T01:21:51+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Exact date and time Kinver church will appear on BBC Songs of Praise",
+      "source": "stourbridgenews.co.uk",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://www.stourbridgenews.co.uk/news/26796183.exact-date-time-kinver-church-will-appear-bbc-songs-praise/",
+      "all_sources": [
+        {
+          "outlet": "stourbridgenews.co.uk",
+          "url": "https://www.stourbridgenews.co.uk/news/26796183.exact-date-time-kinver-church-will-appear-bbc-songs-praise/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Ireland",
+      "title": "Family attractions giving Mayo county town an extra Christmas sparkle",
+      "source": "con-telegraph.ie",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://www.con-telegraph.ie/2026/12/08/family-attractions-giving-mayo-county-town-an-extra-christmas-sparkle/",
+      "all_sources": [
+        {
+          "outlet": "con-telegraph.ie",
+          "url": "https://www.con-telegraph.ie/2026/12/08/family-attractions-giving-mayo-county-town-an-extra-christmas-sparkle/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-07T19:25:16-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Homes with acreage in the Southern Wisconsin area, December 8",
+      "source": "madison.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://madison.com/life-entertainment/local/home-gardening/collection_66d28e49-b299-5df2-b8f5-048ef0ac2cee.html",
+      "all_sources": [
+        {
+          "outlet": "madison.com",
+          "url": "https://madison.com/life-entertainment/local/home-gardening/collection_66d28e49-b299-5df2-b8f5-048ef0ac2cee.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-07T19:00:38+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "How Mongabay became more than I imagined",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-08T04:28:34+00:00",
+      "url": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "How much Amazon deforestation have Mennonites caused? New analysis tallies the damage",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-08T15:49:44+00:00",
+      "url": "https://news.mongabay.com/2026/12/how-much-amazon-deforestation-have-mennonites-caused-new-analysis-tallies-the-damage/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/how-much-amazon-deforestation-have-mennonites-caused-new-analysis-tallies-the-damage/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "How one trafficked gorilla shows that wildlife crime is everyone’s business (commentary)",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-07T19:25:14+00:00",
+      "url": "https://news.mongabay.com/2026/12/how-one-trafficked-gorilla-shows-why-wildlife-crime-is-everyones-business-commentary/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/how-one-trafficked-gorilla-shows-why-wildlife-crime-is-everyones-business-commentary/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Huge clouds of river foam 'occurred naturally'",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-12-08T16:16:32+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Ice shuts schools in Serbia as cold snap grips southeastern Europe",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-07T20:52:40+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/ice-shuts-schools-in-serbia-as-cold-snap-grips-southeastern-europe/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/ice-shuts-schools-in-serbia-as-cold-snap-grips-southeastern-europe/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "India",
+      "title": "India hiring intent for FY28 strong at 11. 5 pc led by manufacturing, logistics",
+      "source": "ianslive.in",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://ianslive.in/indias-hiring-intent-for-fy28-strong-at-115-pc-led-by-manufacturing-logistics--20261208193120",
+      "all_sources": [
+        {
+          "outlet": "ianslive.in",
+          "url": "https://ianslive.in/indias-hiring-intent-for-fy28-strong-at-115-pc-led-by-manufacturing-logistics--20261208193120",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "JW Pei Harlee Shoulder Bag gets a pre - Christmas deal",
+      "source": "nypost.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://nypost.com/2026/12/08/shopping/jw-pei-harlee-shoulder-bag-gets-a-pre-christmas-deal/",
+      "all_sources": [
+        {
+          "outlet": "nypost.com",
+          "url": "https://nypost.com/2026/12/08/shopping/jw-pei-harlee-shoulder-bag-gets-a-pre-christmas-deal/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-08T14:00:43+00:00",
+      "url": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "KFFH campaign grows toward long - term sustainability | Bainbridge Island Review",
+      "source": "bainbridgereview.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://www.bainbridgereview.com/2026/12/08/kffh-campaign-grows-toward-long-term-sustainability/",
+      "all_sources": [
+        {
+          "outlet": "bainbridgereview.com",
+          "url": "https://www.bainbridgereview.com/2026/12/08/kffh-campaign-grows-toward-long-term-sustainability/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Labour’s Rosebank rebels should obsess about EVs instead | Nils Pratley",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-08T06:00:52+00:00",
+      "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-rosebank-zev-mandate-carbon-emissions",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-rosebank-zev-mandate-carbon-emissions",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Local Farmers Volunteer to Harvest Firefighter’s Barley After He Was Injured Battling Crop Fires",
+      "source": "Good News Network",
+      "language": "English",
+      "seen": "2026-12-08T12:30:08+00:00",
+      "url": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
+      "all_sources": [
+        {
+          "outlet": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "MBTA, MassDOT Donate Nearly 2, 000 Holiday Gifts Through Annual Fill - A - Bus Program",
+      "source": "hot969boston.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://hot969boston.com/2026/12/08/mbta-massdot-donate-nearly-2000-holiday-gifts-through-annual-fill-a-bus-program/",
+      "all_sources": [
+        {
+          "outlet": "hot969boston.com",
+          "url": "https://hot969boston.com/2026/12/08/mbta-massdot-donate-nearly-2000-holiday-gifts-through-annual-fill-a-bus-program/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Meena’s Family Lives in a Torn Tent in Delhi. With Rs 450, You Can Help Her Stay Warm This Winter",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-09T08:48:48+05:30",
+      "url": "https://thebetterindia.com/changemakers/blanket-donation-delhi-winter-relief-campaign-12877790",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/changemakers/blanket-donation-delhi-winter-relief-campaign-12877790",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene",
+      "source": "Good News Network",
+      "language": "English",
+      "seen": "2026-12-08T19:30:55+00:00",
+      "url": "https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/",
+      "all_sources": [
+        {
+          "outlet": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-09T04:31:29+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "New ‘blind snake’ species honors an enslaved woman who helped restore Rio’s forest",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-08T20:38:13+00:00",
+      "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "On Indonesia’s Kabaena Island, women bear the cost of the global nickel boom",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-08T10:08:52+00:00",
+      "url": "https://news.mongabay.com/2026/12/on-indonesias-kabaena-island-women-bear-the-cost-of-the-global-nickel-boom/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/on-indonesias-kabaena-island-women-bear-the-cost-of-the-global-nickel-boom/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Pakistan’s prized palla: A marine expert on threats to the fish and its future",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-08T23:25:15+00:00",
+      "url": "https://news.mongabay.com/2026/12/pakistans-prized-palla-a-marine-expert-on-threats-to-the-fish-and-its-future/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/pakistans-prized-palla-a-marine-expert-on-threats-to-the-fish-and-its-future/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Canada",
+      "title": "Parksville Beach Festival Society reveals theme for 2027 sand sculpting competition",
+      "source": "northislandgazette.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://northislandgazette.com/2026/12/08/parksville-beach-festival-society-reveals-theme-for-2027-sand-sculpting-competition/",
+      "all_sources": [
+        {
+          "outlet": "northislandgazette.com",
+          "url": "https://northislandgazette.com/2026/12/08/parksville-beach-festival-society-reveals-theme-for-2027-sand-sculpting-competition/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Pet Pals: Active young dog looking for forever home",
+      "source": "wwaytv3.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://www.wwaytv3.com/pet-pals-active-pit-bull-terrier-looking-for-forever-home/",
+      "all_sources": [
+        {
+          "outlet": "wwaytv3.com",
+          "url": "https://www.wwaytv3.com/pet-pals-active-pit-bull-terrier-looking-for-forever-home/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Plans submitted to rebuild Birnbeck Pier north jetty",
+      "source": "thewestonmercury.co.uk",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://www.thewestonmercury.co.uk/news/26797335.plans-submitted-rebuild-birnbeck-pier-north-jetty/",
+      "all_sources": [
+        {
+          "outlet": "thewestonmercury.co.uk",
+          "url": "https://www.thewestonmercury.co.uk/news/26797335.plans-submitted-rebuild-birnbeck-pier-north-jetty/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Police department earns third state accreditation",
+      "source": "nvdaily.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://www.nvdaily.com/nvdaily/police-department-earns-third-state-accreditation/article_795cb935-f1e8-5681-adb8-a5d840217cf8.html",
+      "all_sources": [
+        {
+          "outlet": "nvdaily.com",
+          "url": "https://www.nvdaily.com/nvdaily/police-department-earns-third-state-accreditation/article_795cb935-f1e8-5681-adb8-a5d840217cf8.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Return of otters to Kuala Lumpur’s Klang River suggests urban cleanup progress",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-08T15:55:18+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/return-of-otters-to-kuala-lumpurs-klang-river-suggests-urban-cleanup-progress/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/return-of-otters-to-kuala-lumpurs-klang-river-suggests-urban-cleanup-progress/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Salvation Army needing bell ringers for its Christmas Red Kettle Campaign",
+      "source": "waka.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://www.waka.com/2026/12/08/salvation-army-needing-bell-ringers-for-its-christmas-red-kettle-campaign/",
+      "all_sources": [
+        {
+          "outlet": "waka.com",
+          "url": "https://www.waka.com/2026/12/08/salvation-army-needing-bell-ringers-for-its-christmas-red-kettle-campaign/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Sandra Field, MBA, CFP® - InvestmentNews",
+      "source": "investmentnews.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://www.investmentnews.com/advisory-committee/california/%20Sandra-Field",
+      "all_sources": [
+        {
+          "outlet": "investmentnews.com",
+          "url": "https://www.investmentnews.com/advisory-committee/california/%20Sandra-Field",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Saturday hugely successful JPK Sussex Christmas Craft Fayre",
+      "source": "ashdownradio.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://www.ashdownradio.com/news/the-guide/saturdays-hugely-successful-jpk-sussex-christmas-craft-fayre/",
+      "all_sources": [
+        {
+          "outlet": "ashdownradio.com",
+          "url": "https://www.ashdownradio.com/news/the-guide/saturdays-hugely-successful-jpk-sussex-christmas-craft-fayre/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Scientists discover the body’s hidden “off switch” for inflammation",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-08T06:16:57-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Seoul welcomes back growing number of otters after habitat rehabilitation",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-08T04:00:58+00:00",
+      "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-08T08:00:54+00:00",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-08T11:00:45+00:00",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-08T21:50:20-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-08T07:49:00-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+      "source": "NPR Science",
+      "language": "English",
+      "seen": "2026-12-08T14:00:00-05:00",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+      "all_sources": [
+        {
+          "outlet": "NPR Science",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-09T05:00:04+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Canada",
+      "title": "Volunteer Cowichan Elf Deliveries bring holiday cheer to isolated seniors",
+      "source": "northislandgazette.com",
+      "language": "English",
+      "seen": "2026-12-08T17:15:00+00:00",
+      "url": "https://northislandgazette.com/2026/12/08/volunteer-cowichans-elf-deliveries-bring-holiday-cheer-to-isolated-seniors/",
+      "all_sources": [
+        {
+          "outlet": "northislandgazette.com",
+          "url": "https://northislandgazette.com/2026/12/08/volunteer-cowichans-elf-deliveries-bring-holiday-cheer-to-isolated-seniors/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "What Happens When Your Daughter Gets Her Period at School? 10 Things Parents Have a Right to Ask For",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-08T11:00:37+05:30",
+      "url": "https://thebetterindia.com/web-stories/health-care/supreme-court-menstrual-health-facilities-schools-parent-checklist-12874556",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/web-stories/health-care/supreme-court-menstrual-health-facilities-schools-parent-checklist-12874556",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "You Paid Your Traffic Fine. But Where Does That Money Actually Go?",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-08T12:06:41+05:30",
+      "url": "https://thebetterindia.com/governance/where-does-traffic-challan-money-go-india-12876007",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/governance/where-does-traffic-challan-money-go-india-12876007",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Your brain has a hidden filter that helps decide which memories to keep",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-08T08:25:08-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "‘Fishing is an art’: as catches dwindle in Cape Verde, a centuries-old craft is under threat",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-08T12:00:38+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/cape-verde-fogo-artisanal-fishing-climate-shark",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/08/cape-verde-fogo-artisanal-fishing-climate-shark",
+          "kind": "primary"
+        }
+      ]
+    }
+  ]
+}
