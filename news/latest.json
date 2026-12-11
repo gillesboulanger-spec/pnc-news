@@ -1,122 +1,79 @@
 {
-  "date": "2026-12-10",
-  "count": 63,
+  "date": "2026-12-11",
+  "count": 40,
   "stories": [
     {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles – video",
-      "source": "Guardian Environment",
-      "language": "English",
-      "seen": "2026-12-09T18:56:35+00:00",
-      "url": "https://www.theguardian.com/environment/video/2026/dec/09/apocalypse-creature-brazilian-octopuses-found-living-in-plastic-bottles-video",
-      "all_sources": [
-        {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/environment/video/2026/dec/09/apocalypse-creature-brazilian-octopuses-found-living-in-plastic-bottles-video",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
       "beat": "Rory - Planet through art",
-      "match": "strong",
+      "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "United States",
-      "title": "9 to 5, Aladdin and more to join National Film Registry",
-      "source": "y101.com",
+      "country": "China",
+      "title": "(Hello Africa) UNESCO listing boosts Chinese cuisine popularity in Nigeria",
+      "source": "shanghainews.net",
       "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://y101.com/music-news/2026-12-09-9-to-5-aladdin-and-more-to-join-national-film-registry/",
+      "seen": "2026-12-10T15:00:00+00:00",
+      "url": "http://www.shanghainews.net/news/279495501/hello-africa-unesco-listing-boosts-chinese-cuisine-popularity-in-nigeria",
       "all_sources": [
         {
-          "outlet": "y101.com",
-          "url": "https://y101.com/music-news/2026-12-09-9-to-5-aladdin-and-more-to-join-national-film-registry/",
+          "outlet": "shanghainews.net",
+          "url": "http://www.shanghainews.net/news/279495501/hello-africa-unesco-listing-boosts-chinese-cuisine-popularity-in-nigeria",
           "kind": "news"
         }
       ]
     },
     {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "A popular superfood could help fight vitamin B12 deficiency",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-10T06:35:19-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
+      "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "",
-      "title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check",
-      "source": "Guardian Environment",
+      "country": "Ghana",
+      "title": "AGI calls for relief for manufacturers as electricity tariffs rise by over 40 %",
+      "source": "myjoyonline.com",
       "language": "English",
-      "seen": "2026-12-08T23:00:51+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
+      "seen": "2026-12-10T15:00:00+00:00",
+      "url": "https://www.myjoyonline.com/agi-calls-for-relief-for-manufacturers-as-electricity-tariffs-rise-by-over-40/",
       "all_sources": [
         {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
-          "kind": "primary"
+          "outlet": "myjoyonline.com",
+          "url": "https://www.myjoyonline.com/agi-calls-for-relief-for-manufacturers-as-electricity-tariffs-rise-by-over-40/",
+          "kind": "news"
         }
       ]
     },
     {
-      "beat": "Unsorted",
+      "beat": "Yejin - Science, Tech & Medicine",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "A resurgence for the soap that grows on trees",
-      "source": "BBC Science & Environment",
+      "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+      "source": "ScienceDaily",
       "language": "English",
-      "seen": "2026-12-09T00:00:08+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "seen": "2026-12-09T20:15:44-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
       "all_sources": [
         {
-          "outlet": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "lead only - trace the original source",
-      "outlets": 1,
-      "country": "",
-      "title": "After the Gulmarg Gondola Scare: Why a Stalled Cable Car Is Rarely as Dangerous as It Feels",
-      "source": "The Better India",
-      "language": "English",
-      "seen": "2026-12-09T17:37:52+05:30",
-      "url": "https://thebetterindia.com/trending/gulmarg-gondola-glitch-cable-car-safety-measures-india-12880731",
-      "all_sources": [
-        {
-          "outlet": "The Better India",
-          "url": "https://thebetterindia.com/trending/gulmarg-gondola-glitch-cable-car-safety-measures-india-12880731",
-          "kind": "lead"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Analysis finds 10 lands used by uncontacted peoples with the most intact primary forests",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-09T06:15:00+00:00",
-      "url": "https://news.mongabay.com/custom-story/2026/12/analysis-finds-10-lands-used-by-uncontacted-peoples-with-the-most-intact-primary-forests/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/custom-story/2026/12/analysis-finds-10-lands-used-by-uncontacted-peoples-with-the-most-intact-primary-forests/",
-          "kind": "primary"
-        },
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/custom-story/2026/12/new-global-analysis-maps-lands-used-by-uncontacted-peoples-with-the-most-forest-loss/",
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
           "kind": "primary"
         }
       ]
@@ -127,35 +84,35 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
-      "source": "ScienceDaily",
+      "title": "An Asian flying snake turns up in Cameroon, puzzling scientists",
+      "source": "Mongabay",
       "language": "English",
-      "seen": "2026-12-08T22:53:33-05:00",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+      "seen": "2026-12-10T19:54:50+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/an-asian-flying-snake-turns-up-in-cameroon-puzzling-scientists/",
       "all_sources": [
         {
-          "outlet": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/an-asian-flying-snake-turns-up-in-cameroon-puzzling-scientists/",
           "kind": "primary"
         }
       ]
     },
     {
-      "beat": "Makeda - Planet & Crisis",
+      "beat": "Caio - Society & Culture",
       "match": "strong",
-      "status": "needs a second source",
+      "status": "lead only - trace the original source",
       "outlets": 1,
-      "country": "Australia",
-      "title": "Australian Wildlife Experience",
-      "source": "c913.com.au",
+      "country": "",
+      "title": "Are We Giving Our Children Enough Time to Play? Here’s What 4000+ Kids Across India Told Us",
+      "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://c913.com.au/event/australian-wildlife-experience",
+      "seen": "2026-12-10T19:02:32+05:30",
+      "url": "https://thebetterindia.com/parenting/free-play-for-children-importance-india-12895987",
       "all_sources": [
         {
-          "outlet": "c913.com.au",
-          "url": "https://c913.com.au/event/australian-wildlife-experience",
-          "kind": "news"
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/parenting/free-play-for-children-importance-india-12895987",
+          "kind": "lead"
         }
       ]
     },
@@ -165,88 +122,16 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Bangladesh’s Livestock Ministry proposes wildlife farming law, raising concerns over conservation",
+      "title": "Armenia’s drive to replant its forests faces hurdles from weak institutions, clashing land interests",
       "source": "Mongabay",
       "language": "English",
-      "seen": "2026-12-09T09:27:20+00:00",
-      "url": "https://news.mongabay.com/2026/12/bangladeshs-livestock-ministry-proposes-wildlife-farming-law-raising-concerns-over-conservation/",
+      "seen": "2026-12-10T17:52:21+00:00",
+      "url": "https://news.mongabay.com/2026/12/armenias-drive-to-replant-its-forests-faces-hurdles-from-weak-institutions-clashing-land-uses/",
       "all_sources": [
         {
           "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/bangladeshs-livestock-ministry-proposes-wildlife-farming-law-raising-concerns-over-conservation/",
+          "url": "https://news.mongabay.com/2026/12/armenias-drive-to-replant-its-forests-faces-hurdles-from-weak-institutions-clashing-land-uses/",
           "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Best Christmas Ever gives 24 families at Golisano Children Hospital $500 gift cards",
-      "source": "winknews.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.winknews.com/news/lee/best-christmas-ever-gives-24-families-at-golisano-childrens-hospital-500-gift-cards/article_ed432388-7232-49da-8ce4-88cf3571b0e3.html",
-      "all_sources": [
-        {
-          "outlet": "winknews.com",
-          "url": "https://www.winknews.com/news/lee/best-christmas-ever-gives-24-families-at-golisano-childrens-hospital-500-gift-cards/article_ed432388-7232-49da-8ce4-88cf3571b0e3.html",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "same article in 4 outlets (one source) - needs a second source",
-      "outlets": 4,
-      "country": "United States",
-      "title": "Billy Ray Cyrus Shares Snapshot From Miley Wedding Day: This Photo Makes Me So Happy",
-      "source": "b100wobb.iheart.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://b100wobb.iheart.com/content/2026-12-09-billy-ray-cyrus-shares-snapshot-from-mileys-wedding-day-this-photo-makes-me-so-happy/",
-      "all_sources": [
-        {
-          "outlet": "b100wobb.iheart.com",
-          "url": "https://b100wobb.iheart.com/content/2026-12-09-billy-ray-cyrus-shares-snapshot-from-mileys-wedding-day-this-photo-makes-me-so-happy/",
-          "kind": "news"
-        },
-        {
-          "outlet": "icons910.iheart.com",
-          "url": "https://icons910.iheart.com/content/2026-12-09-billy-ray-cyrus-shares-snapshot-from-mileys-wedding-day-this-photo-makes-me-so-happy/",
-          "kind": "news"
-        },
-        {
-          "outlet": "99kisscountry.iheart.com",
-          "url": "https://99kisscountry.iheart.com/content/2026-12-09-billy-ray-cyrus-shares-snapshot-from-mileys-wedding-day-this-photo-makes-me-so-happy/",
-          "kind": "news"
-        },
-        {
-          "outlet": "aggie96.iheart.com",
-          "url": "https://aggie96.iheart.com/content/2026-12-09-billy-ray-cyrus-shares-snapshot-from-mileys-wedding-day-this-photo-makes-me-so-happy/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Boise Bicycle Project celebrates 20 years of bringing dream bikes to kids",
-      "source": "boisestatepublicradio.org",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.boisestatepublicradio.org/show/idaho-matters/2026-12-09/boise-bicycle-project-dream-bikes",
-      "all_sources": [
-        {
-          "outlet": "boisestatepublicradio.org",
-          "url": "https://www.boisestatepublicradio.org/show/idaho-matters/2026-12-09/boise-bicycle-project-dream-bikes",
-          "kind": "news"
         }
       ]
     },
@@ -270,192 +155,78 @@
       ]
     },
     {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Can blackouts happen underwater too?",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-09T12:45:21+00:00",
-      "url": "https://news.mongabay.com/short-article/2026/12/can-blackouts-happen-underwater-too/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/short-article/2026/12/can-blackouts-happen-underwater-too/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Cocoa Crawl Draws 400+ Visitors To Downtown - Fulton County News",
-      "source": "fultoncountynews.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.fultoncountynews.com/articles/cocoa-crawl-draws-400-visitors-to-downtown/",
-      "all_sources": [
-        {
-          "outlet": "fultoncountynews.com",
-          "url": "https://www.fultoncountynews.com/articles/cocoa-crawl-draws-400-visitors-to-downtown/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
       "beat": "Yejin - Science, Tech & Medicine",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "Australia",
-      "title": "Data Centre Waste Heat in Australian Homes: Could It Work?",
-      "source": "energymatters.com.au",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.energymatters.com.au/renewable-news/data-centre-waste-heat-australia-homes/",
-      "all_sources": [
-        {
-          "outlet": "energymatters.com.au",
-          "url": "https://www.energymatters.com.au/renewable-news/data-centre-waste-heat-australia-homes/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Dow will pay for Louisiana tap water tests for likely cancer-causing toxin after investigation",
-      "source": "Guardian Environment",
-      "language": "English",
-      "seen": "2026-12-09T16:30:03+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin",
-      "all_sources": [
-        {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Unsorted",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Dugongs could play a surprising role in boosting marine carbon storage",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-09T20:37:08+00:00",
-      "url": "https://news.mongabay.com/2026/12/dugongs-could-play-a-surprising-role-in-boosting-marine-carbon-storage/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/dugongs-could-play-a-surprising-role-in-boosting-marine-carbon-storage/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Unsorted",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-      "source": "BBC Science & Environment",
-      "language": "English",
-      "seen": "2026-12-09T01:21:51+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
-      "all_sources": [
-        {
-          "outlet": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Rory - Planet through art",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Esco Arts announces Best of The Year Art awards - Escondido Times - Advocate",
-      "source": "times-advocate.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.times-advocate.com/articles/esco-arts-announces-best-of-the-year-art-awards/",
-      "all_sources": [
-        {
-          "outlet": "times-advocate.com",
-          "url": "https://www.times-advocate.com/articles/esco-arts-announces-best-of-the-year-art-awards/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Rory - Planet through art",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Escondido author Tokeli Baker to talk about her new book - Escondido Times - Advocate",
-      "source": "times-advocate.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.times-advocate.com/articles/escondido-author-tokeli-baker-to-talk-about-her-new-book/",
-      "all_sources": [
-        {
-          "outlet": "times-advocate.com",
-          "url": "https://www.times-advocate.com/articles/escondido-author-tokeli-baker-to-talk-about-her-new-book/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Caio - Society & Culture",
       "match": "strong",
       "status": "lead only - trace the original source",
       "outlets": 1,
       "country": "",
-      "title": "From Teaching in a Cowshed to Winning a $1 Million Prize: 9 Educators We Celebrated in 2026",
+      "title": "Can Hospitals Refuse Emergency Treatment If You Cannot Pay? Understanding Rajasthan’s Right to Health Act",
       "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-09T19:43:50+05:30",
-      "url": "https://thebetterindia.com/education/indian-educators-2026-teachers-education-12881170",
+      "seen": "2026-12-10T17:00:37+05:30",
+      "url": "https://thebetterindia.com/health-care/rajasthan-right-to-health-act-patient-rights-emergency-care-12895544",
       "all_sources": [
         {
           "outlet": "The Better India",
-          "url": "https://thebetterindia.com/education/indian-educators-2026-teachers-education-12881170",
+          "url": "https://thebetterindia.com/health-care/rajasthan-right-to-health-act-patient-rights-emergency-care-12895544",
           "kind": "lead"
         }
       ]
     },
     {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "United States",
-      "title": "Fun Facts About The Month Of December - Fulton County News",
-      "source": "fultoncountynews.com",
+      "country": "",
+      "title": "DNA from soil and streams reveals how life rebounds in a restored rainforest",
+      "source": "Mongabay",
       "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.fultoncountynews.com/articles/fun-facts-about-the-month-of-december/",
+      "seen": "2026-12-10T16:57:27+00:00",
+      "url": "https://news.mongabay.com/2026/12/dna-from-soil-and-streams-reveals-how-life-rebounds-in-a-restored-rainforest/",
       "all_sources": [
         {
-          "outlet": "fultoncountynews.com",
-          "url": "https://www.fultoncountynews.com/articles/fun-facts-about-the-month-of-december/",
-          "kind": "news"
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/dna-from-soil-and-streams-reveals-how-life-rebounds-in-a-restored-rainforest/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Digital rights communities and the concept of third spaces: A personal journey through global interactions",
+      "source": "Global Voices",
+      "language": "English",
+      "seen": "2026-12-10T20:37:11+00:00",
+      "url": "https://globalvoices.org/2026/12/10/digital-rights-communities-and-the-concept-of-third-spaces-a-personal-journey-through-global-interactions/",
+      "all_sources": [
+        {
+          "outlet": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/10/digital-rights-communities-and-the-concept-of-third-spaces-a-personal-journey-through-global-interactions/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-11T08:36:51+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+          "kind": "primary"
         }
       ]
     },
@@ -479,20 +250,20 @@
       ]
     },
     {
-      "beat": "Yejin - Science, Tech & Medicine",
+      "beat": "Makeda - Planet & Crisis",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "Ghana",
-      "title": "Global longevity leaders drive the shift towards predictive, preventative and precision medicine...",
-      "source": "businessghana.com",
+      "country": "United States",
+      "title": "Gov. Evers, DATCP Announce Grant Awards to Support Farmer - Led Conservation and Clean Water Efforts Statewide",
+      "source": "wncy.com",
       "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "http://www.businessghana.com/site/news/general/361236/Global-longevity-leaders-drive-the-shift-towards-predictive,-preventative-and-precision-medicine-...",
+      "seen": "2026-12-10T15:00:00+00:00",
+      "url": "https://wncy.com/2026/12/10/gov-evers-datcp-announce-grant-awards-to-support-farmer-led-conservation-and-clean-water-efforts-statewide/",
       "all_sources": [
         {
-          "outlet": "businessghana.com",
-          "url": "http://www.businessghana.com/site/news/general/361236/Global-longevity-leaders-drive-the-shift-towards-predictive,-preventative-and-precision-medicine-...",
+          "outlet": "wncy.com",
+          "url": "https://wncy.com/2026/12/10/gov-evers-datcp-announce-grant-awards-to-support-farmer-led-conservation-and-clean-water-efforts-statewide/",
           "kind": "news"
         }
       ]
@@ -503,54 +274,35 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Hawaiian coral reefs got big payouts this storm season as insurance gains momentum",
+      "title": "Heat from cities is spilling into protected forests worldwide",
       "source": "Mongabay",
       "language": "English",
-      "seen": "2026-12-09T16:32:10+00:00",
-      "url": "https://news.mongabay.com/2026/12/hawaiian-coral-reefs-got-big-payouts-this-storm-season-as-insurance-gains-momentum/",
+      "seen": "2026-12-11T11:15:20+00:00",
+      "url": "https://news.mongabay.com/2026/12/heat-from-cities-is-spilling-into-protected-forests-worldwide/",
       "all_sources": [
         {
           "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/hawaiian-coral-reefs-got-big-payouts-this-storm-season-as-insurance-gains-momentum/",
+          "url": "https://news.mongabay.com/2026/12/heat-from-cities-is-spilling-into-protected-forests-worldwide/",
           "kind": "primary"
         }
       ]
     },
     {
-      "beat": "Yejin - Science, Tech & Medicine",
+      "beat": "Kiran - Human Spirit",
       "match": "strong",
       "status": "lead only - trace the original source",
       "outlets": 1,
       "country": "",
-      "title": "Hyderabad College Researchers Build a Machine That Turns Salty Water Into Freshwater & Cools the Air",
+      "title": "How Class 9 Student Turned Cardboard Boxes & E-Waste Into a Robot That Helps Teachers",
       "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-09T15:40:59+05:30",
-      "url": "https://thebetterindia.com/innovation/solar-powered-water-desalination-cooling-technology-hyderabad-12879643",
+      "seen": "2026-12-11T12:00:37+05:30",
+      "url": "https://thebetterindia.com/technology/tamil-nadu-student-remote-controlled-robot-from-waste-innovation-12880777",
       "all_sources": [
         {
           "outlet": "The Better India",
-          "url": "https://thebetterindia.com/innovation/solar-powered-water-desalination-cooling-technology-hyderabad-12879643",
+          "url": "https://thebetterindia.com/technology/tamil-nadu-student-remote-controlled-robot-from-waste-innovation-12880777",
           "kind": "lead"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "In Brazil, restoration projects help communities lead on conservation",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-09T14:00:39+00:00",
-      "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
-          "kind": "primary"
         }
       ]
     },
@@ -576,151 +328,18 @@
     {
       "beat": "Makeda - Planet & Crisis",
       "match": "strong",
-      "status": "lead only - trace the original source",
-      "outlets": 1,
-      "country": "",
-      "title": "India’s 9 Small Wild Cats Have Their Own Conservation Stories: Here’s Why They Matter",
-      "source": "The Better India",
-      "language": "English",
-      "seen": "2026-12-09T17:00:37+05:30",
-      "url": "https://thebetterindia.com/wildlife/indias-nine-small-wild-cats-fishing-cat-caracal-12879753",
-      "all_sources": [
-        {
-          "outlet": "The Better India",
-          "url": "https://thebetterindia.com/wildlife/indias-nine-small-wild-cats-fishing-cat-caracal-12879753",
-          "kind": "lead"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Kroger Bonsack celebrates two million dollar upgrade",
-      "source": "k92radio.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://k92radio.com/2026/12/09/kroger-bonsack-celebrates-two-million-dollar-upgrade/",
-      "all_sources": [
-        {
-          "outlet": "k92radio.com",
-          "url": "https://k92radio.com/2026/12/09/kroger-bonsack-celebrates-two-million-dollar-upgrade/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Laura Massage returns to Fountain Hills after a multi - year hiatus",
-      "source": "fhtimes.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "http://www.fhtimes.com/stories/lauras-massage-returns-to-fountain-hills-after-a-multi-year-hiatus,748180",
-      "all_sources": [
-        {
-          "outlet": "fhtimes.com",
-          "url": "http://www.fhtimes.com/stories/lauras-massage-returns-to-fountain-hills-after-a-multi-year-hiatus,748180",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Local nonprofits to consider for end of year giving - Escondido Times - Advocate",
-      "source": "times-advocate.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.times-advocate.com/articles/local-nonprofits-to-consider-for-end-of-year-giving/",
-      "all_sources": [
-        {
-          "outlet": "times-advocate.com",
-          "url": "https://www.times-advocate.com/articles/local-nonprofits-to-consider-for-end-of-year-giving/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "Canada",
-      "title": "Longest serving New to You volunteer turns 100 | The Interior News",
-      "source": "interior-news.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://interior-news.com/2026/12/09/longest-serving-new-to-you-volunteer-turns-100/",
-      "all_sources": [
-        {
-          "outlet": "interior-news.com",
-          "url": "https://interior-news.com/2026/12/09/longest-serving-new-to-you-volunteer-turns-100/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Caio - Society & Culture",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Maryland Lt. Gov. Aruna Miller to lead trade mission to India, target Indian investment",
-      "source": "americanbazaaronline.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://americanbazaaronline.com/2026/12/09/maryland-lt-gov-aruna-miller-to-lead-trade-mission-to-india-target-indian-investment-494228/",
-      "all_sources": [
-        {
-          "outlet": "americanbazaaronline.com",
-          "url": "https://americanbazaaronline.com/2026/12/09/maryland-lt-gov-aruna-miller-to-lead-trade-mission-to-india-target-indian-investment-494228/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "lead only - trace the original source",
-      "outlets": 1,
-      "country": "",
-      "title": "Meena’s Family Lives in a Torn Tent in Delhi. With Rs 450, You Can Help Her Stay Warm This Winter",
-      "source": "The Better India",
-      "language": "English",
-      "seen": "2026-12-09T08:48:48+05:30",
-      "url": "https://thebetterindia.com/changemakers/blanket-donation-delhi-winter-relief-campaign-12877790",
-      "all_sources": [
-        {
-          "outlet": "The Better India",
-          "url": "https://thebetterindia.com/changemakers/blanket-donation-delhi-winter-relief-campaign-12877790",
-          "kind": "lead"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Microplastics and ‘forever chemicals’ increasingly detected in food, says UN report",
-      "source": "Guardian Environment",
+      "title": "Indigenous villages turn against solar plant project in the Philippines, report finds",
+      "source": "Mongabay",
       "language": "English",
-      "seen": "2026-12-10T08:00:22+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report",
+      "seen": "2026-12-11T00:46:43+00:00",
+      "url": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds/",
       "all_sources": [
         {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report",
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds/",
           "kind": "primary"
         }
       ]
@@ -731,15 +350,262 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Mysterious snake collected in 1965 turns out to be an entirely new species",
+      "title": "Indonesia rescue center to open new Bangka slow loris facility, urges review of ‘possibly extinct’ status",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-11T03:44:57+00:00",
+      "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Kichwa farmers fight against agrochemicals in the Ecuadorian Amazon",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T18:45:40+00:00",
+      "url": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Latin American communities bet on growing food without harming the soil",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-11T00:05:58+00:00",
+      "url": "https://news.mongabay.com/2026/12/latin-american-communities-food-without-harming-soil/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/latin-american-communities-food-without-harming-soil/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Malaysia touts palm oil-derived coolant that could help data centers cut water use",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T15:07:55+00:00",
+      "url": "https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Maldives president declares state of disaster as Cyclone Kaani approaches",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T18:59:06+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Masdar signs PPA for 400MW floating solar plant in Malaysia",
+      "source": "power-technology.com",
+      "language": "English",
+      "seen": "2026-12-10T15:00:00+00:00",
+      "url": "https://www.power-technology.com/news/masdar-ppa-400mw-floating-solar-plant-sarawak/",
+      "all_sources": [
+        {
+          "outlet": "power-technology.com",
+          "url": "https://www.power-technology.com/news/masdar-ppa-400mw-floating-solar-plant-sarawak/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Meet the 8-YO Who Can Recall 763 Bird Species in Under 32 Minutes",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-11T08:00:37+05:30",
+      "url": "https://thebetterindia.com/young-achievers/arpit-akshay-choudhary-8-year-old-birder-pune-bird-walks-12896558",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/young-achievers/arpit-akshay-choudhary-8-year-old-birder-pune-bird-walks-12896558",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
       "source": "ScienceDaily",
       "language": "English",
-      "seen": "2026-12-09T06:23:12-05:00",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+      "seen": "2026-12-10T07:01:33-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
       "all_sources": [
         {
           "outlet": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "No Fan in May, 40% Lower Electricity Bills: 3 Indian Homes Rethinking Energy Use",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-11T11:03:18+05:30",
+      "url": "https://thebetterindia.com/sustainability/energy-conservation-at-home-india-solar-mud-house-12897711",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/sustainability/energy-conservation-at-home-india-solar-mud-house-12897711",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-10T07:14:59-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Red List assessment of plants reveals that many are threatened by conservation challenges",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T22:44:15+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/red-list-assessment-of-plants-reveals-that-many-are-threatened-by-conservation-challenges/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/red-list-assessment-of-plants-reveals-that-many-are-threatened-by-conservation-challenges/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Research to revenue: Udeh clinches Minister of the Year award",
+      "source": "thesun.ng",
+      "language": "English",
+      "seen": "2026-12-10T15:00:00+00:00",
+      "url": "https://thesun.ng/research-to-revenue-udeh-clinches-minister-of-the-year-award/",
+      "all_sources": [
+        {
+          "outlet": "thesun.ng",
+          "url": "https://thesun.ng/research-to-revenue-udeh-clinches-minister-of-the-year-award/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-09T22:10:07-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Scientists predict when to plant native nuts in Southern Africa",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T19:49:50+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/scientists-predict-when-to-plant-native-nuts-in-southern-africa/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/scientists-predict-when-to-plant-native-nuts-in-southern-africa/",
           "kind": "primary"
         }
       ]
@@ -750,7 +616,7 @@
       "status": "lead only - trace the original source",
       "outlets": 1,
       "country": "",
-      "title": "No Coaching, Just Self-Study & ChatGPT: How a 23-YO From Hisar Cracked Haryana Civil Services",
+      "title": "The ChatGPT Strategy Behind How a 23-Year-Old Ranked 5 In Haryana State Commission",
       "source": "The Better India",
       "language": "English",
       "seen": "2026-12-10T13:24:33+05:30",
@@ -764,321 +630,21 @@
       ]
     },
     {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "Canada",
-      "title": "Okanagan charity launches $300K campaign to save animals lives",
-      "source": "vernonmorningstar.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://vernonmorningstar.com/2026/12/09/okanagan-charity-launches-300k-campaign-to-save-animals-lives/",
-      "all_sources": [
-        {
-          "outlet": "vernonmorningstar.com",
-          "url": "https://vernonmorningstar.com/2026/12/09/okanagan-charity-launches-300k-campaign-to-save-animals-lives/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Pakistan’s prized palla: A marine expert on threats to the fish and its future",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-08T23:25:15+00:00",
-      "url": "https://news.mongabay.com/2026/12/pakistans-prized-palla-a-marine-expert-on-threats-to-the-fish-and-its-future/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/pakistans-prized-palla-a-marine-expert-on-threats-to-the-fish-and-its-future/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United Kingdom",
-      "title": "Peatland restoration boost wildlife protection with conservation dog",
-      "source": "heraldscotland.com",
-      "language": "English",
-      "seen": "2026-12-09T15:15:00+00:00",
-      "url": "https://www.heraldscotland.com/news/26802980.peatland-restoration-boost-wildlife-protection-conservation-dog/",
-      "all_sources": [
-        {
-          "outlet": "heraldscotland.com",
-          "url": "https://www.heraldscotland.com/news/26802980.peatland-restoration-boost-wildlife-protection-conservation-dog/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "same article in 4 outlets (one source) - needs a second source",
-      "outlets": 4,
-      "country": "United Kingdom",
-      "title": "Princess of Wales and Mary Berry join children at festive event",
-      "source": "yorkpress.co.uk",
-      "language": "English",
-      "seen": "2026-12-09T15:15:00+00:00",
-      "url": "https://www.yorkpress.co.uk/news/national/26803383.princess-wales-mary-berry-join-children-festive-event/",
-      "all_sources": [
-        {
-          "outlet": "yorkpress.co.uk",
-          "url": "https://www.yorkpress.co.uk/news/national/26803383.princess-wales-mary-berry-join-children-festive-event/",
-          "kind": "news"
-        },
-        {
-          "outlet": "thenorthernecho.co.uk",
-          "url": "https://www.thenorthernecho.co.uk/news/national/26803383.princess-wales-mary-berry-join-children-festive-event/",
-          "kind": "news"
-        },
-        {
-          "outlet": "somersetcountygazette.co.uk",
-          "url": "https://www.somersetcountygazette.co.uk/news/national/26803383.princess-wales-mary-berry-join-children-festive-event/",
-          "kind": "news"
-        },
-        {
-          "outlet": "sthelensstar.co.uk",
-          "url": "https://www.sthelensstar.co.uk/news/national/26803383.princess-wales-mary-berry-join-children-festive-event/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "RCLA launches to strengthen rodeo events and support the volunteers behind them",
-      "source": "thefencepost.com",
-      "language": "English",
-      "seen": "2026-12-09T15:15:00+00:00",
-      "url": "https://www.thefencepost.com/news/rcla-launches-to-strengthen-rodeo-events-and-support-the-volunteers-behind-them/",
-      "all_sources": [
-        {
-          "outlet": "thefencepost.com",
-          "url": "https://www.thefencepost.com/news/rcla-launches-to-strengthen-rodeo-events-and-support-the-volunteers-behind-them/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Repeated island sale listings raise questions over Indonesia’s coastal oversight",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-09T10:45:12+00:00",
-      "url": "https://news.mongabay.com/2026/12/repeated-island-sale-listings-raise-questions-over-indonesias-coastal-oversight/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/repeated-island-sale-listings-raise-questions-over-indonesias-coastal-oversight/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Robert Fredrick McLennan - Escondido Times - Advocate",
-      "source": "times-advocate.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.times-advocate.com/articles/robert-fredrick-mclennan/",
-      "all_sources": [
-        {
-          "outlet": "times-advocate.com",
-          "url": "https://www.times-advocate.com/articles/robert-fredrick-mclennan/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-09T13:07:55+00:00",
-      "url": "https://news.mongabay.com/2026/12/sales-of-exotic-reptiles-as-pets-skyrocket-in-brazil-experts-warn-of-an-environmental-disaster/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/sales-of-exotic-reptiles-as-pets-skyrocket-in-brazil-experts-warn-of-an-environmental-disaster/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Scanning forest canopy offers insights into gaps in Peruvian bird conservation",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-09T12:00:58+00:00",
-      "url": "https://news.mongabay.com/2026/12/scanning-forest-canopy-offers-insights-into-gaps-in-peruvian-bird-conservation/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/scanning-forest-canopy-offers-insights-into-gaps-in-peruvian-bird-conservation/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Storms tear through Paraguay’s capital, killing at least 8 and cutting power to most of the city",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-09T17:17:12+00:00",
-      "url": "https://news.mongabay.com/short-article/2026/12/storms-tear-through-paraguays-capital-killing-at-least-8-and-cutting-power-to-most-of-the-city/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/short-article/2026/12/storms-tear-through-paraguays-capital-killing-at-least-8-and-cutting-power-to-most-of-the-city/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "The best cookbooks of 2026 for every kind of home cook",
-      "source": "wfdd.org",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.wfdd.org/arts/2026-12-09/the-best-cookbooks-of-2026-for-every-kind-of-home-cook",
-      "all_sources": [
-        {
-          "outlet": "wfdd.org",
-          "url": "https://www.wfdd.org/arts/2026-12-09/the-best-cookbooks-of-2026-for-every-kind-of-home-cook",
-          "kind": "news"
-        }
-      ]
-    },
-    {
       "beat": "Yejin - Science, Tech & Medicine",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-      "source": "ScienceDaily",
+      "title": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
+      "source": "Guardian Environment",
       "language": "English",
-      "seen": "2026-12-08T21:50:20-05:00",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+      "seen": "2026-12-10T13:00:28+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
       "all_sources": [
         {
-          "outlet": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
           "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Rory - Planet through art",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Things to do in Minnesota: 7 things to do this weekend (Dec. 11 - 13)",
-      "source": "fox9.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.fox9.com/news/things-do-minnesota-7-things-do-weekend-dec-11-13",
-      "all_sources": [
-        {
-          "outlet": "fox9.com",
-          "url": "https://www.fox9.com/news/things-do-minnesota-7-things-do-weekend-dec-11-13",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Rory - Planet through art",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Two new murals on display at Springfield Mill building",
-      "source": "ky3.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.ky3.com/2026/12/09/two-new-murals-display-springfields-mill-building/",
-      "all_sources": [
-        {
-          "outlet": "ky3.com",
-          "url": "https://www.ky3.com/2026/12/09/two-new-murals-display-springfields-mill-building/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Two sea cucumber species may live a lot longer than fisheries models assumed: Study",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-09T11:35:56+00:00",
-      "url": "https://news.mongabay.com/2026/12/two-sea-cucumber-species-may-live-a-lot-longer-than-fisheries-models-assumed-study/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/two-sea-cucumber-species-may-live-a-lot-longer-than-fisheries-models-assumed-study/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "UAE Aid Agency finances AED 40 million solar power project in the Comoros",
-      "source": "heraldglobe.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "http://www.heraldglobe.com/news/279493792/uae-aid-agency-finances-aed-40-million-solar-power-project-in-the-comoros",
-      "all_sources": [
-        {
-          "outlet": "heraldglobe.com",
-          "url": "http://www.heraldglobe.com/news/279493792/uae-aid-agency-finances-aed-40-million-solar-power-project-in-the-comoros",
-          "kind": "news"
         }
       ]
     },
@@ -1087,16 +653,16 @@
       "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "Ghana",
-      "title": "Vice President Commends MTN Ghana For Expanding Connectivity To Underserved Communities",
-      "source": "businessghana.com",
+      "country": "India",
+      "title": "UK development finance body plans £1. 7bn investment in India by 2031",
+      "source": "business-standard.com",
       "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "http://www.businessghana.com/site/news/Business/361196/Vice-President-Commends-MTN-Ghana-For-Expanding-Connectivity-To-Underserved-Communities",
+      "seen": "2026-12-10T15:00:00+00:00",
+      "url": "https://www.business-standard.com/economy/news/uk-development-finance-body-plans-1-7bn-investment-in-india-by-2031-126121001264_1.html",
       "all_sources": [
         {
-          "outlet": "businessghana.com",
-          "url": "http://www.businessghana.com/site/news/Business/361196/Vice-President-Commends-MTN-Ghana-For-Expanding-Connectivity-To-Underserved-Communities",
+          "outlet": "business-standard.com",
+          "url": "https://www.business-standard.com/economy/news/uk-development-finance-body-plans-1-7bn-investment-in-india-by-2031-126121001264_1.html",
           "kind": "news"
         }
       ]
@@ -1106,17 +672,17 @@
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "United States",
-      "title": "WTOK launches annual Coats for Kids donation drive",
-      "source": "wtok.com",
+      "country": "",
+      "title": "Week in wildlife: a swooping squirrel, a bison rescue and the world’s oldest gopher tortoise",
+      "source": "Guardian Environment",
       "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.wtok.com/2026/12/09/wtok-launches-annual-coats-kids-donation-drive/",
+      "seen": "2026-12-11T08:00:08+00:00",
+      "url": "https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortoise",
       "all_sources": [
         {
-          "outlet": "wtok.com",
-          "url": "https://www.wtok.com/2026/12/09/wtok-launches-annual-coats-kids-donation-drive/",
-          "kind": "news"
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortoise",
+          "kind": "primary"
         }
       ]
     },
@@ -1141,68 +707,11 @@
     },
     {
       "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Winter Wonderland brings real snow and holiday cheer - Escondido Times - Advocate",
-      "source": "times-advocate.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.times-advocate.com/articles/winter-wonderland-brings-real-snow-and-holiday-cheer/",
-      "all_sources": [
-        {
-          "outlet": "times-advocate.com",
-          "url": "https://www.times-advocate.com/articles/winter-wonderland-brings-real-snow-and-holiday-cheer/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Women ranger units in Zimbabwe, South Africa partner to share experiences",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-09T14:42:58+00:00",
-      "url": "https://news.mongabay.com/short-article/2026/12/women-ranger-units-in-zimbabwe-south-africa-partner-to-share-experiences/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/short-article/2026/12/women-ranger-units-in-zimbabwe-south-africa-partner-to-share-experiences/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Wrapping up the holiday at the Empire Mall",
-      "source": "dakotanewsnow.com",
-      "language": "English",
-      "seen": "2026-12-09T23:45:00+00:00",
-      "url": "https://www.dakotanewsnow.com/2026/12/09/wrapping-up-holidays-empire-mall/",
-      "all_sources": [
-        {
-          "outlet": "dakotanewsnow.com",
-          "url": "https://www.dakotanewsnow.com/2026/12/09/wrapping-up-holidays-empire-mall/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "‘Doll’s heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
+      "title": "‘Dolls’ heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
       "source": "Guardian Environment",
       "language": "English",
       "seen": "2026-12-10T05:00:18+00:00",
@@ -1216,20 +725,39 @@
       ]
     },
     {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "‘Landmark’ agreement on managing bluefin tuna adopted at Pacific fisheries summit",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T17:19:47+00:00",
+      "url": "https://news.mongabay.com/2026/12/landmark-agreement-on-managing-bluefin-tuna-adopted-at-pacific-fisheries-summit/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/landmark-agreement-on-managing-bluefin-tuna-adopted-at-pacific-fisheries-summit/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "beat": "Caio - Society & Culture",
       "match": "strong",
       "status": "lead only - trace the original source",
       "outlets": 1,
       "country": "",
-      "title": "‘What I See Now’: How a Young Man With Visual Impairment Found His Voice Through Writing",
+      "title": "‘Your Salvation Is in Getting Educated’: How Her Mother’s Words Shaped Nobel Laureate Navi Pillay",
       "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-09T20:55:13+05:30",
-      "url": "https://thebetterindia.com/changemakers/rishabh-gupta-retinitis-pigmentosa-eye-condition-what-i-see-now-memoir-12881129",
+      "seen": "2026-12-11T15:36:40+05:30",
+      "url": "https://thebetterindia.com/changemakers/navi-pillay-nobel-peace-prize-journey-12898870",
       "all_sources": [
         {
           "outlet": "The Better India",
-          "url": "https://thebetterindia.com/changemakers/rishabh-gupta-retinitis-pigmentosa-eye-condition-what-i-see-now-memoir-12881129",
+          "url": "https://thebetterindia.com/changemakers/navi-pillay-nobel-peace-prize-journey-12898870",
           "kind": "lead"
         }
       ]

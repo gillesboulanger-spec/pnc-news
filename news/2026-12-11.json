@@ -1,0 +1,766 @@
+{
+  "date": "2026-12-11",
+  "count": 40,
+  "stories": [
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "China",
+      "title": "(Hello Africa) UNESCO listing boosts Chinese cuisine popularity in Nigeria",
+      "source": "shanghainews.net",
+      "language": "English",
+      "seen": "2026-12-10T15:00:00+00:00",
+      "url": "http://www.shanghainews.net/news/279495501/hello-africa-unesco-listing-boosts-chinese-cuisine-popularity-in-nigeria",
+      "all_sources": [
+        {
+          "outlet": "shanghainews.net",
+          "url": "http://www.shanghainews.net/news/279495501/hello-africa-unesco-listing-boosts-chinese-cuisine-popularity-in-nigeria",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "A popular superfood could help fight vitamin B12 deficiency",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-10T06:35:19-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Ghana",
+      "title": "AGI calls for relief for manufacturers as electricity tariffs rise by over 40 %",
+      "source": "myjoyonline.com",
+      "language": "English",
+      "seen": "2026-12-10T15:00:00+00:00",
+      "url": "https://www.myjoyonline.com/agi-calls-for-relief-for-manufacturers-as-electricity-tariffs-rise-by-over-40/",
+      "all_sources": [
+        {
+          "outlet": "myjoyonline.com",
+          "url": "https://www.myjoyonline.com/agi-calls-for-relief-for-manufacturers-as-electricity-tariffs-rise-by-over-40/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-09T20:15:44-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "An Asian flying snake turns up in Cameroon, puzzling scientists",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T19:54:50+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/an-asian-flying-snake-turns-up-in-cameroon-puzzling-scientists/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/an-asian-flying-snake-turns-up-in-cameroon-puzzling-scientists/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Are We Giving Our Children Enough Time to Play? Here’s What 4000+ Kids Across India Told Us",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-10T19:02:32+05:30",
+      "url": "https://thebetterindia.com/parenting/free-play-for-children-importance-india-12895987",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/parenting/free-play-for-children-importance-india-12895987",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Armenia’s drive to replant its forests faces hurdles from weak institutions, clashing land interests",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T17:52:21+00:00",
+      "url": "https://news.mongabay.com/2026/12/armenias-drive-to-replant-its-forests-faces-hurdles-from-weak-institutions-clashing-land-uses/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/armenias-drive-to-replant-its-forests-faces-hurdles-from-weak-institutions-clashing-land-uses/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Brazil’s Pataxó Indigenous people face continued violence as encroachment advances on their Bahia land",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T07:00:54+00:00",
+      "url": "https://news.mongabay.com/2026/12/brazils-pataxo-indigenous-people-face-continued-violence-as-encroachment-advances-on-their-bahia-land/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/brazils-pataxo-indigenous-people-face-continued-violence-as-encroachment-advances-on-their-bahia-land/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Can Hospitals Refuse Emergency Treatment If You Cannot Pay? Understanding Rajasthan’s Right to Health Act",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-10T17:00:37+05:30",
+      "url": "https://thebetterindia.com/health-care/rajasthan-right-to-health-act-patient-rights-emergency-care-12895544",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/health-care/rajasthan-right-to-health-act-patient-rights-emergency-care-12895544",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "DNA from soil and streams reveals how life rebounds in a restored rainforest",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T16:57:27+00:00",
+      "url": "https://news.mongabay.com/2026/12/dna-from-soil-and-streams-reveals-how-life-rebounds-in-a-restored-rainforest/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/dna-from-soil-and-streams-reveals-how-life-rebounds-in-a-restored-rainforest/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Digital rights communities and the concept of third spaces: A personal journey through global interactions",
+      "source": "Global Voices",
+      "language": "English",
+      "seen": "2026-12-10T20:37:11+00:00",
+      "url": "https://globalvoices.org/2026/12/10/digital-rights-communities-and-the-concept-of-third-spaces-a-personal-journey-through-global-interactions/",
+      "all_sources": [
+        {
+          "outlet": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/10/digital-rights-communities-and-the-concept-of-third-spaces-a-personal-journey-through-global-interactions/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-11T08:36:51+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Ghana could earn millions from verified reductions in deforestation",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T05:15:52+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Gov. Evers, DATCP Announce Grant Awards to Support Farmer - Led Conservation and Clean Water Efforts Statewide",
+      "source": "wncy.com",
+      "language": "English",
+      "seen": "2026-12-10T15:00:00+00:00",
+      "url": "https://wncy.com/2026/12/10/gov-evers-datcp-announce-grant-awards-to-support-farmer-led-conservation-and-clean-water-efforts-statewide/",
+      "all_sources": [
+        {
+          "outlet": "wncy.com",
+          "url": "https://wncy.com/2026/12/10/gov-evers-datcp-announce-grant-awards-to-support-farmer-led-conservation-and-clean-water-efforts-statewide/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Heat from cities is spilling into protected forests worldwide",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-11T11:15:20+00:00",
+      "url": "https://news.mongabay.com/2026/12/heat-from-cities-is-spilling-into-protected-forests-worldwide/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/heat-from-cities-is-spilling-into-protected-forests-worldwide/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "How Class 9 Student Turned Cardboard Boxes & E-Waste Into a Robot That Helps Teachers",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-11T12:00:37+05:30",
+      "url": "https://thebetterindia.com/technology/tamil-nadu-student-remote-controlled-robot-from-waste-innovation-12880777",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/technology/tamil-nadu-student-remote-controlled-robot-from-waste-innovation-12880777",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "In Chile’s volcanic highlands, a tiny scorpion emerges as a new species",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T05:57:52+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Indigenous villages turn against solar plant project in the Philippines, report finds",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-11T00:46:43+00:00",
+      "url": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Indonesia rescue center to open new Bangka slow loris facility, urges review of ‘possibly extinct’ status",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-11T03:44:57+00:00",
+      "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Kichwa farmers fight against agrochemicals in the Ecuadorian Amazon",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T18:45:40+00:00",
+      "url": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Latin American communities bet on growing food without harming the soil",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-11T00:05:58+00:00",
+      "url": "https://news.mongabay.com/2026/12/latin-american-communities-food-without-harming-soil/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/latin-american-communities-food-without-harming-soil/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Malaysia touts palm oil-derived coolant that could help data centers cut water use",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T15:07:55+00:00",
+      "url": "https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Maldives president declares state of disaster as Cyclone Kaani approaches",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T18:59:06+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Masdar signs PPA for 400MW floating solar plant in Malaysia",
+      "source": "power-technology.com",
+      "language": "English",
+      "seen": "2026-12-10T15:00:00+00:00",
+      "url": "https://www.power-technology.com/news/masdar-ppa-400mw-floating-solar-plant-sarawak/",
+      "all_sources": [
+        {
+          "outlet": "power-technology.com",
+          "url": "https://www.power-technology.com/news/masdar-ppa-400mw-floating-solar-plant-sarawak/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Meet the 8-YO Who Can Recall 763 Bird Species in Under 32 Minutes",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-11T08:00:37+05:30",
+      "url": "https://thebetterindia.com/young-achievers/arpit-akshay-choudhary-8-year-old-birder-pune-bird-walks-12896558",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/young-achievers/arpit-akshay-choudhary-8-year-old-birder-pune-bird-walks-12896558",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-10T07:01:33-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "No Fan in May, 40% Lower Electricity Bills: 3 Indian Homes Rethinking Energy Use",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-11T11:03:18+05:30",
+      "url": "https://thebetterindia.com/sustainability/energy-conservation-at-home-india-solar-mud-house-12897711",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/sustainability/energy-conservation-at-home-india-solar-mud-house-12897711",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-10T07:14:59-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Red List assessment of plants reveals that many are threatened by conservation challenges",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T22:44:15+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/red-list-assessment-of-plants-reveals-that-many-are-threatened-by-conservation-challenges/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/red-list-assessment-of-plants-reveals-that-many-are-threatened-by-conservation-challenges/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Research to revenue: Udeh clinches Minister of the Year award",
+      "source": "thesun.ng",
+      "language": "English",
+      "seen": "2026-12-10T15:00:00+00:00",
+      "url": "https://thesun.ng/research-to-revenue-udeh-clinches-minister-of-the-year-award/",
+      "all_sources": [
+        {
+          "outlet": "thesun.ng",
+          "url": "https://thesun.ng/research-to-revenue-udeh-clinches-minister-of-the-year-award/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-09T22:10:07-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Scientists predict when to plant native nuts in Southern Africa",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T19:49:50+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/scientists-predict-when-to-plant-native-nuts-in-southern-africa/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/scientists-predict-when-to-plant-native-nuts-in-southern-africa/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "The ChatGPT Strategy Behind How a 23-Year-Old Ranked 5 In Haryana State Commission",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-10T13:24:33+05:30",
+      "url": "https://thebetterindia.com/governance/chhavi-sardana-chatgpt-haryana-civil-services-rank-5-12888440",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/governance/chhavi-sardana-chatgpt-haryana-civil-services-rank-5-12888440",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-10T13:00:28+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "India",
+      "title": "UK development finance body plans £1. 7bn investment in India by 2031",
+      "source": "business-standard.com",
+      "language": "English",
+      "seen": "2026-12-10T15:00:00+00:00",
+      "url": "https://www.business-standard.com/economy/news/uk-development-finance-body-plans-1-7bn-investment-in-india-by-2031-126121001264_1.html",
+      "all_sources": [
+        {
+          "outlet": "business-standard.com",
+          "url": "https://www.business-standard.com/economy/news/uk-development-finance-body-plans-1-7bn-investment-in-india-by-2031-126121001264_1.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Week in wildlife: a swooping squirrel, a bison rescue and the world’s oldest gopher tortoise",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-11T08:00:08+00:00",
+      "url": "https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortoise",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortoise",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Why Researchers in Assam Are Excited About the First Nests of a Bird That Swims Like a Snake",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-10T14:58:45+05:30",
+      "url": "https://thebetterindia.com/wildlife/assam-first-oriental-darter-breeding-colony-12892203",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/wildlife/assam-first-oriental-darter-breeding-colony-12892203",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "‘Dolls’ heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-10T05:00:18+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "‘Landmark’ agreement on managing bluefin tuna adopted at Pacific fisheries summit",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-10T17:19:47+00:00",
+      "url": "https://news.mongabay.com/2026/12/landmark-agreement-on-managing-bluefin-tuna-adopted-at-pacific-fisheries-summit/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/landmark-agreement-on-managing-bluefin-tuna-adopted-at-pacific-fisheries-summit/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "‘Your Salvation Is in Getting Educated’: How Her Mother’s Words Shaped Nobel Laureate Navi Pillay",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-11T15:36:40+05:30",
+      "url": "https://thebetterindia.com/changemakers/navi-pillay-nobel-peace-prize-journey-12898870",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/changemakers/navi-pillay-nobel-peace-prize-journey-12898870",
+          "kind": "lead"
+        }
+      ]
+    }
+  ]
+}
