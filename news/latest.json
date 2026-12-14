@@ -1,7 +1,98 @@
 {
-  "date": "2026-12-13",
-  "count": 15,
+  "date": "2026-12-14",
+  "count": 27,
   "stories": [
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "4 outlets - check they're independent",
+      "outlets": 4,
+      "country": "United States",
+      "title": "Six Million Dollar Man Lee Majors dies at 87",
+      "source": "cnycentral.com",
+      "language": "English",
+      "seen": "2026-12-13T16:45:00+00:00",
+      "url": "https://cnycentral.com/news/nation-world/six-million-dollar-man-lee-majors-dies-at-87-hollywood-faith-lupus-research-alliance-houston-hospice-gunsmoke-alfred-hitchcock-hour-the-big-valley-johnny-major-golden-globe",
+      "all_sources": [
+        {
+          "outlet": "cnycentral.com",
+          "url": "https://cnycentral.com/news/nation-world/six-million-dollar-man-lee-majors-dies-at-87-hollywood-faith-lupus-research-alliance-houston-hospice-gunsmoke-alfred-hitchcock-hour-the-big-valley-johnny-major-golden-globe",
+          "kind": "news"
+        },
+        {
+          "outlet": "dallassun.com",
+          "url": "http://www.dallassun.com/news/279501263/lee-majors-the-six-million-dollar-man-and-the-fall-guy-star-dies-at-87",
+          "kind": "news"
+        },
+        {
+          "outlet": "fox4beaumont.com",
+          "url": "https://fox4beaumont.com/news/nation-world/six-million-dollar-man-lee-majors-dies-at-87-hollywood-faith-lupus-research-alliance-houston-hospice-gunsmoke-alfred-hitchcock-hour-the-big-valley-johnny-major-golden-globe",
+          "kind": "news"
+        },
+        {
+          "outlet": "wgme.com",
+          "url": "https://wgme.com/news/nation-world/six-million-dollar-man-lee-majors-dies-at-87-hollywood-faith-lupus-research-alliance-houston-hospice-gunsmoke-alfred-hitchcock-hour-the-big-valley-johnny-major-golden-globe",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "'You Cannot Have a Wild Tiger Without Its Habitat': M K Ranjitsinh on the Future of Conservation",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-14T13:35:50+05:30",
+      "url": "https://thebetterindia.com/changemakers/india-tiger-conservation-project-tiger-mk-ranjitsinh-jhala-iucn-species-survival-commissions-lifetime-achievement-award-12906638",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/changemakers/india-tiger-conservation-project-tiger-mk-ranjitsinh-jhala-iucn-species-survival-commissions-lifetime-achievement-award-12906638",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "11 Indian Films That Told Stories of Courage, Culture & Communities This Year",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-13T19:00:38+05:30",
+      "url": "https://thebetterindia.com/culture/indian-films-forgotten-history-folk-heritage-2026-12895964",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/culture/indian-films-forgotten-history-folk-heritage-2026-12895964",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "A royal week to remember for IoM Fire Service",
+      "source": "manxradio.com",
+      "language": "English",
+      "seen": "2026-12-13T16:45:00+00:00",
+      "url": "https://www.manxradio.com/news/isle-of-man-news/a-royal-week-to-remember-for-iom-fire-service/",
+      "all_sources": [
+        {
+          "outlet": "manxradio.com",
+          "url": "https://www.manxradio.com/news/isle-of-man-news/a-royal-week-to-remember-for-iom-fire-service/",
+          "kind": "news"
+        }
+      ]
+    },
     {
       "beat": "Makeda - Planet & Crisis",
       "match": "strong",
@@ -22,20 +113,77 @@
       ]
     },
     {
-      "beat": "Yejin - Science, Tech & Medicine",
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-14T04:18:31+00:00",
+      "url": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Asheville welcomes back The Big Fish sculpture after Helene",
+      "source": "wyff4.com",
+      "language": "English",
+      "seen": "2026-12-13T16:45:00+00:00",
+      "url": "https://www.wyff4.com/article/helene-big-fish-asheville-river-arts/74686012",
+      "all_sources": [
+        {
+          "outlet": "wyff4.com",
+          "url": "https://www.wyff4.com/article/helene-big-fish-asheville-river-arts/74686012",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-14T09:03:06+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
       "match": "strong",
       "status": "lead only - trace the original source",
       "outlets": 1,
       "country": "",
-      "title": "Before Clinical Trials Became Standard, This Scientist Tested His Plague Vaccine on Himself in Mumbai",
+      "title": "Beyond FIR: An IPS Officer’s Warmth Helped a 21-YO Abuse Survivor Heal. Her System Backs 17,000+",
       "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-12T10:00:37+05:30",
-      "url": "https://thebetterindia.com/health-care/waldemar-haffkine-plague-vaccine-mumbai-institute-history-12899173",
+      "seen": "2026-12-14T08:00:38+05:30",
+      "url": "https://thebetterindia.com/governance/telangana-bharosa-centres-sexual-abuse-survivor-support-12899938",
       "all_sources": [
         {
           "outlet": "The Better India",
-          "url": "https://thebetterindia.com/health-care/waldemar-haffkine-plague-vaccine-mumbai-institute-history-12899173",
+          "url": "https://thebetterindia.com/governance/telangana-bharosa-centres-sexual-abuse-survivor-support-12899938",
           "kind": "lead"
         }
       ]
@@ -43,38 +191,43 @@
     {
       "beat": "Makeda - Planet & Crisis",
       "match": "strong",
-      "status": "needs a second source",
+      "status": "lead only - trace the original source",
       "outlets": 1,
       "country": "",
-      "title": "Benin outperforms nearly all industrialized nations on new Nature Index",
-      "source": "Mongabay",
+      "title": "Bihar’s Valmiki Tiger Reserve Earns National Recognition as Tiger Numbers Rise From 10 to 54",
+      "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-12T04:32:46+00:00",
-      "url": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/",
+      "seen": "2026-12-14T14:47:57+05:30",
+      "url": "https://thebetterindia.com/wildlife/valmiki-tiger-reserve-national-recognition-wildlife-conservation-12906880",
       "all_sources": [
         {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/",
-          "kind": "primary"
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/wildlife/valmiki-tiger-reserve-national-recognition-wildlife-conservation-12906880",
+          "kind": "lead"
         }
       ]
     },
     {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
-      "source": "Guardian Environment",
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "same article in 2 outlets (one source) - needs a second source",
+      "outlets": 2,
+      "country": "United Kingdom",
+      "title": "Didcot Powerhouse Fund awards £515, 000 to local projects",
+      "source": "oxfordmail.co.uk",
       "language": "English",
-      "seen": "2026-12-12T09:00:31+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+      "seen": "2026-12-13T16:45:00+00:00",
+      "url": "https://www.oxfordmail.co.uk/news/26799857.didcot-powerhouse-fund-awards-515-000-local-projects/",
       "all_sources": [
         {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
-          "kind": "primary"
+          "outlet": "oxfordmail.co.uk",
+          "url": "https://www.oxfordmail.co.uk/news/26799857.didcot-powerhouse-fund-awards-515-000-local-projects/",
+          "kind": "news"
+        },
+        {
+          "outlet": "heraldseries.co.uk",
+          "url": "https://www.heraldseries.co.uk/news/26799857.didcot-powerhouse-fund-awards-515-000-local-projects/",
+          "kind": "news"
         }
       ]
     },
@@ -87,13 +240,51 @@
       "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
       "source": "ScienceDaily",
       "language": "English",
-      "seen": "2026-12-13T03:11:11-05:00",
+      "seen": "2026-12-13T00:47:04-05:00",
       "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
       "all_sources": [
         {
           "outlet": "ScienceDaily",
           "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-13T08:10:55-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "How a Lynchburg mall sparked a global Christmas tradition",
+      "source": "dailypress.com",
+      "language": "English",
+      "seen": "2026-12-13T16:45:00+00:00",
+      "url": "https://www.dailypress.com/2026/12/13/how-a-lynchburg-mall-sparked-a-global-christmas-tradition/",
+      "all_sources": [
+        {
+          "outlet": "dailypress.com",
+          "url": "https://www.dailypress.com/2026/12/13/how-a-lynchburg-mall-sparked-a-global-christmas-tradition/",
+          "kind": "news"
         }
       ]
     },
@@ -117,77 +308,58 @@
       ]
     },
     {
-      "beat": "Caio - Society & Culture",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "India",
-      "title": "Numerology Lucky Number & Colour, 13th December: Saturn Number 8 Lands on a Sunday Review Your Goals Before the Year Slips Away",
-      "source": "timesofindia.indiatimes.com",
-      "language": "English",
-      "seen": "2026-12-13T03:00:00+00:00",
-      "url": "https://timesofindia.indiatimes.com/astrology/numerology-tarot/numerology-lucky-number-colour-13th-december-saturns-number-8-lands-on-a-sundayreview-your-goals-before-the-year-slips-away/articleshow/136585782.cms",
-      "all_sources": [
-        {
-          "outlet": "timesofindia.indiatimes.com",
-          "url": "https://timesofindia.indiatimes.com/astrology/numerology-tarot/numerology-lucky-number-colour-13th-december-saturns-number-8-lands-on-a-sundayreview-your-goals-before-the-year-slips-away/articleshow/136585782.cms",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Pakistan - Germany Textile Partnership - OpEd",
-      "source": "eurasiareview.com",
-      "language": "English",
-      "seen": "2026-12-13T03:00:00+00:00",
-      "url": "https://www.eurasiareview.com/13122026-pakistan-germany-textile-partnership-oped/",
-      "all_sources": [
-        {
-          "outlet": "eurasiareview.com",
-          "url": "https://www.eurasiareview.com/13122026-pakistan-germany-textile-partnership-oped/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
       "beat": "Makeda - Planet & Crisis",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Rare bats get £260,000 home renovation to protect species",
-      "source": "BBC Science & Environment",
+      "title": "In South Africa, sighting of long-lost crab highlights a new way to assess mangrove restoration",
+      "source": "Mongabay",
       "language": "English",
-      "seen": "2026-12-12T07:12:44+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+      "seen": "2026-12-14T06:22:27+00:00",
+      "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
       "all_sources": [
         {
-          "outlet": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
           "kind": "primary"
         }
       ]
     },
     {
-      "beat": "Rory - Planet through art",
+      "beat": "Makeda - Planet & Crisis",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+      "title": "Patrolled by wolves and grazed by bison: a walk in Europe’s last primeval forest",
       "source": "Guardian Environment",
       "language": "English",
-      "seen": "2026-12-12T06:00:33+00:00",
-      "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+      "seen": "2026-12-14T05:00:24+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
       "all_sources": [
         {
           "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+          "url": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Rare species of spider found in Wales for the first time",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-12-13T12:50:20+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
           "kind": "primary"
         }
       ]
@@ -212,20 +384,87 @@
       ]
     },
     {
-      "beat": "Caio - Society & Culture",
+      "beat": "Kiran - Human Spirit",
       "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "Australia",
-      "title": "Stellar panel of sailing talent to inspire at 2027 SheSails Breakfast",
-      "source": "sail-world.com",
+      "country": "United States",
+      "title": "The County Executive Corner: Celebrating Human Rights and Unity in Rockland County | Rockland County Times Newspaper: Real News Since 1888",
+      "source": "rocklandtimes.com",
       "language": "English",
-      "seen": "2026-12-13T03:00:00+00:00",
-      "url": "https://www.sail-world.com/news/302211/Stellar-panel-of-talent-at-SheSails-Breakfast-2027",
+      "seen": "2026-12-13T16:45:00+00:00",
+      "url": "https://rocklandtimes.com/2026/12/13/the-county-executives-corner-celebrating-human-rights-and-unity-in-rockland-county-2/",
       "all_sources": [
         {
-          "outlet": "sail-world.com",
-          "url": "https://www.sail-world.com/news/302211/Stellar-panel-of-talent-at-SheSails-Breakfast-2027",
+          "outlet": "rocklandtimes.com",
+          "url": "https://rocklandtimes.com/2026/12/13/the-county-executives-corner-celebrating-human-rights-and-unity-in-rockland-county-2/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Time itself may have a tiny flaw that no clock can escape",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-13T08:13:20-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Truckloads of giving fill Arciero Sun Santa toy drive in Littleton",
+      "source": "lowellsun.com",
+      "language": "English",
+      "seen": "2026-12-13T16:45:00+00:00",
+      "url": "https://www.lowellsun.com/2026/12/13/truckloads-of-giving-fill-arcieros-sun-santa-toy-drive-in-littleton/",
+      "all_sources": [
+        {
+          "outlet": "lowellsun.com",
+          "url": "https://www.lowellsun.com/2026/12/13/truckloads-of-giving-fill-arcieros-sun-santa-toy-drive-in-littleton/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "What a conservation easement, anyway? | Local News",
+      "source": "dailygazette.com",
+      "language": "English",
+      "seen": "2026-12-13T16:45:00+00:00",
+      "url": "https://www.dailygazette.com/ade/news/local/conservation-easements-explained/article_f8f6c5f5-773c-4179-be8e-24c8c7c8bf62.html",
+      "all_sources": [
+        {
+          "outlet": "dailygazette.com",
+          "url": "https://www.dailygazette.com/ade/news/local/conservation-easements-explained/article_f8f6c5f5-773c-4179-be8e-24c8c7c8bf62.html",
+          "kind": "news"
+        },
+        {
+          "outlet": "dailygazette.com",
+          "url": "https://www.dailygazette.com/hv360/news/local/conservation-easements-explained/article_f8f6c5f5-773c-4179-be8e-24c8c7c8bf62.html",
+          "kind": "news"
+        },
+        {
+          "outlet": "dailygazette.com",
+          "url": "https://www.dailygazette.com/news/local/conservation-easements-explained/article_f8f6c5f5-773c-4179-be8e-24c8c7c8bf62.html",
           "kind": "news"
         }
       ]
@@ -236,35 +475,74 @@
       "status": "lead only - trace the original source",
       "outlets": 1,
       "country": "",
-      "title": "Tired of Moving Air Purifiers Room to Room, Two Fathers Built a Whole-Home Solution Now Used in 150+ Homes",
+      "title": "Who Owns the Rasgulla? How Bengal & Odisha Both Got GI Tags for the Sweet",
       "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-12T12:00:37+05:30",
-      "url": "https://thebetterindia.com/innovation/whole-home-air-purifier-aqi-zero-gurugram-india-12881287",
+      "seen": "2026-12-14T11:00:38+05:30",
+      "url": "https://thebetterindia.com/culture/rasgulla-dispute-gi-tag-recipe-ownership-india-12899832",
       "all_sources": [
         {
           "outlet": "The Better India",
-          "url": "https://thebetterindia.com/innovation/whole-home-air-purifier-aqi-zero-gurugram-india-12881287",
+          "url": "https://thebetterindia.com/culture/rasgulla-dispute-gi-tag-recipe-ownership-india-12899832",
           "kind": "lead"
         }
       ]
     },
     {
-      "beat": "Yejin - Science, Tech & Medicine",
+      "beat": "Caio - Society & Culture",
       "match": "strong",
-      "status": "needs a second source",
+      "status": "lead only - trace the original source",
       "outlets": 1,
       "country": "",
-      "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
-      "source": "ScienceDaily",
+      "title": "Why Teachers Are Bringing Food Into Classrooms",
+      "source": "Reasons to be Cheerful",
       "language": "English",
-      "seen": "2026-12-11T19:41:38-05:00",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
+      "seen": "2026-12-14T08:00:38+00:00",
+      "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
       "all_sources": [
         {
-          "outlet": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
-          "kind": "primary"
+          "outlet": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "same article in 5 outlets (one source) - needs a second source",
+      "outlets": 5,
+      "country": "United States",
+      "title": "World Insights: From APEC to G20, China vision and actions for global economic cooperation",
+      "source": "oklahomastar.com",
+      "language": "English",
+      "seen": "2026-12-13T16:45:00+00:00",
+      "url": "http://www.oklahomastar.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
+      "all_sources": [
+        {
+          "outlet": "oklahomastar.com",
+          "url": "http://www.oklahomastar.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
+          "kind": "news"
+        },
+        {
+          "outlet": "austinglobe.com",
+          "url": "http://www.austinglobe.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
+          "kind": "news"
+        },
+        {
+          "outlet": "bangladeshsun.com",
+          "url": "http://www.bangladeshsun.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
+          "kind": "news"
+        },
+        {
+          "outlet": "batonrougepost.com",
+          "url": "http://www.batonrougepost.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
+          "kind": "news"
+        },
+        {
+          "outlet": "orlandoecho.com",
+          "url": "http://www.orlandoecho.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
+          "kind": "news"
         }
       ]
     },
