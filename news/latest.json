@@ -1,41 +1,7 @@
 {
-  "date": "2026-12-14",
-  "count": 27,
+  "date": "2026-12-15",
+  "count": 65,
   "stories": [
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "4 outlets - check they're independent",
-      "outlets": 4,
-      "country": "United States",
-      "title": "Six Million Dollar Man Lee Majors dies at 87",
-      "source": "cnycentral.com",
-      "language": "English",
-      "seen": "2026-12-13T16:45:00+00:00",
-      "url": "https://cnycentral.com/news/nation-world/six-million-dollar-man-lee-majors-dies-at-87-hollywood-faith-lupus-research-alliance-houston-hospice-gunsmoke-alfred-hitchcock-hour-the-big-valley-johnny-major-golden-globe",
-      "all_sources": [
-        {
-          "outlet": "cnycentral.com",
-          "url": "https://cnycentral.com/news/nation-world/six-million-dollar-man-lee-majors-dies-at-87-hollywood-faith-lupus-research-alliance-houston-hospice-gunsmoke-alfred-hitchcock-hour-the-big-valley-johnny-major-golden-globe",
-          "kind": "news"
-        },
-        {
-          "outlet": "dallassun.com",
-          "url": "http://www.dallassun.com/news/279501263/lee-majors-the-six-million-dollar-man-and-the-fall-guy-star-dies-at-87",
-          "kind": "news"
-        },
-        {
-          "outlet": "fox4beaumont.com",
-          "url": "https://fox4beaumont.com/news/nation-world/six-million-dollar-man-lee-majors-dies-at-87-hollywood-faith-lupus-research-alliance-houston-hospice-gunsmoke-alfred-hitchcock-hour-the-big-valley-johnny-major-golden-globe",
-          "kind": "news"
-        },
-        {
-          "outlet": "wgme.com",
-          "url": "https://wgme.com/news/nation-world/six-million-dollar-man-lee-majors-dies-at-87-hollywood-faith-lupus-research-alliance-houston-hospice-gunsmoke-alfred-hitchcock-hour-the-big-valley-johnny-major-golden-globe",
-          "kind": "news"
-        }
-      ]
-    },
     {
       "beat": "Makeda - Planet & Crisis",
       "match": "strong",
@@ -56,39 +22,20 @@
       ]
     },
     {
-      "beat": "Rory - Planet through art",
-      "match": "strong",
-      "status": "lead only - trace the original source",
-      "outlets": 1,
-      "country": "",
-      "title": "11 Indian Films That Told Stories of Courage, Culture & Communities This Year",
-      "source": "The Better India",
-      "language": "English",
-      "seen": "2026-12-13T19:00:38+05:30",
-      "url": "https://thebetterindia.com/culture/indian-films-forgotten-history-folk-heritage-2026-12895964",
-      "all_sources": [
-        {
-          "outlet": "The Better India",
-          "url": "https://thebetterindia.com/culture/indian-films-forgotten-history-folk-heritage-2026-12895964",
-          "kind": "lead"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
+      "beat": "Caio - Society & Culture",
       "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "United Kingdom",
-      "title": "A royal week to remember for IoM Fire Service",
-      "source": "manxradio.com",
+      "country": "Australia",
+      "title": "A league of their own | Leaders shaping the future of AFLW",
+      "source": "melbournefc.com.au",
       "language": "English",
-      "seen": "2026-12-13T16:45:00+00:00",
-      "url": "https://www.manxradio.com/news/isle-of-man-news/a-royal-week-to-remember-for-iom-fire-service/",
+      "seen": "2026-12-15T04:30:00+00:00",
+      "url": "https://www.melbournefc.com.au/news/2175615/a-league-of-their-own-leaders-shaping-the-future-of-aflw",
       "all_sources": [
         {
-          "outlet": "manxradio.com",
-          "url": "https://www.manxradio.com/news/isle-of-man-news/a-royal-week-to-remember-for-iom-fire-service/",
+          "outlet": "melbournefc.com.au",
+          "url": "https://www.melbournefc.com.au/news/2175615/a-league-of-their-own-leaders-shaping-the-future-of-aflw",
           "kind": "news"
         }
       ]
@@ -96,19 +43,38 @@
     {
       "beat": "Makeda - Planet & Crisis",
       "match": "strong",
-      "status": "lead only - trace the original source",
+      "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "After 7 Nights of Searching in Assam’s Hills, Researchers Discover a New Gecko Species on a Roadside Wall",
-      "source": "The Better India",
+      "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+      "source": "ScienceDaily",
       "language": "English",
-      "seen": "2026-12-13T12:00:38+05:30",
-      "url": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092",
+      "seen": "2026-12-14T08:02:35-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
       "all_sources": [
         {
-          "outlet": "The Better India",
-          "url": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092",
-          "kind": "lead"
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-15T07:52:46-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+          "kind": "primary"
         }
       ]
     },
@@ -132,59 +98,59 @@
       ]
     },
     {
-      "beat": "Rory - Planet through art",
+      "beat": "Makeda - Planet & Crisis",
       "match": "strong",
-      "status": "needs a second source",
+      "status": "lead only - trace the original source",
       "outlets": 1,
-      "country": "United States",
-      "title": "Asheville welcomes back The Big Fish sculpture after Helene",
-      "source": "wyff4.com",
+      "country": "",
+      "title": "An Injured Olive Ridley Swims Again, Thanks to a Maharashtra Artist's Prosthetic Flipper",
+      "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-13T16:45:00+00:00",
-      "url": "https://www.wyff4.com/article/helene-big-fish-asheville-river-arts/74686012",
+      "seen": "2026-12-15T08:00:37+05:30",
+      "url": "https://thebetterindia.com/wildlife/maharashtra-artist-chandrakant-halyal-turtle-conservation-12907788",
       "all_sources": [
         {
-          "outlet": "wyff4.com",
-          "url": "https://www.wyff4.com/article/helene-big-fish-asheville-river-arts/74686012",
-          "kind": "news"
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/wildlife/maharashtra-artist-chandrakant-halyal-turtle-conservation-12907788",
+          "kind": "lead"
         }
       ]
     },
     {
       "beat": "Kiran - Human Spirit",
-      "match": "strong",
+      "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "",
-      "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-      "source": "Guardian Environment",
+      "country": "United States",
+      "title": "Bailey Zimmerman Teams Up With Raising Cane to Give 200 Kids an Early Christmas Surprise",
+      "source": "wkml.com",
       "language": "English",
-      "seen": "2026-12-14T09:03:06+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://wkml.com/2026/12/14/bailey-zimmerman-teams-up-with-raising-canes-to-give-200-kids-an-early-christmas-surprise/",
       "all_sources": [
         {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
-          "kind": "primary"
+          "outlet": "wkml.com",
+          "url": "https://wkml.com/2026/12/14/bailey-zimmerman-teams-up-with-raising-canes-to-give-200-kids-an-early-christmas-surprise/",
+          "kind": "news"
         }
       ]
     },
     {
       "beat": "Caio - Society & Culture",
-      "match": "strong",
-      "status": "lead only - trace the original source",
+      "match": "weak",
+      "status": "needs a second source",
       "outlets": 1,
-      "country": "",
-      "title": "Beyond FIR: An IPS Officer’s Warmth Helped a 21-YO Abuse Survivor Heal. Her System Backs 17,000+",
-      "source": "The Better India",
+      "country": "United States",
+      "title": "Best Kwanzaa food recipe",
+      "source": "oneidadispatch.com",
       "language": "English",
-      "seen": "2026-12-14T08:00:38+05:30",
-      "url": "https://thebetterindia.com/governance/telangana-bharosa-centres-sexual-abuse-survivor-support-12899938",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://www.oneidadispatch.com/2026/12/14/best-kwanzaa-food-recipe/",
       "all_sources": [
         {
-          "outlet": "The Better India",
-          "url": "https://thebetterindia.com/governance/telangana-bharosa-centres-sexual-abuse-survivor-support-12899938",
-          "kind": "lead"
+          "outlet": "oneidadispatch.com",
+          "url": "https://www.oneidadispatch.com/2026/12/14/best-kwanzaa-food-recipe/",
+          "kind": "news"
         }
       ]
     },
@@ -210,23 +176,18 @@
     {
       "beat": "Kiran - Human Spirit",
       "match": "weak",
-      "status": "same article in 2 outlets (one source) - needs a second source",
-      "outlets": 2,
-      "country": "United Kingdom",
-      "title": "Didcot Powerhouse Fund awards £515, 000 to local projects",
-      "source": "oxfordmail.co.uk",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Grenada",
+      "title": "Bodybuilding returns to Grenada after 9 years",
+      "source": "nowgrenada.com",
       "language": "English",
-      "seen": "2026-12-13T16:45:00+00:00",
-      "url": "https://www.oxfordmail.co.uk/news/26799857.didcot-powerhouse-fund-awards-515-000-local-projects/",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://nowgrenada.com/2026/12/bodybuilding-returns-to-grenada-after-9-years/",
       "all_sources": [
         {
-          "outlet": "oxfordmail.co.uk",
-          "url": "https://www.oxfordmail.co.uk/news/26799857.didcot-powerhouse-fund-awards-515-000-local-projects/",
-          "kind": "news"
-        },
-        {
-          "outlet": "heraldseries.co.uk",
-          "url": "https://www.heraldseries.co.uk/news/26799857.didcot-powerhouse-fund-awards-515-000-local-projects/",
+          "outlet": "nowgrenada.com",
+          "url": "https://nowgrenada.com/2026/12/bodybuilding-returns-to-grenada-after-9-years/",
           "kind": "news"
         }
       ]
@@ -237,34 +198,34 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
       "source": "ScienceDaily",
       "language": "English",
-      "seen": "2026-12-13T00:47:04-05:00",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "seen": "2026-12-14T21:53:57-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
       "all_sources": [
         {
           "outlet": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
           "kind": "primary"
         }
       ]
     },
     {
-      "beat": "Makeda - Planet & Crisis",
+      "beat": "Yejin - Science, Tech & Medicine",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
-      "source": "ScienceDaily",
+      "title": "DNA swabs reveal vultures’ mysterious eating habits, and whales are on the menu",
+      "source": "Mongabay",
       "language": "English",
-      "seen": "2026-12-13T08:10:55-05:00",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+      "seen": "2026-12-14T19:34:51+00:00",
+      "url": "https://news.mongabay.com/2026/12/dna-swabs-reveal-vultures-mysterious-eating-habits-and-whales-are-on-the-menu/",
       "all_sources": [
         {
-          "outlet": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/dna-swabs-reveal-vultures-mysterious-eating-habits-and-whales-are-on-the-menu/",
           "kind": "primary"
         }
       ]
@@ -275,16 +236,73 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "United States",
-      "title": "How a Lynchburg mall sparked a global Christmas tradition",
-      "source": "dailypress.com",
+      "title": "Deubrook Out - of - School - Time Committee Forming",
+      "source": "brookingsradio.com",
       "language": "English",
-      "seen": "2026-12-13T16:45:00+00:00",
-      "url": "https://www.dailypress.com/2026/12/13/how-a-lynchburg-mall-sparked-a-global-christmas-tradition/",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://www.brookingsradio.com/news/deubrook-out-of-school-time-committee-forming/",
       "all_sources": [
         {
-          "outlet": "dailypress.com",
-          "url": "https://www.dailypress.com/2026/12/13/how-a-lynchburg-mall-sparked-a-global-christmas-tradition/",
+          "outlet": "brookingsradio.com",
+          "url": "https://www.brookingsradio.com/news/deubrook-out-of-school-time-committee-forming/",
           "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Dorothy Ruth Healy, 83 | Port City Daily",
+      "source": "portcitydaily.com",
+      "language": "English",
+      "seen": "2026-12-15T03:30:00+00:00",
+      "url": "https://portcitydaily.com/obits/2026/12/14/dorothy-ruth-healy-83/",
+      "all_sources": [
+        {
+          "outlet": "portcitydaily.com",
+          "url": "https://portcitydaily.com/obits/2026/12/14/dorothy-ruth-healy-83/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Eamonn Holmes gets the Belfast funeral he wished for, in the church where he was baptised",
+      "source": "aol.co.uk",
+      "language": "English",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://www.aol.co.uk/articles/eamonn-holmes-gets-belfast-funeral-170036000.html",
+      "all_sources": [
+        {
+          "outlet": "aol.co.uk",
+          "url": "https://www.aol.co.uk/articles/eamonn-holmes-gets-belfast-funeral-170036000.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Edible Spoons, Rs 100 Coaching & AI Lessons for Seniors: 12 Indian Startups We Loved in 2026",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-15T19:02:23+05:30",
+      "url": "https://thebetterindia.com/startup/indian-startups-2026-innovations-social-impact-12911648",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/startup/indian-startups-2026-innovations-social-impact-12911648",
+          "kind": "lead"
         }
       ]
     },
@@ -294,16 +312,130 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
+      "title": "Endangered sloths are being electrocuted in a Brazilian beach town",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-14T16:20:52+00:00",
+      "url": "https://news.mongabay.com/2026/12/endangered-sloths-are-being-electrocuted-in-a-brazilian-beach-town/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/endangered-sloths-are-being-electrocuted-in-a-brazilian-beach-town/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Father Christmas delights children as East Huntspill church bazaar raises nearly £1, 000",
+      "source": "burnham-on-sea.com",
+      "language": "English",
+      "seen": "2026-12-15T04:30:00+00:00",
+      "url": "https://www.burnham-on-sea.com/news/father-christmas-delights-children-as-east-huntspill-church-bazaar-raises-nearly-1000/",
+      "all_sources": [
+        {
+          "outlet": "burnham-on-sea.com",
+          "url": "https://www.burnham-on-sea.com/news/father-christmas-delights-children-as-east-huntspill-church-bazaar-raises-nearly-1000/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Fishback Honors College Faculty Fellows Program launches at SDSU",
+      "source": "brookingsradio.com",
+      "language": "English",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://www.brookingsradio.com/news/fishback-honors-college-faculty-fellows-program-launches-at-sdsu/",
+      "all_sources": [
+        {
+          "outlet": "brookingsradio.com",
+          "url": "https://www.brookingsradio.com/news/fishback-honors-college-faculty-fellows-program-launches-at-sdsu/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Gold coin worth $3, 800 left in Salvation Army kettle in Nebraska",
+      "source": "kyma.com",
+      "language": "English",
+      "seen": "2026-12-15T03:30:00+00:00",
+      "url": "https://kyma.com/news/national-world/2026/12/14/gold-coin-worth-3800-left-in-salvation-army-kettle-in-nebraska/",
+      "all_sources": [
+        {
+          "outlet": "kyma.com",
+          "url": "https://kyma.com/news/national-world/2026/12/14/gold-coin-worth-3800-left-in-salvation-army-kettle-in-nebraska/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Grandmother Touch Invests in Technology to Expand Commercial Cleaning...",
+      "source": "pr-inside.com",
+      "language": "English",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://www.pr-inside.com/grandmother-s-touch-invests-in-technology-to-expand-commercial-cleaning-r5253646.htm",
+      "all_sources": [
+        {
+          "outlet": "pr-inside.com",
+          "url": "https://www.pr-inside.com/grandmother-s-touch-invests-in-technology-to-expand-commercial-cleaning-r5253646.htm",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Guardian telethon helps push charity appeal donations beyond £250,000",
       "source": "Guardian Environment",
       "language": "English",
-      "seen": "2026-12-13T06:00:01+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
+      "seen": "2026-12-15T15:01:38+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/15/guardian-telethon-charity-appeal-donations",
       "all_sources": [
         {
           "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
+          "url": "https://www.theguardian.com/society/2026/dec/15/guardian-telethon-charity-appeal-donations",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Hyderabad Teen Builds Device To Help 10 Himalayan Villages Get Weather Updates Without Internet",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-14T18:20:55+05:30",
+      "url": "https://thebetterindia.com/innovation/aagam-jain-summitsathi-satellite-weather-receiver-12907538",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/innovation/aagam-jain-summitsathi-satellite-weather-receiver-12907538",
+          "kind": "lead"
         }
       ]
     },
@@ -323,6 +455,310 @@
           "outlet": "Mongabay",
           "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
           "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "India",
+      "title": "India heritage tourism plan needs private expertise and public oversight",
+      "source": "business-standard.com",
+      "language": "English",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://www.business-standard.com/opinion/editorial/india-s-heritage-tourism-plan-needs-private-expertise-and-public-oversight-126121401423_1.html",
+      "all_sources": [
+        {
+          "outlet": "business-standard.com",
+          "url": "https://www.business-standard.com/opinion/editorial/india-s-heritage-tourism-plan-needs-private-expertise-and-public-oversight-126121401423_1.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "India’s Top Trending Travel Destination for 2026 Has These 5 Experiences You Can’t Miss",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-15T13:24:46+05:30",
+      "url": "https://thebetterindia.com/travel/coorg-india-top-trending-travel-destination-experiences-guide-12910688",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/travel/coorg-india-top-trending-travel-destination-experiences-guide-12910688",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Inside Taylor Sheridan and wife Nicole historic $320 million ranch that sits on 266, 255 acres",
+      "source": "hellomagazine.com",
+      "language": "English",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://www.hellomagazine.com/homes/940810/inside-taylor-sheridan-historic-320-million-ranch/",
+      "all_sources": [
+        {
+          "outlet": "hellomagazine.com",
+          "url": "https://www.hellomagazine.com/homes/940810/inside-taylor-sheridan-historic-320-million-ranch/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Jumbo squid may invade California waters warmed by El Niño",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-15T13:00:09+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Lenoir County educators receive grants for school gardening projects",
+      "source": "wcti12.com",
+      "language": "English",
+      "seen": "2026-12-15T04:30:00+00:00",
+      "url": "https://wcti12.com/news/local/lenoir-county-educators-receive-grants-for-school-gardening-projects",
+      "all_sources": [
+        {
+          "outlet": "wcti12.com",
+          "url": "https://wcti12.com/news/local/lenoir-county-educators-receive-grants-for-school-gardening-projects",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-15T00:39:41+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Canada",
+      "title": "Local contributions and connections define RWB Nutcracker traditions - Classic107: Winnipeg only dedicated classical and jazz radio station.",
+      "source": "classic107.com",
+      "language": "English",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://classic107.com/articles/local-contributions-and-connections-define-rwbs-nutcracker-traditions",
+      "all_sources": [
+        {
+          "outlet": "classic107.com",
+          "url": "https://classic107.com/articles/local-contributions-and-connections-define-rwbs-nutcracker-traditions",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Monkey Day: New species discoveries and hopeful signs for rare monkeys",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-14T21:46:48+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/monkey-day-new-species-discoveries-and-hopeful-signs-for-rare-monkeys/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/monkey-day-new-species-discoveries-and-hopeful-signs-for-rare-monkeys/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Morrisons shoppers can save up to £70 with Blue Light Card",
+      "source": "witneygazette.co.uk",
+      "language": "English",
+      "seen": "2026-12-15T15:30:00+00:00",
+      "url": "https://www.witneygazette.co.uk/news/national/uk-today/26820255.morrisons-shoppers-can-save-70-blue-light-card/",
+      "all_sources": [
+        {
+          "outlet": "witneygazette.co.uk",
+          "url": "https://www.witneygazette.co.uk/news/national/uk-today/26820255.morrisons-shoppers-can-save-70-blue-light-card/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Mt. St. Mary Neighborhood Health Center brings Christmas joy to more than 100 families & 200 children",
+      "source": "wnypapers.com",
+      "language": "English",
+      "seen": "2026-12-15T03:30:00+00:00",
+      "url": "http://www.wnypapers.com/news/article/current/2026/12/14/167785/mt.-st.-marys-neighborhood-health-center-brings-christmas-joy-to-more-than-100-families-200-children",
+      "all_sources": [
+        {
+          "outlet": "wnypapers.com",
+          "url": "http://www.wnypapers.com/news/article/current/2026/12/14/167785/mt.-st.-marys-neighborhood-health-center-brings-christmas-joy-to-more-than-100-families-200-children",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Music Broth appeals for instrument and cash donations",
+      "source": "glasgowtimes.co.uk",
+      "language": "English",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://www.glasgowtimes.co.uk/news/26816764.music-broth-appeals-instrument-cash-donations/",
+      "all_sources": [
+        {
+          "outlet": "glasgowtimes.co.uk",
+          "url": "https://www.glasgowtimes.co.uk/news/26816764.music-broth-appeals-instrument-cash-donations/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Cambodia",
+      "title": "National RAMP Conclave showcases state - led innovations in digitalisation, sustainability, entrepreneurship and MSME development",
+      "source": "cambodiantimes.com",
+      "language": "English",
+      "seen": "2026-12-15T04:30:00+00:00",
+      "url": "http://www.cambodiantimes.com/news/279504004/national-ramp-conclave-showcases-state-led-innovations-in-digitalisation-sustainability-entrepreneurship-and-msme-development",
+      "all_sources": [
+        {
+          "outlet": "cambodiantimes.com",
+          "url": "http://www.cambodiantimes.com/news/279504004/national-ramp-conclave-showcases-state-led-innovations-in-digitalisation-sustainability-entrepreneurship-and-msme-development",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Nepal task force wants new fund to pay for monkey-damage claims",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-15T03:43:48+00:00",
+      "url": "https://news.mongabay.com/2026/12/nepal-task-force-wants-new-fund-to-pay-for-monkey-damage-claims/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/nepal-task-force-wants-new-fund-to-pay-for-monkey-damage-claims/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "New dog-faced bat species adds to Atlantic Forest’s remarkable biodiversity",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-15T15:02:57+00:00",
+      "url": "https://news.mongabay.com/2026/12/new-dog-faced-bat-species-adds-to-atlantic-forests-remarkable-biodiversity/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/new-dog-faced-bat-species-adds-to-atlantic-forests-remarkable-biodiversity/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "North Alabama children ministry conference to feature Renew",
+      "source": "thealabamabaptist.org",
+      "language": "English",
+      "seen": "2026-12-15T04:30:00+00:00",
+      "url": "https://thealabamabaptist.org/north-alabama-childrens-ministry-conference-to-feature-renew/",
+      "all_sources": [
+        {
+          "outlet": "thealabamabaptist.org",
+          "url": "https://thealabamabaptist.org/north-alabama-childrens-ministry-conference-to-feature-renew/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Belarus",
+      "title": "Our Children nationwide charity campaign to kick off in Belarus on December 15th",
+      "source": "sb.by",
+      "language": "English",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://www.sb.by/en/our-children-nationwide-campaign-to-be-launched-in-belarus-on-december-15th.html",
+      "all_sources": [
+        {
+          "outlet": "sb.by",
+          "url": "https://www.sb.by/en/our-children-nationwide-campaign-to-be-launched-in-belarus-on-december-15th.html",
+          "kind": "news"
         }
       ]
     },
@@ -351,34 +787,53 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Rare species of spider found in Wales for the first time",
-      "source": "BBC Science & Environment",
+      "title": "Protecting wildlife in DRC amid conflict",
+      "source": "Mongabay",
       "language": "English",
-      "seen": "2026-12-13T12:50:20+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+      "seen": "2026-12-14T23:35:01+00:00",
+      "url": "https://news.mongabay.com/2026/12/protecting-wildlife-in-drc-amid-conflict/",
       "all_sources": [
         {
-          "outlet": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/protecting-wildlife-in-drc-amid-conflict/",
           "kind": "primary"
         }
       ]
     },
     {
-      "beat": "Yejin - Science, Tech & Medicine",
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Rajasthan Man Helps 100+ People Earn by Turning Old Tyres Into Life-Size Elephants, Sofas & Swings",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-14T20:20:37+05:30",
+      "url": "https://thebetterindia.com/sustainability/hunar-tribe-rajasthan-waste-upcycling-tribal-livelihoods-12908945",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/sustainability/hunar-tribe-rajasthan-waste-upcycling-tribal-livelihoods-12908945",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
-      "source": "ScienceDaily",
+      "title": "Rio’s ‘pink Amazon’: Fishermen and a biologist team up to document a hidden reef",
+      "source": "Mongabay",
       "language": "English",
-      "seen": "2026-12-12T21:00:44-05:00",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "seen": "2026-12-14T18:24:04+00:00",
+      "url": "https://news.mongabay.com/2026/12/rios-pink-amazon-fishermen-and-a-biologist-team-up-to-document-a-hidden-reef/",
       "all_sources": [
         {
-          "outlet": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/rios-pink-amazon-fishermen-and-a-biologist-team-up-to-document-a-hidden-reef/",
           "kind": "primary"
         }
       ]
@@ -389,15 +844,281 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "United States",
-      "title": "The County Executive Corner: Celebrating Human Rights and Unity in Rockland County | Rockland County Times Newspaper: Real News Since 1888",
-      "source": "rocklandtimes.com",
+      "title": "Robert Bob Keith Knutson, 64 - Enterprise Media",
+      "source": "nhtrib.com",
       "language": "English",
-      "seen": "2026-12-13T16:45:00+00:00",
-      "url": "https://rocklandtimes.com/2026/12/13/the-county-executives-corner-celebrating-human-rights-and-unity-in-rockland-county-2/",
+      "seen": "2026-12-15T04:30:00+00:00",
+      "url": "https://www.nhtrib.com/articles/obituaries-newhamptontribune-2/robert-bob-keith-knutson-64/",
       "all_sources": [
         {
-          "outlet": "rocklandtimes.com",
-          "url": "https://rocklandtimes.com/2026/12/13/the-county-executives-corner-celebrating-human-rights-and-unity-in-rockland-county-2/",
+          "outlet": "nhtrib.com",
+          "url": "https://www.nhtrib.com/articles/obituaries-newhamptontribune-2/robert-bob-keith-knutson-64/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Salvation Army Fox Cities gets ready to distribute gifts through Christmas Toy Shop",
+      "source": "fox969.com",
+      "language": "English",
+      "seen": "2026-12-15T03:30:00+00:00",
+      "url": "https://www.fox969.com/2026/12/14/salvation-army-fox-cities-gets-ready-to-distribute-gifts-through-christmas-toy-shop/",
+      "all_sources": [
+        {
+          "outlet": "fox969.com",
+          "url": "https://www.fox969.com/2026/12/14/salvation-army-fox-cities-gets-ready-to-distribute-gifts-through-christmas-toy-shop/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-14T13:00:52+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "The Gifts That Dont Cost a Dime | 88. 7 The Cross",
+      "source": "887thecross.com",
+      "language": "English",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://887thecross.com/the-gifts-that-dont-cost-a-dime/",
+      "all_sources": [
+        {
+          "outlet": "887thecross.com",
+          "url": "https://887thecross.com/the-gifts-that-dont-cost-a-dime/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "The Prattsville Scoop: The Christmas / New Year holiday and thinking of others",
+      "source": "dailygazette.com",
+      "language": "English",
+      "seen": "2026-12-15T04:30:00+00:00",
+      "url": "https://www.dailygazette.com/hv360/hv360/the-prattsville-scoop-the-christmas-new-years-holiday-and-thinking-of-others/article_50412929-6074-469b-8ea3-ad4f7defd73c.html",
+      "all_sources": [
+        {
+          "outlet": "dailygazette.com",
+          "url": "https://www.dailygazette.com/hv360/hv360/the-prattsville-scoop-the-christmas-new-years-holiday-and-thinking-of-others/article_50412929-6074-469b-8ea3-ad4f7defd73c.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Australia",
+      "title": "The power of people coming together",
+      "source": "spicenews.com.au",
+      "language": "English",
+      "seen": "2026-12-15T04:30:00+00:00",
+      "url": "https://www.spicenews.com.au/spice-loves/opinion/the-power-of-people-coming-together/",
+      "all_sources": [
+        {
+          "outlet": "spicenews.com.au",
+          "url": "https://www.spicenews.com.au/spice-loves/opinion/the-power-of-people-coming-together/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "The women keeping Kashmir’s floating gardens alive",
+      "source": "Shareable",
+      "language": "English",
+      "seen": "2026-12-15T16:02:39+00:00",
+      "url": "https://www.shareable.net/the-women-keeping-kashmirs-floating-gardens-alive/",
+      "all_sources": [
+        {
+          "outlet": "Shareable",
+          "url": "https://www.shareable.net/the-women-keeping-kashmirs-floating-gardens-alive/",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "The women tracking jaguars in Mexico’s last rainforests",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-15T07:44:14+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/the-women-tracking-jaguars-in-mexicos-last-rainforests/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/the-women-tracking-jaguars-in-mexicos-last-rainforests/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Theresa Ann (Sisco) Dunekacke of Table Rock",
+      "source": "mscnews.net",
+      "language": "English",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://mscnews.net/obituaries/970926",
+      "all_sources": [
+        {
+          "outlet": "mscnews.net",
+          "url": "https://mscnews.net/obituaries/970926",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "This bizarre snail has been rocking the same hairdo for 99 million years",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-15T07:27:29-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Tiverton Market House clock restored in £15, 000 project",
+      "source": "midweekherald.co.uk",
+      "language": "English",
+      "seen": "2026-12-15T04:30:00+00:00",
+      "url": "https://www.midweekherald.co.uk/news/26817211.tiverton-market-house-clock-restored-15-000-project/",
+      "all_sources": [
+        {
+          "outlet": "midweekherald.co.uk",
+          "url": "https://www.midweekherald.co.uk/news/26817211.tiverton-market-house-clock-restored-15-000-project/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Today’s Cooking Oil Could Become Tomorrow’s Soap",
+      "source": "Reasons to be Cheerful",
+      "language": "English",
+      "seen": "2026-12-15T08:00:47+00:00",
+      "url": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
+      "all_sources": [
+        {
+          "outlet": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Triathlon trailblazer Branagan grabs T100 glory in Qatar",
+      "source": "islingtongazette.co.uk",
+      "language": "English",
+      "seen": "2026-12-15T11:45:00+00:00",
+      "url": "https://www.islingtongazette.co.uk/news/26818907.triathlon-trailblazer-branagan-grabs-t100-glory-qatar/",
+      "all_sources": [
+        {
+          "outlet": "islingtongazette.co.uk",
+          "url": "https://www.islingtongazette.co.uk/news/26818907.triathlon-trailblazer-branagan-grabs-t100-glory-qatar/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Trump’s Baaja law will fast-track controversial gas pipeline projects",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-14T11:00:19+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Warnock Offers Full Support to Gov - Elect Bottoms to Expand Medicaid",
+      "source": "thecitizen.com",
+      "language": "English",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://thecitizen.com/2026/12/14/warnock-offers-full-support-to-gov-elect-bottoms-to-expand-medicaid/",
+      "all_sources": [
+        {
+          "outlet": "thecitizen.com",
+          "url": "https://thecitizen.com/2026/12/14/warnock-offers-full-support-to-gov-elect-bottoms-to-expand-medicaid/",
           "kind": "news"
         }
       ]
@@ -408,15 +1129,15 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Time itself may have a tiny flaw that no clock can escape",
-      "source": "ScienceDaily",
+      "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
+      "source": "BBC Science & Environment",
       "language": "English",
-      "seen": "2026-12-13T08:13:20-05:00",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+      "seen": "2026-12-15T13:46:54+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
       "all_sources": [
         {
-          "outlet": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
           "kind": "primary"
         }
       ]
@@ -427,44 +1148,15 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "United States",
-      "title": "Truckloads of giving fill Arciero Sun Santa toy drive in Littleton",
-      "source": "lowellsun.com",
+      "title": "West Baton Rouge Chamber Celebrates 2026 Growth and 2027 Plans",
+      "source": "talk1073.com",
       "language": "English",
-      "seen": "2026-12-13T16:45:00+00:00",
-      "url": "https://www.lowellsun.com/2026/12/13/truckloads-of-giving-fill-arcieros-sun-santa-toy-drive-in-littleton/",
+      "seen": "2026-12-14T17:45:00+00:00",
+      "url": "https://talk1073.com/2026/12/14/west-baton-rouge-chamber-celebrates-2026-growth-and-2027-plans/",
       "all_sources": [
         {
-          "outlet": "lowellsun.com",
-          "url": "https://www.lowellsun.com/2026/12/13/truckloads-of-giving-fill-arcieros-sun-santa-toy-drive-in-littleton/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "What a conservation easement, anyway? | Local News",
-      "source": "dailygazette.com",
-      "language": "English",
-      "seen": "2026-12-13T16:45:00+00:00",
-      "url": "https://www.dailygazette.com/ade/news/local/conservation-easements-explained/article_f8f6c5f5-773c-4179-be8e-24c8c7c8bf62.html",
-      "all_sources": [
-        {
-          "outlet": "dailygazette.com",
-          "url": "https://www.dailygazette.com/ade/news/local/conservation-easements-explained/article_f8f6c5f5-773c-4179-be8e-24c8c7c8bf62.html",
-          "kind": "news"
-        },
-        {
-          "outlet": "dailygazette.com",
-          "url": "https://www.dailygazette.com/hv360/news/local/conservation-easements-explained/article_f8f6c5f5-773c-4179-be8e-24c8c7c8bf62.html",
-          "kind": "news"
-        },
-        {
-          "outlet": "dailygazette.com",
-          "url": "https://www.dailygazette.com/news/local/conservation-easements-explained/article_f8f6c5f5-773c-4179-be8e-24c8c7c8bf62.html",
+          "outlet": "talk1073.com",
+          "url": "https://talk1073.com/2026/12/14/west-baton-rouge-chamber-celebrates-2026-growth-and-2027-plans/",
           "kind": "news"
         }
       ]
@@ -508,60 +1200,40 @@
       ]
     },
     {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "weak",
-      "status": "same article in 5 outlets (one source) - needs a second source",
-      "outlets": 5,
-      "country": "United States",
-      "title": "World Insights: From APEC to G20, China vision and actions for global economic cooperation",
-      "source": "oklahomastar.com",
-      "language": "English",
-      "seen": "2026-12-13T16:45:00+00:00",
-      "url": "http://www.oklahomastar.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
-      "all_sources": [
-        {
-          "outlet": "oklahomastar.com",
-          "url": "http://www.oklahomastar.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
-          "kind": "news"
-        },
-        {
-          "outlet": "austinglobe.com",
-          "url": "http://www.austinglobe.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
-          "kind": "news"
-        },
-        {
-          "outlet": "bangladeshsun.com",
-          "url": "http://www.bangladeshsun.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
-          "kind": "news"
-        },
-        {
-          "outlet": "batonrougepost.com",
-          "url": "http://www.batonrougepost.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
-          "kind": "news"
-        },
-        {
-          "outlet": "orlandoecho.com",
-          "url": "http://www.orlandoecho.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
+      "beat": "Caio - Society & Culture",
       "match": "strong",
       "status": "lead only - trace the original source",
       "outlets": 1,
       "country": "",
-      "title": "You Don’t Need a Garden to Grow Strawberries: Uttarakhand Gardener Shares Her Simple Grow Bag Method",
+      "title": "Winter Is Coming for Your Balcony Garden and 8 Ways to Stop It",
       "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-13T08:00:37+05:30",
-      "url": "https://thebetterindia.com/gardening/how-to-grow-strawberries-at-home-in-grow-bags-12899039",
+      "seen": "2026-12-15T10:00:37+05:30",
+      "url": "https://thebetterindia.com/web-stories/gardening/winter-plant-care-urban-gardens-12896051",
       "all_sources": [
         {
           "outlet": "The Better India",
-          "url": "https://thebetterindia.com/gardening/how-to-grow-strawberries-at-home-in-grow-bags-12899039",
+          "url": "https://thebetterindia.com/web-stories/gardening/winter-plant-care-urban-gardens-12896051",
           "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "China",
+      "title": "Xi urges G20 to foster global growth through openness, cooperation and shared development -- Beijing Review",
+      "source": "bjreview.com.cn",
+      "language": "English",
+      "seen": "2026-12-15T04:30:00+00:00",
+      "url": "http://www.bjreview.com.cn/World/202612/t20261215_800453887.html",
+      "all_sources": [
+        {
+          "outlet": "bjreview.com.cn",
+          "url": "http://www.bjreview.com.cn/World/202612/t20261215_800453887.html",
+          "kind": "news"
         }
       ]
     }
