@@ -1,22 +1,41 @@
 {
-  "date": "2026-12-19",
-  "count": 38,
+  "date": "2026-12-20",
+  "count": 23,
   "stories": [
     {
       "beat": "Kiran - Human Spirit",
       "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "A 450-Million-Year-Old Species, a Coastal Odisha Village & the Women Who Refuse To Let It Disappear",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-19T12:00:38+05:30",
+      "url": "https://thebetterindia.com/wildlife/dublagadi-women-save-horseshoe-crab-odisha-ghost-nets-12922604",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/wildlife/dublagadi-women-save-horseshoe-crab-odisha-ghost-nets-12922604",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows",
-      "source": "Mongabay",
+      "title": "A community project trains women to become grassroots paralegals in Brazil",
+      "source": "Global Voices",
       "language": "English",
-      "seen": "2026-12-18T10:00:31+00:00",
-      "url": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/",
+      "seen": "2026-12-19T20:12:25+00:00",
+      "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
       "all_sources": [
         {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/",
+          "outlet": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
           "kind": "primary"
         }
       ]
@@ -24,95 +43,38 @@
     {
       "beat": "Rory - Planet through art",
       "match": "strong",
-      "status": "lead only - trace the original source",
+      "status": "needs a second source",
       "outlets": 1,
-      "country": "",
-      "title": "An 85-YO Artist’s Mission to Bring Culture and Creativity Back to Children’s Playtime",
-      "source": "The Better India",
+      "country": "United States",
+      "title": "Artdaily - The First Art Newspaper on the Net",
+      "source": "artdaily.com",
       "language": "English",
-      "seen": "2026-12-18T08:00:37+05:30",
-      "url": "https://thebetterindia.com/senior-citizens/nagpur-senior-citizen-artist-thakki-traditional-indian-dolls-12919523",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://artdaily.com/?date=12/19/2026",
       "all_sources": [
         {
-          "outlet": "The Better India",
-          "url": "https://thebetterindia.com/senior-citizens/nagpur-senior-citizen-artist-thakki-traditional-indian-dolls-12919523",
-          "kind": "lead"
+          "outlet": "artdaily.com",
+          "url": "https://artdaily.com/?date=12/19/2026",
+          "kind": "news"
         }
       ]
     },
     {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
+      "beat": "Rory - Planet through art",
+      "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "",
-      "title": "Australia’s best news agency photography for 2026 – in pictures",
-      "source": "Guardian Environment",
+      "country": "India",
+      "title": "Celebrate Achievement, Respect Privacy",
+      "source": "kashmirreader.com",
       "language": "English",
-      "seen": "2026-12-17T14:00:42+00:00",
-      "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/17/australias-best-news-agency-photography-for-2026-in-pictures-ntwnfb",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://kashmirreader.com/2026/12/19/celebrate-achievement-respect-privacy/",
       "all_sources": [
         {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/17/australias-best-news-agency-photography-for-2026-in-pictures-ntwnfb",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
-      "source": "Guardian Environment",
-      "language": "English",
-      "seen": "2026-12-18T06:00:03+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
-      "all_sources": [
-        {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Brazilian authorities arrest German citizen with more than 900 live ants at airport",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-17T22:30:07+00:00",
-      "url": "https://news.mongabay.com/short-article/2026/12/brazilian-authorities-arrest-german-citizen-with-more-than-900-live-ants-at-airport/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/short-article/2026/12/brazilian-authorities-arrest-german-citizen-with-more-than-900-live-ants-at-airport/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Can lab-grown coral save threatened reefs?",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-18T08:41:03+00:00",
-      "url": "https://news.mongabay.com/short-article/2026/12/can-lab-grown-coral-save-threatened-reefs/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/short-article/2026/12/can-lab-grown-coral-save-threatened-reefs/",
-          "kind": "primary"
+          "outlet": "kashmirreader.com",
+          "url": "https://kashmirreader.com/2026/12/19/celebrate-achievement-respect-privacy/",
+          "kind": "news"
         }
       ]
     },
@@ -136,97 +98,59 @@
       ]
     },
     {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "lead only - trace the original source",
-      "outlets": 1,
-      "country": "",
-      "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
-      "source": "Good News Network",
-      "language": "English",
-      "seen": "2026-12-17T14:00:31+00:00",
-      "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
-      "all_sources": [
-        {
-          "outlet": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
-          "kind": "lead"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
+      "beat": "Rory - Planet through art",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
-      "source": "Global Voices",
+      "title": "Designs sought for new public art trail",
+      "source": "BBC Science & Environment",
       "language": "English",
-      "seen": "2026-12-18T06:00:54+00:00",
-      "url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak/",
+      "seen": "2026-12-19T11:22:34+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
       "all_sources": [
         {
-          "outlet": "Global Voices",
-          "url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak/",
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
           "kind": "primary"
         }
       ]
     },
     {
       "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
+      "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "",
-      "title": "Enough habitat remains for Southeast Asia’s leopards to make a comeback — if the snaring stops",
-      "source": "Mongabay",
+      "country": "United States",
+      "title": "Eight ways that geothermal energy can make your life better",
+      "source": "wmdt.com",
       "language": "English",
-      "seen": "2026-12-17T19:35:43+00:00",
-      "url": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/",
+      "seen": "2026-12-19T08:30:00+00:00",
+      "url": "https://www.wmdt.com/online_features/travel/eight-ways-that-geothermal-energy-can-make-your-life-better/article_42d5e063-8b4d-5b7e-9907-35807c4cffa5.html",
       "all_sources": [
         {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/",
-          "kind": "primary"
+          "outlet": "wmdt.com",
+          "url": "https://www.wmdt.com/online_features/travel/eight-ways-that-geothermal-energy-can-make-your-life-better/article_42d5e063-8b4d-5b7e-9907-35807c4cffa5.html",
+          "kind": "news"
         }
       ]
     },
     {
       "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
+      "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "",
-      "title": "Food insecurity is a serious and existential threat – but our governments are failing us",
-      "source": "Guardian Environment",
+      "country": "United Kingdom",
+      "title": "Grantown joinery firm Angus+Mack acquired by Highland contractor Kishorn Heritage Dalcross - based Highland Joinery & Glazing",
+      "source": "inverness-courier.co.uk",
       "language": "English",
-      "seen": "2026-12-18T07:00:02+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
+      "seen": "2026-12-19T08:30:00+00:00",
+      "url": "https://www.inverness-courier.co.uk/news/11-jobs-secured-in-acquisition-deal-453019/",
       "all_sources": [
         {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "lead only - trace the original source",
-      "outlets": 1,
-      "country": "",
-      "title": "How Can 40 Days of Sub-Zero Cold Bring Kashmir a Year of Hope?",
-      "source": "The Better India",
-      "language": "English",
-      "seen": "2026-12-18T14:07:05+05:30",
-      "url": "https://thebetterindia.com/sustainability/chillai-kalan-kashmir-winter-snowfall-benefits-12921148",
-      "all_sources": [
-        {
-          "outlet": "The Better India",
-          "url": "https://thebetterindia.com/sustainability/chillai-kalan-kashmir-winter-snowfall-benefits-12921148",
-          "kind": "lead"
+          "outlet": "inverness-courier.co.uk",
+          "url": "https://www.inverness-courier.co.uk/news/11-jobs-secured-in-acquisition-deal-453019/",
+          "kind": "news"
         }
       ]
     },
@@ -252,37 +176,18 @@
     {
       "beat": "Makeda - Planet & Crisis",
       "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Illinois accuses Bayer of fraud over sales of insecticide-coated seeds",
-      "source": "Guardian Environment",
-      "language": "English",
-      "seen": "2026-12-17T19:24:22+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/illinois-bayer-insecticide-seeds-neonicotinoid-lawsuit",
-      "all_sources": [
-        {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/illinois-bayer-insecticide-seeds-neonicotinoid-lawsuit",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Rory - Planet through art",
-      "match": "strong",
       "status": "lead only - trace the original source",
       "outlets": 1,
       "country": "",
-      "title": "In Assam’s Karbi Hills, Ginger Has Its Own 2-Day Festival & Even Features in a Love Song",
+      "title": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
       "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-18T12:20:36+05:30",
-      "url": "https://thebetterindia.com/food/assam-karbi-anglong-ginger-hanso-festival-12920558",
+      "seen": "2026-12-19T10:00:37+05:30",
+      "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
       "all_sources": [
         {
           "outlet": "The Better India",
-          "url": "https://thebetterindia.com/food/assam-karbi-anglong-ginger-hanso-festival-12920558",
+          "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
           "kind": "lead"
         }
       ]
@@ -307,59 +212,59 @@
       ]
     },
     {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
+      "beat": "Rory - Planet through art",
+      "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "",
-      "title": "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
-      "source": "Mongabay",
+      "country": "United States",
+      "title": "LAM museum embraces Keukenhof confusion to let its collection bloom",
+      "source": "artdaily.com",
       "language": "English",
-      "seen": "2026-12-18T04:03:28+00:00",
-      "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://artdaily.com/news/204216/LAM-museum-embraces-Keukenhof-confusion-to-let-its-collection-bloom",
       "all_sources": [
         {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
-          "kind": "primary"
+          "outlet": "artdaily.com",
+          "url": "https://artdaily.com/news/204216/LAM-museum-embraces-Keukenhof-confusion-to-let-its-collection-bloom",
+          "kind": "news"
         }
       ]
     },
     {
-      "beat": "Unsorted",
-      "match": "strong",
-      "status": "lead only - trace the original source",
+      "beat": "Caio - Society & Culture",
+      "match": "weak",
+      "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
-      "source": "Good News Network",
+      "title": "Making of Bola Shagaya as first - ever Sarauniya of Ilorin Emirate",
+      "source": "thesun.ng",
       "language": "English",
-      "seen": "2026-12-17T15:22:24+00:00",
-      "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://thesun.ng/making-of-bola-shagaya-as-first-ever-sarauniya-of-ilorin-emirate/",
       "all_sources": [
         {
-          "outlet": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
-          "kind": "lead"
+          "outlet": "thesun.ng",
+          "url": "https://thesun.ng/making-of-bola-shagaya-as-first-ever-sarauniya-of-ilorin-emirate/",
+          "kind": "news"
         }
       ]
     },
     {
-      "beat": "Makeda - Planet & Crisis",
+      "beat": "Rory - Planet through art",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "",
-      "title": "Mesoamerican Reef hits record low as coral cover falls by nearly half",
-      "source": "Mongabay",
+      "country": "United States",
+      "title": "Portugal acquires previously unknown painting by Baroque master Josefa de Óbidos for €100, 000",
+      "source": "artdaily.com",
       "language": "English",
-      "seen": "2026-12-18T01:59:57+00:00",
-      "url": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://artdaily.com/news/204240/Portugal-acquires-previously-unknown-painting-by-Baroque-master-Josefa-de--bidos-for--euro-100-000",
       "all_sources": [
         {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
-          "kind": "primary"
+          "outlet": "artdaily.com",
+          "url": "https://artdaily.com/news/204240/Portugal-acquires-previously-unknown-painting-by-Baroque-master-Josefa-de--bidos-for--euro-100-000",
+          "kind": "news"
         }
       ]
     },
@@ -384,39 +289,20 @@
     },
     {
       "beat": "Rory - Planet through art",
-      "match": "strong",
-      "status": "lead only - trace the original source",
-      "outlets": 1,
-      "country": "",
-      "title": "Rafoogari: The Indian Art of Repairing Torn Sarees So Seamlessly, You Can Barely See the Stitch",
-      "source": "The Better India",
-      "language": "English",
-      "seen": "2026-12-18T17:00:37+05:30",
-      "url": "https://thebetterindia.com/culture/rafoogari-invisible-darning-india-saree-repair-artisans-12911958",
-      "all_sources": [
-        {
-          "outlet": "The Better India",
-          "url": "https://thebetterindia.com/culture/rafoogari-invisible-darning-india-saree-repair-artisans-12911958",
-          "kind": "lead"
-        }
-      ]
-    },
-    {
-      "beat": "Unsorted",
-      "match": "strong",
+      "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "",
-      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-      "source": "Guardian Environment",
+      "country": "United States",
+      "title": "Reina Sofía unveils 2027 programme featuring Marlene Dumas, Anne Truitt and Pacita Abad",
+      "source": "artdaily.com",
       "language": "English",
-      "seen": "2026-12-18T11:17:06+00:00",
-      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://artdaily.com/news/204206/Reina-Sof-a-unveils-2027-programme-featuring-Marlene-Dumas--Anne-Truitt-and-Pacita-Abad",
       "all_sources": [
         {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-          "kind": "primary"
+          "outlet": "artdaily.com",
+          "url": "https://artdaily.com/news/204206/Reina-Sof-a-unveils-2027-programme-featuring-Marlene-Dumas--Anne-Truitt-and-Pacita-Abad",
+          "kind": "news"
         }
       ]
     },
@@ -444,55 +330,17 @@
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "",
-      "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
-      "source": "Mongabay",
+      "country": "United States",
+      "title": "Sacred Heart Church to undergo restoration",
+      "source": "kvia.com",
       "language": "English",
-      "seen": "2026-12-17T19:04:43+00:00",
-      "url": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://kvia.com/news/religion/2026/12/12/sacred-heart-church-to-undergo-restoration/",
       "all_sources": [
         {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Rohingya refugees in Bangladesh use traditional agroforestry to restore degraded landscapes",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-18T03:56:54+00:00",
-      "url": "https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Yejin - Science, Tech & Medicine",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
-      "source": "ScienceDaily",
-      "language": "English",
-      "seen": "2026-12-17T21:54:17-05:00",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
-      "all_sources": [
-        {
-          "outlet": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
-          "kind": "primary"
+          "outlet": "kvia.com",
+          "url": "https://kvia.com/news/religion/2026/12/12/sacred-heart-church-to-undergo-restoration/",
+          "kind": "news"
         }
       ]
     },
@@ -516,25 +364,6 @@
       ]
     },
     {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "lead only - trace the original source",
-      "outlets": 1,
-      "country": "",
-      "title": "The Architect Who Turned Down a Swiss Job & Used Mock Tests to Crack UPSC With AIR 164",
-      "source": "The Better India",
-      "language": "English",
-      "seen": "2026-12-17T19:00:37+05:30",
-      "url": "https://thebetterindia.com/governance/ambika-raina-architect-switzerland-upsc-air-164-12917652",
-      "all_sources": [
-        {
-          "outlet": "The Better India",
-          "url": "https://thebetterindia.com/governance/ambika-raina-architect-switzerland-upsc-air-164-12917652",
-          "kind": "lead"
-        }
-      ]
-    },
-    {
       "beat": "Caio - Society & Culture",
       "match": "strong",
       "status": "lead only - trace the original source",
@@ -554,40 +383,21 @@
       ]
     },
     {
-      "beat": "Makeda - Planet & Crisis",
+      "beat": "Kiran - Human Spirit",
       "match": "strong",
-      "status": "needs a second source",
+      "status": "lead only - trace the original source",
       "outlets": 1,
       "country": "",
-      "title": "US Forest Service buys vast Lake Tahoe plot in ‘landmark’ conservation deal",
-      "source": "Guardian Environment",
+      "title": "This Plant With Bright Red Christmas Leaves Can Live for Years: How to Grow & Care for It at Home",
+      "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-17T14:00:41+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
+      "seen": "2026-12-19T08:00:37+05:30",
+      "url": "https://thebetterindia.com/gardening/poinsettia-care-christmas-plant-growing-guide-12922615",
       "all_sources": [
         {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-17T18:31:10+00:00",
-      "url": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk/",
-          "kind": "primary"
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/gardening/poinsettia-care-christmas-plant-growing-guide-12922615",
+          "kind": "lead"
         }
       ]
     },
@@ -611,116 +421,21 @@
       ]
     },
     {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
+      "beat": "Rory - Planet through art",
+      "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "",
-      "title": "Volunteer 'goat checkers' wanted in city park",
-      "source": "BBC Science & Environment",
+      "country": "South Africa",
+      "title": "Where to welcome 2027 with New Year Eve events around the country",
+      "source": "citizen.co.za",
       "language": "English",
-      "seen": "2026-12-18T11:27:07+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
+      "seen": "2026-12-19T08:30:00+00:00",
+      "url": "https://www.citizen.co.za/lifestyle/entertainment/where-to-welcome-2027-with-new-years-eve-events-around-the-country/",
       "all_sources": [
         {
-          "outlet": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Volunteers claim secrecy is slowing nurdle clean up",
-      "source": "BBC Science & Environment",
-      "language": "English",
-      "seen": "2026-12-18T06:10:03+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo?at_medium=RSS&at_campaign=rss",
-      "all_sources": [
-        {
-          "outlet": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo?at_medium=RSS&at_campaign=rss",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Yejin - Science, Tech & Medicine",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Why are tropical insects being ignored by science?",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-18T04:07:17+00:00",
-      "url": "https://news.mongabay.com/short-article/2026/12/why-are-tropical-insects-being-ignored-by-science/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/short-article/2026/12/why-are-tropical-insects-being-ignored-by-science/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Unsorted",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Why some Indigenous people voted to keep oil flowing in Ecuador’s Yasuní",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-17T14:02:28+00:00",
-      "url": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Yejin - Science, Tech & Medicine",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Your voice may reveal how fast your brain and body are aging",
-      "source": "ScienceDaily",
-      "language": "English",
-      "seen": "2026-12-18T05:47:39-05:00",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-      "all_sources": [
-        {
-          "outlet": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Zambian villagers took a Chinese mining company to court. A campaign of intimidation followed",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-17T17:49:48+00:00",
-      "url": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed/",
-          "kind": "primary"
+          "outlet": "citizen.co.za",
+          "url": "https://www.citizen.co.za/lifestyle/entertainment/where-to-welcome-2027-with-new-years-eve-events-around-the-country/",
+          "kind": "news"
         }
       ]
     }

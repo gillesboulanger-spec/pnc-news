@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-20",
+  "count": 23,
+  "stories": [
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "A 450-Million-Year-Old Species, a Coastal Odisha Village & the Women Who Refuse To Let It Disappear",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-19T12:00:38+05:30",
+      "url": "https://thebetterindia.com/wildlife/dublagadi-women-save-horseshoe-crab-odisha-ghost-nets-12922604",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/wildlife/dublagadi-women-save-horseshoe-crab-odisha-ghost-nets-12922604",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "A community project trains women to become grassroots paralegals in Brazil",
+      "source": "Global Voices",
+      "language": "English",
+      "seen": "2026-12-19T20:12:25+00:00",
+      "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
+      "all_sources": [
+        {
+          "outlet": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Artdaily - The First Art Newspaper on the Net",
+      "source": "artdaily.com",
+      "language": "English",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://artdaily.com/?date=12/19/2026",
+      "all_sources": [
+        {
+          "outlet": "artdaily.com",
+          "url": "https://artdaily.com/?date=12/19/2026",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "India",
+      "title": "Celebrate Achievement, Respect Privacy",
+      "source": "kashmirreader.com",
+      "language": "English",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://kashmirreader.com/2026/12/19/celebrate-achievement-respect-privacy/",
+      "all_sources": [
+        {
+          "outlet": "kashmirreader.com",
+          "url": "https://kashmirreader.com/2026/12/19/celebrate-achievement-respect-privacy/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-18T18:11:18+00:00",
+      "url": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Designs sought for new public art trail",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-12-19T11:22:34+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Eight ways that geothermal energy can make your life better",
+      "source": "wmdt.com",
+      "language": "English",
+      "seen": "2026-12-19T08:30:00+00:00",
+      "url": "https://www.wmdt.com/online_features/travel/eight-ways-that-geothermal-energy-can-make-your-life-better/article_42d5e063-8b4d-5b7e-9907-35807c4cffa5.html",
+      "all_sources": [
+        {
+          "outlet": "wmdt.com",
+          "url": "https://www.wmdt.com/online_features/travel/eight-ways-that-geothermal-energy-can-make-your-life-better/article_42d5e063-8b4d-5b7e-9907-35807c4cffa5.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Grantown joinery firm Angus+Mack acquired by Highland contractor Kishorn Heritage Dalcross - based Highland Joinery & Glazing",
+      "source": "inverness-courier.co.uk",
+      "language": "English",
+      "seen": "2026-12-19T08:30:00+00:00",
+      "url": "https://www.inverness-courier.co.uk/news/11-jobs-secured-in-acquisition-deal-453019/",
+      "all_sources": [
+        {
+          "outlet": "inverness-courier.co.uk",
+          "url": "https://www.inverness-courier.co.uk/news/11-jobs-secured-in-acquisition-deal-453019/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "How are forests responding to global heating? Tree ring data has encouraging results",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-18T19:00:15+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-19T10:00:37+05:30",
+      "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "In the Peruvian Andes, women farmers protect medicinal plants from mining",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-18T12:47:59+00:00",
+      "url": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "LAM museum embraces Keukenhof confusion to let its collection bloom",
+      "source": "artdaily.com",
+      "language": "English",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://artdaily.com/news/204216/LAM-museum-embraces-Keukenhof-confusion-to-let-its-collection-bloom",
+      "all_sources": [
+        {
+          "outlet": "artdaily.com",
+          "url": "https://artdaily.com/news/204216/LAM-museum-embraces-Keukenhof-confusion-to-let-its-collection-bloom",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Making of Bola Shagaya as first - ever Sarauniya of Ilorin Emirate",
+      "source": "thesun.ng",
+      "language": "English",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://thesun.ng/making-of-bola-shagaya-as-first-ever-sarauniya-of-ilorin-emirate/",
+      "all_sources": [
+        {
+          "outlet": "thesun.ng",
+          "url": "https://thesun.ng/making-of-bola-shagaya-as-first-ever-sarauniya-of-ilorin-emirate/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Portugal acquires previously unknown painting by Baroque master Josefa de Óbidos for €100, 000",
+      "source": "artdaily.com",
+      "language": "English",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://artdaily.com/news/204240/Portugal-acquires-previously-unknown-painting-by-Baroque-master-Josefa-de--bidos-for--euro-100-000",
+      "all_sources": [
+        {
+          "outlet": "artdaily.com",
+          "url": "https://artdaily.com/news/204240/Portugal-acquires-previously-unknown-painting-by-Baroque-master-Josefa-de--bidos-for--euro-100-000",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-18T21:16:42+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Reina Sofía unveils 2027 programme featuring Marlene Dumas, Anne Truitt and Pacita Abad",
+      "source": "artdaily.com",
+      "language": "English",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://artdaily.com/news/204206/Reina-Sof-a-unveils-2027-programme-featuring-Marlene-Dumas--Anne-Truitt-and-Pacita-Abad",
+      "all_sources": [
+        {
+          "outlet": "artdaily.com",
+          "url": "https://artdaily.com/news/204206/Reina-Sof-a-unveils-2027-programme-featuring-Marlene-Dumas--Anne-Truitt-and-Pacita-Abad",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Resisting data centers: A shared narrative among community organizers",
+      "source": "Global Voices",
+      "language": "English",
+      "seen": "2026-12-18T18:37:30+00:00",
+      "url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
+      "all_sources": [
+        {
+          "outlet": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Sacred Heart Church to undergo restoration",
+      "source": "kvia.com",
+      "language": "English",
+      "seen": "2026-12-19T01:00:00+00:00",
+      "url": "https://kvia.com/news/religion/2026/12/12/sacred-heart-church-to-undergo-restoration/",
+      "all_sources": [
+        {
+          "outlet": "kvia.com",
+          "url": "https://kvia.com/news/religion/2026/12/12/sacred-heart-church-to-undergo-restoration/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Scientists discover first new land mammal in the US for 88 years",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-18T22:38:28+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "These Christmas Decorations Are Made From Dal Lake's Weeds. Meet the Kashmiri Woman Behind Them",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-18T20:00:37+05:30",
+      "url": "https://thebetterindia.com/changemakers/kashmiri-woman-dal-lake-weeds-christmas-decor-grass-mache-12921511",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/changemakers/kashmiri-woman-dal-lake-weeds-christmas-decor-grass-mache-12921511",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "This Plant With Bright Red Christmas Leaves Can Live for Years: How to Grow & Care for It at Home",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-19T08:00:37+05:30",
+      "url": "https://thebetterindia.com/gardening/poinsettia-care-christmas-plant-growing-guide-12922615",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/gardening/poinsettia-care-christmas-plant-growing-guide-12922615",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-18T14:21:35+00:00",
+      "url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "South Africa",
+      "title": "Where to welcome 2027 with New Year Eve events around the country",
+      "source": "citizen.co.za",
+      "language": "English",
+      "seen": "2026-12-19T08:30:00+00:00",
+      "url": "https://www.citizen.co.za/lifestyle/entertainment/where-to-welcome-2027-with-new-years-eve-events-around-the-country/",
+      "all_sources": [
+        {
+          "outlet": "citizen.co.za",
+          "url": "https://www.citizen.co.za/lifestyle/entertainment/where-to-welcome-2027-with-new-years-eve-events-around-the-country/",
+          "kind": "news"
+        }
+      ]
+    }
+  ]
+}
