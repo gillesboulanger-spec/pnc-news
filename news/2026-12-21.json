@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-21",
+  "count": 17,
+  "stories": [
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "A community project trains women to become grassroots paralegals in Brazil",
+      "source": "Global Voices",
+      "language": "English",
+      "seen": "2026-12-19T20:12:25+00:00",
+      "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
+      "all_sources": [
+        {
+          "outlet": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Canada",
+      "title": "Brampton youth group fundraising for 2nd hospital Dec. 21 - 23",
+      "source": "bramptonguardian.com",
+      "language": "English",
+      "seen": "2026-12-20T17:45:00+00:00",
+      "url": "https://www.bramptonguardian.com/news/rise-brampton-hospital-fundraiser/article_ad9a86a0-c09b-5594-b55f-9bec4897f1bf.html",
+      "all_sources": [
+        {
+          "outlet": "bramptonguardian.com",
+          "url": "https://www.bramptonguardian.com/news/rise-brampton-hospital-fundraiser/article_ad9a86a0-c09b-5594-b55f-9bec4897f1bf.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Brimfield Vintage Club Tenbury Christmas 2026 tractor run pictures",
+      "source": "ludlowadvertiser.co.uk",
+      "language": "English",
+      "seen": "2026-12-20T17:45:00+00:00",
+      "url": "https://www.ludlowadvertiser.co.uk/news/26833503.brimfield-vintage-clubs-tenbury-christmas-2026-tractor-run-pictures/",
+      "all_sources": [
+        {
+          "outlet": "ludlowadvertiser.co.uk",
+          "url": "https://www.ludlowadvertiser.co.uk/news/26833503.brimfield-vintage-clubs-tenbury-christmas-2026-tractor-run-pictures/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Guam",
+      "title": "DOCOMO PACIFIC donates pallets of bottled water to Rota",
+      "source": "guampdn.com",
+      "language": "English",
+      "seen": "2026-12-20T12:15:00+00:00",
+      "url": "https://www.guampdn.com/lifestyle/docomo-pacific-donates-pallets-of-bottled-water-to-rota/article_75f84318-b102-424f-85f6-344e4cc02377.html",
+      "all_sources": [
+        {
+          "outlet": "guampdn.com",
+          "url": "https://www.guampdn.com/lifestyle/docomo-pacific-donates-pallets-of-bottled-water-to-rota/article_75f84318-b102-424f-85f6-344e4cc02377.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes",
+      "source": "Good News Network",
+      "language": "English",
+      "seen": "2026-12-20T17:21:55+00:00",
+      "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
+      "all_sources": [
+        {
+          "outlet": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "From 2 Asian Para Games Golds to a Netflix Debut at 75: 11 Women Who Made India Proud in 2026",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-20T19:00:37+05:30",
+      "url": "https://thebetterindia.com/changemakers/inspiring-indian-women-2026-12922971",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/changemakers/inspiring-indian-women-2026-12922971",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Ghana",
+      "title": "GTA considers animal welfare policy for tourism facilities – Ghanamma. com",
+      "source": "ghanamma.com",
+      "language": "English",
+      "seen": "2026-12-20T12:15:00+00:00",
+      "url": "https://www.ghanamma.com/2026/12/20/gta-considers-animal-welfare-policy-for-tourism-facilities-2/",
+      "all_sources": [
+        {
+          "outlet": "ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/20/gta-considers-animal-welfare-policy-for-tourism-facilities-2/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Great Dunmow mayor Carole Sullivan dies as tributes pour in",
+      "source": "chelmsfordcitynews.co.uk",
+      "language": "English",
+      "seen": "2026-12-20T12:15:00+00:00",
+      "url": "https://www.chelmsfordcitynews.co.uk/news/26832971.great-dunmow-mayor-carole-sullivan-dies-tributes-pour/",
+      "all_sources": [
+        {
+          "outlet": "chelmsfordcitynews.co.uk",
+          "url": "https://www.chelmsfordcitynews.co.uk/news/26832971.great-dunmow-mayor-carole-sullivan-dies-tributes-pour/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Canada",
+      "title": "Holiday movie guide: Ontario filming spots and where to watch",
+      "source": "bramptonguardian.com",
+      "language": "English",
+      "seen": "2026-12-20T17:45:00+00:00",
+      "url": "https://www.bramptonguardian.com/news/holiday-christmas-movies-almonte-north-bay-toronto/article_cfe082a0-5a7d-5d24-b49c-6b32497da84a.html",
+      "all_sources": [
+        {
+          "outlet": "bramptonguardian.com",
+          "url": "https://www.bramptonguardian.com/news/holiday-christmas-movies-almonte-north-bay-toronto/article_cfe082a0-5a7d-5d24-b49c-6b32497da84a.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Inside North Staffordshire school with kind, respectful and welcoming children",
+      "source": "stokesentinel.co.uk",
+      "language": "English",
+      "seen": "2026-12-20T17:45:00+00:00",
+      "url": "https://www.stokesentinel.co.uk/news/stoke-on-trent-news/inside-north-staffordshire-school-children-11272496",
+      "all_sources": [
+        {
+          "outlet": "stokesentinel.co.uk",
+          "url": "https://www.stokesentinel.co.uk/news/stoke-on-trent-news/inside-north-staffordshire-school-children-11272496",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Light Up Trails at Hillier Gardens praised by visitors",
+      "source": "hampshirechronicle.co.uk",
+      "language": "English",
+      "seen": "2026-12-20T17:45:00+00:00",
+      "url": "https://www.hampshirechronicle.co.uk/news/26825747.light-trails-hillier-gardens-praised-visitors/",
+      "all_sources": [
+        {
+          "outlet": "hampshirechronicle.co.uk",
+          "url": "https://www.hampshirechronicle.co.uk/news/26825747.light-trails-hillier-gardens-praised-visitors/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Non-Actors & 2 Villages Built From Scratch: How a Nagaland Film Won a Top Prize in Toronto",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-20T12:00:38+05:30",
+      "url": "https://thebetterindia.com/culture/theja-rio-angh-konyak-film-tiff-platform-prize-12922213",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/culture/theja-rio-angh-konyak-film-tiff-platform-prize-12922213",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "same article in 5 outlets (one source) - needs a second source",
+      "outlets": 5,
+      "country": "United States",
+      "title": "PETA Urges NORAD To Replace Reindeer With Electric Sleigh",
+      "source": "wrak.iheart.com",
+      "language": "English",
+      "seen": "2026-12-20T17:45:00+00:00",
+      "url": "https://wrak.iheart.com/content/2026-12-20-peta-urges-norad-to-replace-reindeer-with-electric-sleigh/",
+      "all_sources": [
+        {
+          "outlet": "wrak.iheart.com",
+          "url": "https://wrak.iheart.com/content/2026-12-20-peta-urges-norad-to-replace-reindeer-with-electric-sleigh/",
+          "kind": "news"
+        },
+        {
+          "outlet": "1440wgig.iheart.com",
+          "url": "https://1440wgig.iheart.com/content/2026-12-20-peta-urges-norad-to-replace-reindeer-with-electric-sleigh/",
+          "kind": "news"
+        },
+        {
+          "outlet": "1450wkip.iheart.com",
+          "url": "https://1450wkip.iheart.com/content/2026-12-20-peta-urges-norad-to-replace-reindeer-with-electric-sleigh/",
+          "kind": "news"
+        },
+        {
+          "outlet": "wflaorlando.iheart.com",
+          "url": "https://wflaorlando.iheart.com/content/2026-12-20-peta-urges-norad-to-replace-reindeer-with-electric-sleigh/",
+          "kind": "news"
+        },
+        {
+          "outlet": "wbhpam.iheart.com",
+          "url": "https://wbhpam.iheart.com/content/2026-12-20-peta-urges-norad-to-replace-reindeer-with-electric-sleigh/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-20T07:00:02+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Ghana",
+      "title": "The Church of Jesus Christ of Latter - day Saints extend Christmas outreach to seven institutions – Ghanamma. com",
+      "source": "ghanamma.com",
+      "language": "English",
+      "seen": "2026-12-20T12:15:00+00:00",
+      "url": "https://www.ghanamma.com/2026/12/20/the-church-of-jesus-christ-of-latter-day-saints-extend-christmas-outreach-to-seven-institutions-6/",
+      "all_sources": [
+        {
+          "outlet": "ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/20/the-church-of-jesus-christ-of-latter-day-saints-extend-christmas-outreach-to-seven-institutions-6/",
+          "kind": "news"
+        },
+        {
+          "outlet": "ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/20/the-church-of-jesus-christ-of-latter-day-saints-extend-christmas-outreach-to-seven-institutions-28/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "same article in 2 outlets (one source) - needs a second source",
+      "outlets": 2,
+      "country": "Canada",
+      "title": "This historic Ontario city hides a colourful art alley",
+      "source": "niagarafallsreview.ca",
+      "language": "English",
+      "seen": "2026-12-20T12:15:00+00:00",
+      "url": "https://www.niagarafallsreview.ca/things-to-do/travel/kingston-ontario-martello-alley-limestone-city/article_dc1c3fb4-17c3-5a55-bc86-1f629631ba1b.html",
+      "all_sources": [
+        {
+          "outlet": "niagarafallsreview.ca",
+          "url": "https://www.niagarafallsreview.ca/things-to-do/travel/kingston-ontario-martello-alley-limestone-city/article_dc1c3fb4-17c3-5a55-bc86-1f629631ba1b.html",
+          "kind": "news"
+        },
+        {
+          "outlet": "insidehalton.com",
+          "url": "https://www.insidehalton.com/things-to-do/travel/kingston-ontario-martello-alley-limestone-city/article_aea92a17-386f-56e6-899f-d8dc44d2da7c.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "same article in 2 outlets (one source) - needs a second source",
+      "outlets": 2,
+      "country": "United States",
+      "title": "Wreaths Across America Honors Veterans Nationwide | News Radio 1450 WILM",
+      "source": "wilm.iheart.com",
+      "language": "English",
+      "seen": "2026-12-20T12:15:00+00:00",
+      "url": "https://wilm.iheart.com/content/2026-12-20-wreaths-across-america-honors-veterans-nationwide/",
+      "all_sources": [
+        {
+          "outlet": "wilm.iheart.com",
+          "url": "https://wilm.iheart.com/content/2026-12-20-wreaths-across-america-honors-veterans-nationwide/",
+          "kind": "news"
+        },
+        {
+          "outlet": "newsradio540.iheart.com",
+          "url": "https://newsradio540.iheart.com/content/2026-12-20-wreaths-across-america-honors-veterans-nationwide/",
+          "kind": "news"
+        }
+      ]
+    }
+  ]
+}
