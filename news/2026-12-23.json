@@ -1,0 +1,847 @@
+{
+  "date": "2026-12-23",
+  "count": 44,
+  "stories": [
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "2 outlets - check they're independent",
+      "outlets": 2,
+      "country": "",
+      "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+      "source": "Good News Network",
+      "language": "English",
+      "seen": "2026-12-22T19:30:06+00:00",
+      "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+      "all_sources": [
+        {
+          "outlet": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+          "kind": "lead"
+        },
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-12-22T11:04:36+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "10 notable books on conservation and the environment published in 2026",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-22T09:00:20+00:00",
+      "url": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "6 benefits of building a website with WordPress",
+      "source": "creativebloq.com",
+      "language": "English",
+      "seen": "2026-12-22T18:15:00+00:00",
+      "url": "https://www.creativebloq.com/features/6-benefits-of-building-a-website-with-wordpress",
+      "all_sources": [
+        {
+          "outlet": "creativebloq.com",
+          "url": "https://www.creativebloq.com/features/6-benefits-of-building-a-website-with-wordpress",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
+      "source": "Good News Network",
+      "language": "English",
+      "seen": "2026-12-22T14:00:55+00:00",
+      "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+      "all_sources": [
+        {
+          "outlet": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "A New Shark Species Has Been Identified Off Kerala. What Do We Know About Its Survival?",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-22T17:00:37+05:30",
+      "url": "https://thebetterindia.com/wildlife/indian-bramble-shark-new-species-kerala-deep-sea-12936721",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/wildlife/indian-bramble-shark-new-species-kerala-deep-sea-12936721",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Philippines",
+      "title": "APECO, TESDA partner for future - ready workforce",
+      "source": "philstar.com",
+      "language": "English",
+      "seen": "2026-12-22T18:15:00+00:00",
+      "url": "https://www.philstar.com/business/2026/12/23/2578511/apeco-tesda-partner-future-ready-workforce",
+      "all_sources": [
+        {
+          "outlet": "philstar.com",
+          "url": "https://www.philstar.com/business/2026/12/23/2578511/apeco-tesda-partner-future-ready-workforce",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "At 22, She Learned to Stop Laughing Loudly in Uniform. At 57, This IPS Officer Wants No Woman to Shrink",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-22T08:00:37+05:30",
+      "url": "https://thebetterindia.com/governance/ips-charu-sinha-spot-it-stop-it-workplace-handbook-working-wom-12933779",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/governance/ips-charu-sinha-spot-it-stop-it-workplace-handbook-working-wom-12933779",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Caribbean fish conservation must look beyond reefs (commentary)",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-21T21:54:50+00:00",
+      "url": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Cashew boom puts sacred forests under pressure",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-22T07:24:19+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Chile charges Anglo American executives over copper mine river spill",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-23T00:44:34+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "India",
+      "title": "DC Rakesh Kumar Chairs DLRC / DCC Meeting in Kargil",
+      "source": "scoopnews.in",
+      "language": "English",
+      "seen": "2026-12-22T18:15:00+00:00",
+      "url": "https://scoopnews.in/dc-rakesh-kumar-chairs-dlrc-dcc-meeting-kargil/",
+      "all_sources": [
+        {
+          "outlet": "scoopnews.in",
+          "url": "https://scoopnews.in/dc-rakesh-kumar-chairs-dlrc-dcc-meeting-kargil/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Turkey",
+      "title": "Dalyan Pomegranate Festival Proceeds Invested in the Future of İztuzu",
+      "source": "fethiyetimes.com",
+      "language": "English",
+      "seen": "2026-12-22T06:30:00+00:00",
+      "url": "https://fethiyetimes.com/dalyan-pomegranate-festival-proceeds-invested-in-the-future-of-iztuzu/",
+      "all_sources": [
+        {
+          "outlet": "fethiyetimes.com",
+          "url": "https://fethiyetimes.com/dalyan-pomegranate-festival-proceeds-invested-in-the-future-of-iztuzu/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-22T15:19:34+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "FIRST COMICS NEWS INTERVIEW: Keith Gleason on Kid Switch and Mighty Mascots ⋆ First Comics News",
+      "source": "firstcomicsnews.com",
+      "language": "English",
+      "seen": "2026-12-22T06:30:00+00:00",
+      "url": "https://www.firstcomicsnews.com/first-comics-news-interview-keith-gleason-on-kid-switch-and-mighty-mascots/",
+      "all_sources": [
+        {
+          "outlet": "firstcomicsnews.com",
+          "url": "https://www.firstcomicsnews.com/first-comics-news-interview-keith-gleason-on-kid-switch-and-mighty-mascots/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-12-22T15:02:11+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "For an Australian parrot facing extinction, new forestry rules may bring change — or more of the same",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-22T15:08:59+00:00",
+      "url": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
+      "source": "Good News Network",
+      "language": "English",
+      "seen": "2026-12-22T16:30:48+00:00",
+      "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+      "all_sources": [
+        {
+          "outlet": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-21T18:53:54+00:00",
+      "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Hudson River Museum presents two exhibitions celebrating iconic American artist Alex Katz",
+      "source": "artdaily.com",
+      "language": "English",
+      "seen": "2026-12-22T06:30:00+00:00",
+      "url": "https://artdaily.com/story/24398",
+      "all_sources": [
+        {
+          "outlet": "artdaily.com",
+          "url": "https://artdaily.com/story/24398",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-22T11:56:33+05:30",
+      "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Kenyan communities take nuclear power plant concerns to UK-based accountability body",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-21T18:25:45+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Landmark Correggio exhibition in Dresden enters its final weeks",
+      "source": "artdaily.com",
+      "language": "English",
+      "seen": "2026-12-22T06:30:00+00:00",
+      "url": "https://artdaily.com/story/1055",
+      "all_sources": [
+        {
+          "outlet": "artdaily.com",
+          "url": "https://artdaily.com/story/1055",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Mariah Carey Makes RIAA History With Double Diamond Christmas Hit",
+      "source": "thesource.com",
+      "language": "English",
+      "seen": "2026-12-22T18:15:00+00:00",
+      "url": "https://thesource.com/2026/12/22/mariah-carey-double-diamond-all-i-want-for-christmas-is-you/",
+      "all_sources": [
+        {
+          "outlet": "thesource.com",
+          "url": "https://thesource.com/2026/12/22/mariah-carey-double-diamond-all-i-want-for-christmas-is-you/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Multiple faculty positions in Art, Architecture, and Design - Announcements",
+      "source": "e-flux.com",
+      "language": "English",
+      "seen": "2026-12-22T06:30:00+00:00",
+      "url": "https://www.e-flux.com/announcements/6788909/multiple-faculty-positions-in-art-architecture-and-design",
+      "all_sources": [
+        {
+          "outlet": "e-flux.com",
+          "url": "https://www.e-flux.com/announcements/6788909/multiple-faculty-positions-in-art-architecture-and-design",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "New Cirencester community hub could get huge funding boost | Wilts and Gloucestershire Standard",
+      "source": "wiltsglosstandard.co.uk",
+      "language": "English",
+      "seen": "2026-12-22T18:15:00+00:00",
+      "url": "https://www.wiltsglosstandard.co.uk/news/26841096.new-cirencester-community-hub-get-huge-funding-boost/",
+      "all_sources": [
+        {
+          "outlet": "wiltsglosstandard.co.uk",
+          "url": "https://www.wiltsglosstandard.co.uk/news/26841096.new-cirencester-community-hub-get-huge-funding-boost/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-22T00:11:12+00:00",
+      "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-21T17:08:38+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
+      "source": "BBC Science & Environment",
+      "language": "English",
+      "seen": "2026-12-22T06:04:16+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
+      "all_sources": [
+        {
+          "outlet": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Poultry farms keep offering me a tour and then chickening out. We know what they don’t want me to see, don’t we? | George Monbiot",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-22T12:00:04+00:00",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/tour-poultry-farm-chicken-sustainable-environment",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/22/tour-poultry-farm-chicken-sustainable-environment",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Scuba-diving spiders and a circus of puffins: hopeful sea sightings in the UK in 2026 – in pictures",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-22T09:00:03+00:00",
+      "url": "https://www.theguardian.com/environment/gallery/2026/dec/22/scuba-diving-spiders-puffins-sea-sightings-uk-2026-wildlife-trusts-marine-review",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/gallery/2026/dec/22/scuba-diving-spiders-puffins-sea-sightings-uk-2026-wildlife-trusts-marine-review",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
+      "source": "Good News Network",
+      "language": "English",
+      "seen": "2026-12-21T19:30:28+00:00",
+      "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+      "all_sources": [
+        {
+          "outlet": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Sonoma Water Applauds Congressional Passage of $63 Million in Federal Water Infrastructure Authorizations",
+      "source": "sonomasun.com",
+      "language": "English",
+      "seen": "2026-12-22T18:15:00+00:00",
+      "url": "https://sonomasun.com/2026/12/22/sonoma-water-applauds-congressional-passage-of-63-million-in-federal-water-infrastructure-authorizations/",
+      "all_sources": [
+        {
+          "outlet": "sonomasun.com",
+          "url": "https://sonomasun.com/2026/12/22/sonoma-water-applauds-congressional-passage-of-63-million-in-federal-water-infrastructure-authorizations/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "This bacteria-powered computer gets more powerful as it grows",
+      "source": "ScienceDaily",
+      "language": "English",
+      "seen": "2026-12-21T22:47:23-05:00",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+      "all_sources": [
+        {
+          "outlet": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+      "source": "Good News Network",
+      "language": "English",
+      "seen": "2026-12-22T13:30:33+00:00",
+      "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+      "all_sources": [
+        {
+          "outlet": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-21T18:59:31+00:00",
+      "url": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-22T18:00:09+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-22T13:00:04+00:00",
+      "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-22T21:15:13+00:00",
+      "url": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Yejin - Science, Tech & Medicine",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-22T16:53:01+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "We now know what the Jurassic era sounded like",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-21T17:28:06+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "What’s in a name? For little-known kelp forests, the chance at protection",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-22T21:08:05+00:00",
+      "url": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "India",
+      "title": "Who is Safia Sajad? Meet Baramulla first woman NCC cadet selected for Republic Day Camp 2027",
+      "source": "moneycontrol.com",
+      "language": "English",
+      "seen": "2026-12-22T06:30:00+00:00",
+      "url": "https://www.moneycontrol.com/education/who-is-safia-sajad-meet-baramulla-s-first-woman-ncc-cadet-selected-for-republic-day-camp-2027-article-14109101.html",
+      "all_sources": [
+        {
+          "outlet": "moneycontrol.com",
+          "url": "https://www.moneycontrol.com/education/who-is-safia-sajad-meet-baramulla-s-first-woman-ncc-cadet-selected-for-republic-day-camp-2027-article-14109101.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Your Summer Gardening Routine May Not Work in Winter. 5 Things to Change",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-22T11:00:37+05:30",
+      "url": "https://thebetterindia.com/gardening/winter-gardening-mistakes-to-avoid-12896225",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/gardening/winter-gardening-mistakes-to-avoid-12896225",
+          "kind": "lead"
+        }
+      ]
+    }
+  ]
+}
