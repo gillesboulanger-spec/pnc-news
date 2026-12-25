@@ -1,120 +1,132 @@
-# PNC newsdesk - 2026-12-24
+# PNC newsdesk - 2026-12-25
 
-33 candidate stories from the last 24 h whose headline names a PNC topic, plus 19 weaker matches (GDELT tone > 3, plus RSS). Candidates only: two independent sources before anything airs.
+32 candidate stories from the last 24 h whose headline names a PNC topic, plus 28 weaker matches (GDELT tone > 3, plus RSS). Candidates only: two independent sources before anything airs.
 
-## Kiran - Human Spirit (12)
+## Kiran - Human Spirit (10)
 
-1. **Animals in Ukraine get safety, kindness and love in name of late South Island dog rescuer** (Canada) - _needs a second source_
-    - [theprogress.com](https://theprogress.com/2026/12/23/animals-in-ukraine-get-safety-kindness-and-love-in-name-of-late-south-island-dog-rescuer/)
-2. **At 2,000 Metres, This Arunachal Pradesh Observatory Is Bringing the Stars Closer to Visitors** - _lead only - trace the original source_
-    - [The Better India](https://thebetterindia.com/conservation/nature/anini-arunachal-northeast-first-astro-tourism-observatory-12938589)
-3. **Dear India, Our 2026 Report Card Is In. These Are the Lives We Changed Together** - _lead only - trace the original source_
+1. **Dear India, Our 2026 Report Card Is In. These Are the Lives We Changed Together** - _lead only - trace the original source_
     - [The Better India](https://thebetterindia.com/changemakers/the-better-india-impact-report-card-2026-12940472)
-4. **Facing Hunger Foodbank helps families put holiday meals on the table** (United States) - _needs a second source_
-    - [wsaz.com](https://www.wsaz.com/2026/12/23/facing-hunger-foodbank-helps-families-put-holiday-meals-table/)
-5. **From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online** - _needs a second source_
-    - [Global Voices](https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/)
-6. **Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA** - _lead only - trace the original source_
-    - [Good News Network](https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/)
-7. **How Fishermen and Women Along Bihar’s Gandak River Became Guardians of Gharials** - _lead only - trace the original source_
-    - [The Better India](https://thebetterindia.com/wildlife/gandak-gharial-conservation-bihar-villagers-women-observers-12940335)
-8. **It a Wonderful Life shelter drive screening in Muncy | Community** (United States) - _needs a second source_
-    - [northcentralpa.com](https://www.northcentralpa.com/community/muncy-movie-night-offers-2-it-s-a-wonderful-life-to-shelter-donors/article_9a6e87e3-aaa4-4e5f-a62e-ec1c22098d26.html)
-9. **Santiago governor says Anglo American should lose mining licence over toxic chemical spill** - _needs a second source_
-    - [Guardian Environment](https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill)
-10. **Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary** - _needs a second source_
-    - [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261212075410.htm)
-11. **Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns** - _needs a second source_
-    - [Mongabay](https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/)
-12. **‘What has been achieved is remarkable’: has an English seaside town found the answer to tackling children’s mental health?** - _needs a second source_
-    - [Guardian Environment](https://www.theguardian.com/environment/2026/dec/23/english-seaside-town-childrens-mental-health-thrive-fleetwood)
+2. **From Daily Wages to Stable Incomes: How One Foundation Is Changing the Lives of 1.5 Lakh Sanitation Workers** - _lead only - trace the original source_
+    - [The Better India](https://thebetterindia.com/changemakers/kam-foundation-sanitation-workers-livelihoods-12939824)
+3. **Gordon County First Responders Spread Christmas Cheer Through Annual Shop with a Hero Event** (United States) - _needs a second source_
+    - [coosavalleynews.com](https://coosavalleynews.com/2026/12/gordon-county-first-responders-spread-christmas-cheer-through-annual-shop-with-a-hero-event/)
+4. **Holiday Reunion: Sheriff office grants inmate Christmas wish** (United States) - _needs a second source_
+    - [cdispatch.com](https://cdispatch.com/news/holiday-reunion-sheriffs-office-grants-inmates-christmas-wish/)
+5. **How This Bengaluru Mother Gets Her Kids to Bake, Make Gifts & Celebrate a Greener Christmas** - _lead only - trace the original source_
+    - [The Better India](https://thebetterindia.com/parenting/sustainable-christmas-decor-baking-ideas-bangalore-family-12942773)
+6. **Last call to give local pet shelters a Silent Night for the holidays by fostering, adopting dogs, cats** (United States) - _needs a second source_
+    - [news4jax.com](https://www.news4jax.com/pets/2026/12/24/last-call-to-give-local-pet-shelters-a-silent-night-for-the-holidays-by-fostering-adopting/)
+7. **North East Wales Search and Rescue team thanks supporters | Denbighshire Free Press** (United Kingdom) - _needs a second source_
+    - [denbighshirefreepress.co.uk](https://www.denbighshirefreepress.co.uk/news/26846564.north-east-wales-search-rescue-team-thanks-supporters/)
+8. **Northumberland OPP chips in to help with annual toy drive** (Canada) - _needs a second source_
+    - [northumberlandnews.com](https://www.northumberlandnews.com/news/northumberland-opp-chips-in-to-help-with-annual-toy-drive/article_867d4f30-5d8b-5e5d-ae93-af5d293a3d0b.html)
+9. **RSPCA looking for Suffolk home for lurcher puppy Parsnip** (United Kingdom) - _needs a second source_
+    - [ipswichstar.co.uk](https://www.ipswichstar.co.uk/news/26845923.rspca-looking-suffolk-home-lurcher-puppy-parsnip/)
+10. **Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother** - _lead only - trace the original source_
+    - [Good News Network](https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/)
 
-## Makeda - Planet & Crisis (12)
+## Makeda - Planet & Crisis (14)
 
-1. **Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life** - _lead only - trace the original source_
-    - [Good News Network](https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/)
-2. **Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy** - _needs a second source_
+1. **Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy** - _needs a second source_
     - [Mongabay](https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/)
-3. **Christmas on the island will just be us … and the dog, 300 sheep and hundreds of Atlantic grey seals** - _needs a second source_
-    - [Guardian Environment](https://www.theguardian.com/environment/2026/dec/23/bardsey-ynys-enlli-wales-christmas-georgina-rannard-gwyndaf-hughes-aoe)
-4. **Dayton farmstead turned veterans haven is expanding** (United States) - _needs a second source_
-    - [hometownsource.com](https://www.hometownsource.com/press_and_news/news/local/dayton-farmstead-turned-veterans-haven-is-expanding/article_d21735b6-dbab-4956-838e-b9823f2e3ecb.html)
-5. **Festive 1p supermarket veg sale causes farmer fury** - _needs a second source_
-    - [BBC Science & Environment](https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss)
-6. **First ‘state of the Arctic’ report published without NOAA support paints grim picture** - _needs a second source_
+2. **Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’** - _needs a second source_
+    - [Guardian Environment](https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest)
+3. **Columbia River headwaters offer connected lands for wildlife, even as climate warms** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/)
+4. **Could placing datacenters at sea avoid the environmental harms they pose on land?** - _needs a second source_
+    - [Guardian Environment](https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms)
+5. **First ‘state of the Arctic’ report published without NOAA support paints grim picture** - _needs a second source_
     - [Mongabay](https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/)
-7. **For an Australian parrot facing extinction, new forestry rules may bring change — or more of the same** - _needs a second source_
-    - [Mongabay](https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/)
-8. **Getting up close and personal with Tasmania’s tallest trees** - _needs a second source_
+6. **Getting up close and personal with Tasmania’s tallest trees** - _needs a second source_
     - [Mongabay](https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/)
-9. **Mustard Yield in Winter: Why Protecting Bees Should Be Part of India’s Farming Practices** - _lead only - trace the original source_
-    - [The Better India](https://thebetterindia.com/wildlife/how-bees-improve-mustard-crop-yield-india-pollination-12939402)
-10. **Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum** - _needs a second source_
+7. **Labour faces legal challenge after exempting most brownfield sites from biodiversity rules** - _needs a second source_
+    - [Guardian Environment](https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules)
+8. **Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/)
+9. **Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum** - _needs a second source_
     - [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261219011211.htm)
-11. **This ancient plant is saving Mali’s herds** - _needs a second source_
-    - [Mongabay](https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/)
-12. **What’s in a name? For little-known kelp forests, the chance at protection** - _needs a second source_
-    - [Mongabay](https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/)
+10. **President Connolly Celebrates 1, 000 Bikes Restored By Mountjoy Inmates** (Ireland) - _needs a second source_
+    - [nova.ie](https://www.nova.ie/president-connolly-celebrates-1000-bikes-restored-by-mountjoy-inmates/)
+11. **Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/)
+12. **These two traits spark demand for Australian reptiles in global pet trade, researchers find** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find/)
+13. **US Wildland Fire Service and US Forest Service share vision for modernizing wildfire technology** (United States) - _needs a second source_
+    - [montanaoutdoor.com](https://www.montanaoutdoor.com/2026/12/us-wildland-fire-service-and-us-forest-service-share-vision-for-modernizing-wildfire-technology/)
+14. **What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/)
 
 ## Rory - Planet through art (1)
 
-1. **Clint Eastwood daughter says she will always remember his tender heart** (United Kingdom) - _needs a second source_
-    - [andoveradvertiser.co.uk](https://www.andoveradvertiser.co.uk/leisure/national/26845017.clint-eastwoods-daughter-says-will-always-remember-tender-heart/)
+1. **Christmas 2026: From Harry Potter to Anjaana Anjaani, 8 films to watch this holiday** (India) - _needs a second source_
+    - [businesstoday.in](https://www.businesstoday.in/trending/entertainment/story/christmas-2026-from-harry-potter-to-anjaana-anjaani-8-films-to-watch-this-holiday-575565-2026-12-24)
 
-## Caio - Society & Culture (4)
+## Caio - Society & Culture (1)
 
-1. **2nd LD Writethru: UN General Assembly appoints Pollard as caretaker secretary - general** (United States) - _2 outlets - check they're independent_
-    - [bignewsnetwork.com](http://www.bignewsnetwork.com/news/279521684/2nd-ld-writethru-un-general-assembly-appoints-pollard-as-caretaker-secretary-general)
-    - [english.news.cn](https://english.news.cn/20261224/a80ed781eb5a4e0dbce2dc0c1d9b3a5c/c.html)
-2. **From Protecting Sacred Hills to Earning ₹26 Lakh, Gram Sabhas Are Exercising Their Legal Rights. Here’s How** - _lead only - trace the original source_
-    - [The Better India](https://thebetterindia.com/governance/gram-sabha-powers-odisha-telangana-mining-forest-rights-12939781)
-3. **From Seed Banks to Poultry: This UP School Is Teaching 75 Girls to Farm** - _lead only - trace the original source_
-    - [The Better India](https://thebetterindia.com/videos/kisan-diwas-kids-farming-school-learning-india-uttar-pradesh-12936915)
-4. **The charming Hertfordshire village to explore at Christmas** (United Kingdom) - _needs a second source_
-    - [thecomet.net](https://www.thecomet.net/news/26840110.charming-hertfordshire-village-explore-christmas/)
+1. **Farming Beyond the Border Fence: How BSF Helps Punjab’s Farmers Reach Their Land** - _lead only - trace the original source_
+    - [The Better India](https://thebetterindia.com/governance/bsf-jawans-help-punjab-farmers-border-fence-12911539)
 
-## Yejin - Science, Tech & Medicine (4)
+## Yejin - Science, Tech & Medicine (6)
 
-1. **A star hurtling around a black hole could reveal where Einstein’s theory breaks down** - _needs a second source_
-    - [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261216074042.htm)
-2. **Aiken singer Brooke Lundy dies after battle with cancer** (United States) - _needs a second source_
-    - [postandcourier.com](https://www.postandcourier.com/aikenstandard/aikenstandard/news/local/brooke-lundy-aiken-singer-songwriter-star-search/article_211efb7a-cff9-4fff-815a-db9fe8c0309c.html)
-3. **India Biotech: From Building at Scale to Owning the Science** (India) - _needs a second source_
-    - [biospectrumindia.com](https://www.biospectrumindia.com/views/17/29082/india-biotech-from-building-at-scale-to-owning-the-science.html)
-4. **This Duo’s 1-Hour Soil Test Is Helping 20000+ Farmers Know Which Fertilisers Their Crops Need** - _lead only - trace the original source_
-    - [The Better India](https://thebetterindia.com/farming/ekosight-portable-soil-testing-kit-farmers-12933653)
+1. **Botanists discover a new tree species and reclassify another in China** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/)
+2. **Gujarat CM Bhupendra Patel inaugurates Industrial Expo - 2026** (Azerbaijan) - _same article in 8 outlets (one source) - needs a second source_
+    - [azerbaijannews.net](http://www.azerbaijannews.net/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026)
+    - [israelherald.com](http://www.israelherald.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026)
+    - [arabherald.com](http://www.arabherald.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026)
+    - [iranherald.com](http://www.iranherald.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026)
+    - [russiaherald.com](http://www.russiaherald.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026)
+3. **Human-made noise changes 80% of species studied, analysis finds** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/)
+4. **New spider species in Thailand camouflages itself with a thick coat of soil** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/)
+5. **Stanford scientists discover a surprising way to reverse memory loss through the gut** - _needs a second source_
+    - [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261218221310.htm)
+6. **‘I Want to Become a Farmer’: How One Pune School Is Changing the Way Children See Agriculture** - _lead only - trace the original source_
+    - [The Better India](https://thebetterindia.com/farming/pune-school-farming-lessons-nursery-class-8-kisan-diwas-12940449)
 
-## Weaker matches (19)
+## Weaker matches (28)
 
 _Positive articles that matched a search somewhere in their text, but whose headline doesn't name the topic. Skim only._
 
-1. [Isle of Wight Steam Railway pair shortlisted for national heritage awards](https://onthewight.com/isle-of-wight-steam-railway-pair-shortlisted-for-national-heritage-awards/) - onthewight.com
-2. [Community Foundation of Greater Birmingham Awards Record $2. 1M in Grants](https://www.birminghamtimes.com/2026/12/community-foundation-of-greater-birmingham-awards-record-2-1m-in-grants/) - birminghamtimes.com
-3. [Delta High choir brings Christmas cheer to Marian employees, caregivers, residents](https://lompocrecord.com/news/local/delta-high-choir-brings-christmas-cheer-to-marian-employees-caregivers-residents/article_3a0de514-d8a0-5ad9-bec6-c8f379e56dfb.html) - lompocrecord.com
-4. [Demonstrate Accountability, Celebrate Christmas With Modesty – Clergy Urge Ghanaians – Ghanamma. com](https://www.ghanamma.com/2026/12/23/demonstrate-accountability-celebrate-christmas-with-modesty-clergy-urge-ghanaians-45/) - ghanamma.com
-5. [Free Christmas meals and activities on the Isle of Wight | Isle of Wight County Press](https://www.countypress.co.uk/news/26844233.free-christmas-meals-activities-isle-wight/) - countypress.co.uk
-6. [From Haiti To Jamaica: Wyclef Jean Takes Kingston To No. 1 - Dominican Republic Post – Caribbean News, Business, Travel & Culture](https://dominicanrepublicpost.com/from-haiti-to-jamaica-wyclef-jean-takes-kingston-to-no-1/) - dominicanrepublicpost.com
-7. [Holiday shoppers post big numbers for stores as nonprofits struggle with high prices](https://www.electric949.com/holiday-shoppers-post-big-numbers-for-stores-as-nonprofits-struggle-with-high-prices/) - electric949.com
-8. [Hollywood mourns Clint Eastwood after death at 96 – 97. 9 WRMF](https://www.wrmf.com/hollywood-mourns-clint-eastwood-after-death-at-96/) - wrmf.com
-9. [Is AI ruining the magic of Christmas? What happens when a kid asks Is Santa real](https://wpde.com/news/nation-world/is-ai-ruining-the-magic-of-christmas-what-happens-when-a-kid-asks-is-santa-real-chatgpt-claude-gemini) - wpde.com
-10. [Julius Debrah: His humility Is power, His Next Assignment Is President – Ghanamma. com](https://www.ghanamma.com/2026/12/24/julius-debrah-his-humility-is-power-his-next-assignment-is-president-52/) - ghanamma.com
-11. [Kate and Loui sweet bond shines through in unseen photos from the Princess Together At Christmas Carol Service](https://www.dailymail.com/news/royals/article-16391785/Kate-Louis-bond-Princess-Christmas-Carol-Service.html) - dailymail.com
-12. [King Charles makes change to Christmas King speech](https://www.chelmsfordcitynews.co.uk/news/national/uk-today/26843034.king-charles-makes-change-christmas-kings-speech/) - chelmsfordcitynews.co.uk
-13. [Orlando Magic players take 100 kids on holiday shopping spree](https://www.wftv.com/news/local/orlando-magic-players-treat-100-central-florida-children-holiday-shopping-spree/DLCGFH4OIZG7BMIXTTOYQN777M/) - wftv.com
-14. [Procurement Notices - UNV - 00702 - Review and Future Direction of UNV Talent Acquisition Function](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52772) - procurement-notices.undp.org
-15. [Santa and Mrs. Claus bring holiday magic to Charlotte NICU babies](https://www.wbtv.com/2026/12/23/santa-mrs-claus-bring-holiday-magic-charlotte-nicu-babies/) - wbtv.com
-16. [SantaBanta Miscellaneous - People and Celebrities - Clint Eastw](https://santabanta.com/newsmaker/miscellaneous/people-and-celebrities/clint-eastwood-hollywood-legend-and-oscar-winning-filmmaker-dies-at-96-17690/) - santabanta.com
-17. [See Us Shine: Achieve Tahoe](https://www.kolotv.com/2026/12/23/see-us-shine-achieve-tahoe/) - kolotv.com
-18. [Support is phenomenal for South Dundas Christmas Exchange](https://www.standard-freeholder.com/news/2026-south-dundas-christmas-exchange/) - standard-freeholder.com
-19. [Two bear cubs were sent to an animal auction at 2 months old. Decades later, they share lunch at a picnic table](https://www.aol.com/articles/two-bear-cubs-were-sent-154500000.html) - aol.com
+1. [2026 top Christmas albums - The Columbian](https://www.columbian.com/news/2026/dec/24/2026s-top-christmas-albums/) - columbian.com
+2. [ADC BoT extends Nafiu Bala tenure by one year](https://punchng.com/acourt-judgment-adc-bot-faction-extends-nafiu-balas-tenure-by-one-year/) - punchng.com
+3. [BOI grants green lane status to P568 billion investments](https://www.philstar.com/business/2026/12/25/2578946/boi-grants-green-lane-status-p568-billion-investments) - philstar.com
+4. [Brittany Soda - Waushara Argus](http://www.wausharaargus.com/stories/brittany-soda,369371) - wausharaargus.com
+5. [Christmas tree back in North Staffordshire community for first time in 16 years](https://www.stokesentinel.co.uk/news/stoke-on-trent-news/north-staffordshire-village-brings-christmas-11291705) - stokesentinel.co.uk
+6. [Critical step cleared toward construction of new hospital](https://www.northumberlandnews.com/news/critical-step-cleared-toward-construction-of-new-hospital/article_2bfb0b6e-bf11-53bf-b8a9-94c3b17ea11d.html) - northumberlandnews.com
+7. [Economic Watch: Chinese cities ease cost of startups going solo with AI](http://www.bignewsnetwork.com/news/279523141/economic-watch-chinese-cities-ease-cost-of-startups-going-solo-with-ai) - bignewsnetwork.com
+8. [Everyone is invited - Droitwich vicar Christmas messageThe Droitwich Standard](https://droitwichstandard.co.uk/news/everyone-is-invited-at-christmas-droitwich-vicars-festive-message/) - droitwichstandard.co.uk
+9. [Frankie Valli tribute show coming to Ipswich after his death](https://www.ipswichstar.co.uk/news/26838848.frankie-valli-tribute-show-coming-ipswich-death/) - ipswichstar.co.uk
+10. [Gaoth Dobhair nursing home units given new names](https://donegalnews.com/gaoth-dobhair-nursing-home-units-given-new-names/) - donegalnews.com
+11. [King Charles makes change to Christmas King speech | Denbighshire Free Press](https://www.denbighshirefreepress.co.uk/news/26846757.king-charles-makes-change-christmas-kings-speech/) - denbighshirefreepress.co.uk
+12. [Logan Elm FFA Gives Back This Christmas](http://www.circlevilleherald.com/community/logan-elm-ffa-gives-back-this-christmas/article_555c41d9-6e4e-4f91-aac7-41e2b3b38553.html) - circlevilleherald.com
+13. [Mentorella: The Historic Italian Mountaintop Refuge Where Popes Go to Encounter Mary](https://www.ncregister.com/news/mentorella-the-historic-italian-mountaintop-refuge-where-popes-go-to-encounter-mary) - ncregister.com
+14. [MoMo Accra Honours 107 Agents, Merchants – Ghanamma. com](https://www.ghanamma.com/2026/12/24/momo-accra-honours-107-agents-merchants-3/) - ghanamma.com
+15. [NBM plc wraps up 12 Days of Christma initiative](https://www.malawivoice.com/2026/12/24/nbm-plc-wraps-up-12-days-of-christmas-initiative/) - malawivoice.com
+16. [PSE secures SEC nod on Green Equity rules](https://www.philstar.com/business/2026/12/25/2578956/pse-secures-sec-nod-green-equity-rules) - philstar.com
+17. [Red Sea Global Brings Fairmont Legacy to Shura Island](https://edmontonsun.com/press-releases/business-wire/red-sea-global-brings-fairmonts-legacy-to-shura-island/) - edmontonsun.com
+18. [Residents urged to stream George the station cat Xmas song](https://www.stourbridgenews.co.uk/news/26847078.residents-urged-stream-george-station-cats-xmas-song/) - stourbridgenews.co.uk
+19. [Santa makes his rounds before the big night](https://www.altoonamirror.com/news/local-news/2026/12/blair-santaclaus-makes-local-rounds/) - altoonamirror.com
+20. [Tenbury Regal panto stars praise magical Jack and the Beanstalk](https://www.ludlowadvertiser.co.uk/news/26835567.tenbury-regal-panto-stars-praise-magical-jack-beanstalk/) - ludlowadvertiser.co.uk
+21. [Toyota to make Ghana regional hub, Meiji to open factory - Ablakwa reveals Japan deals](https://www.myjoyonline.com/toyota-to-make-ghana-regional-hub-meiji-to-open-factory-ablakwa-reveals-japan-deals/) - myjoyonline.com
+22. [Uttarakhand CM Dhami inaugurates, lays foundation stones for 17 projects worth Rs 984. 16 crore in Paui Garhwal](http://www.indiagazette.com/news/279523077/uttarakhand-cm-dhami-inaugurates-lays-foundation-stones-for-17-projects-worth-rs-98416-crore-in-paui-garhwal) - indiagazette.com
+23. [What Happening, Dec. 24](https://www.wyomingnews.com/laramieboomerang/laramieboomerang/announcements/community_news/whats-happening-dec-24/article_517acaea-c50c-4feb-9034-4d969b7b84b5.html) - wyomingnews.com
+24. [What ever happened to the leg lamp from A Christmas Story?](https://wsbt.com/news/entertainment/what-ever-happened-to-the-leg-lamp-from-a-christmas-story) - wsbt.com
+25. [Where to get a free Christmas Day dinner in Pembrokeshire](https://www.westerntelegraph.co.uk/news/26846319.get-free-christmas-day-dinner-pembrokeshire/) - westerntelegraph.co.uk
+26. [Why All Creatures Great and Small is a Christmas favourite | Bradford Telegraph and Argus](https://www.thetelegraphandargus.co.uk/news/26846672.creatures-great-small-christmas-favourite/) - thetelegraphandargus.co.uk
+27. [Worth noting, Dec. 24](https://www.wyomingnews.com/laramieboomerang/laramieboomerang/announcements/community_news/worth-noting-dec-24/article_5a6d8fd8-83a7-4055-8b74-c22bd1fef47f.html) - wyomingnews.com
+28. [Young Peruvian Recalls Pope Leo XIV Now - Viral Rendition of Feliz Navidad in 2014](https://www.ncregister.com/news/young-peruvian-recalls-pope-leo-xiv-s-now-viral-rendition-of-feliz-navidad-in-2014-iy7i66yw) - ncregister.com
 
 ## Source problems
 
-- GDELT search for Makeda - Planet & Crisis failed twice: HTTP Error 429: Too Many Requests ((restoration OR rewilding OR reforestation OR "species recov)
 - GDELT search for Rory - Planet through art failed twice: HTTP Error 429: Too Many Requests ((artist OR musician OR filmmaker OR mural OR documentary OR )
 - GDELT search for Caio - Society & Culture failed twice: HTTP Error 429: Too Many Requests ((permaculture OR cooperative OR "community garden" OR "food )
 - Feed Positive News failed: HTTP Error 403: Forbidden
 - Feed Reasons to be Cheerful: nothing new on our beats in the last 36 h
 - Feed Fix the News: nothing new on our beats in the last 36 h
+- Feed YES! Magazine: nothing new on our beats in the last 36 h
 - Feed Shareable: nothing new on our beats in the last 36 h
 - Feed NPR Science: nothing new on our beats in the last 36 h
+- Feed Global Voices: nothing new on our beats in the last 36 h
+- Feed BBC Science & Environment: nothing new on our beats in the last 36 h
