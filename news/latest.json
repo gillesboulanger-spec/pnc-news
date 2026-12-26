@@ -1,60 +1,79 @@
 {
-  "date": "2026-12-25",
-  "count": 60,
+  "date": "2026-12-26",
+  "count": 54,
   "stories": [
     {
       "beat": "Kiran - Human Spirit",
       "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "United States",
-      "title": "2026 top Christmas albums - The Columbian",
-      "source": "columbian.com",
+      "country": "Ghana",
+      "title": "2026 Fintech Stakeholder Awards: My Kids Pride Links Wins GH¢50, 000 – Ghanamma. com",
+      "source": "ghanamma.com",
       "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.columbian.com/news/2026/dec/24/2026s-top-christmas-albums/",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://www.ghanamma.com/2026/12/25/2026-fintech-stakeholder-awards-my-kids-pride-links-wins-gh%C2%A250000-15/",
       "all_sources": [
         {
-          "outlet": "columbian.com",
-          "url": "https://www.columbian.com/news/2026/dec/24/2026s-top-christmas-albums/",
+          "outlet": "ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/25/2026-fintech-stakeholder-awards-my-kids-pride-links-wins-gh%C2%A250000-15/",
           "kind": "news"
         }
       ]
     },
     {
       "beat": "Makeda - Planet & Crisis",
-      "match": "weak",
-      "status": "needs a second source",
+      "match": "strong",
+      "status": "lead only - trace the original source",
       "outlets": 1,
-      "country": "Nigeria",
-      "title": "ADC BoT extends Nafiu Bala tenure by one year",
-      "source": "punchng.com",
+      "country": "",
+      "title": "400+ People Rescued, 24 New Schools Opened: 11 IAS Officers Whose Work Inspired Us in 2026",
+      "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://punchng.com/acourt-judgment-adc-bot-faction-extends-nafiu-balas-tenure-by-one-year/",
+      "seen": "2026-12-25T19:00:37+05:30",
+      "url": "https://thebetterindia.com/governance/11-ias-officers-good-governance-india-2026-12939890",
       "all_sources": [
         {
-          "outlet": "punchng.com",
-          "url": "https://punchng.com/acourt-judgment-adc-bot-faction-extends-nafiu-balas-tenure-by-one-year/",
-          "kind": "news"
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/governance/11-ias-officers-good-governance-india-2026-12939890",
+          "kind": "lead"
         }
       ]
     },
     {
-      "beat": "Makeda - Planet & Crisis",
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "5 Smart Ways To Reuse Orange & Lemon Peels, Inspired by Gardeners, Founders & DIY Enthusiasts",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-25T11:00:37+05:30",
+      "url": "https://thebetterindia.com/sustainability/orange-lemon-peel-uses-home-winter-12938362",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/sustainability/orange-lemon-peel-uses-home-winter-12938362",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
       "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "Philippines",
-      "title": "BOI grants green lane status to P568 billion investments",
-      "source": "philstar.com",
+      "country": "Eritrea",
+      "title": "Above the Clouds: Asmara, Eritrea Sunlit Sky Island – Eritrea Ministry Of Information",
+      "source": "shabait.com",
       "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.philstar.com/business/2026/12/25/2578946/boi-grants-green-lane-status-p568-billion-investments",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://shabait.com/2026/12/25/above-the-clouds-asmara-eritreas-sunlit-sky-island/",
       "all_sources": [
         {
-          "outlet": "philstar.com",
-          "url": "https://www.philstar.com/business/2026/12/25/2578946/boi-grants-green-lane-status-p568-billion-investments",
+          "outlet": "shabait.com",
+          "url": "https://shabait.com/2026/12/25/above-the-clouds-asmara-eritreas-sunlit-sky-island/",
           "kind": "news"
         }
       ]
@@ -65,15 +84,34 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
+      "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
       "source": "Mongabay",
       "language": "English",
-      "seen": "2026-12-23T14:49:58+00:00",
-      "url": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
+      "seen": "2026-12-25T07:00:39+00:00",
+      "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
       "all_sources": [
         {
           "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
+          "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-25T14:50:45+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
           "kind": "primary"
         }
       ]
@@ -103,129 +141,15 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "United States",
-      "title": "Brittany Soda - Waushara Argus",
-      "source": "wausharaargus.com",
+      "title": "Butler church Christmas pageant sees 30 children participate this year – Butler Eagle",
+      "source": "butlereagle.com",
       "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "http://www.wausharaargus.com/stories/brittany-soda,369371",
+      "seen": "2026-12-25T12:00:00+00:00",
+      "url": "https://www.butlereagle.com/20261225/butler-churchs-christmas-pageant-sees-30-children-participate-this-year/",
       "all_sources": [
         {
-          "outlet": "wausharaargus.com",
-          "url": "http://www.wausharaargus.com/stories/brittany-soda,369371",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
-      "source": "Guardian Environment",
-      "language": "English",
-      "seen": "2026-12-24T11:00:04+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
-      "all_sources": [
-        {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Rory - Planet through art",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "India",
-      "title": "Christmas 2026: From Harry Potter to Anjaana Anjaani, 8 films to watch this holiday",
-      "source": "businesstoday.in",
-      "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://www.businesstoday.in/trending/entertainment/story/christmas-2026-from-harry-potter-to-anjaana-anjaani-8-films-to-watch-this-holiday-575565-2026-12-24",
-      "all_sources": [
-        {
-          "outlet": "businesstoday.in",
-          "url": "https://www.businesstoday.in/trending/entertainment/story/christmas-2026-from-harry-potter-to-anjaana-anjaani-8-films-to-watch-this-holiday-575565-2026-12-24",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United Kingdom",
-      "title": "Christmas tree back in North Staffordshire community for first time in 16 years",
-      "source": "stokesentinel.co.uk",
-      "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.stokesentinel.co.uk/news/stoke-on-trent-news/north-staffordshire-village-brings-christmas-11291705",
-      "all_sources": [
-        {
-          "outlet": "stokesentinel.co.uk",
-          "url": "https://www.stokesentinel.co.uk/news/stoke-on-trent-news/north-staffordshire-village-brings-christmas-11291705",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-24T14:13:48+00:00",
-      "url": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
-      "source": "Guardian Environment",
-      "language": "English",
-      "seen": "2026-12-24T12:00:22+00:00",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-      "all_sources": [
-        {
-          "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "Canada",
-      "title": "Critical step cleared toward construction of new hospital",
-      "source": "northumberlandnews.com",
-      "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.northumberlandnews.com/news/critical-step-cleared-toward-construction-of-new-hospital/article_2bfb0b6e-bf11-53bf-b8a9-94c3b17ea11d.html",
-      "all_sources": [
-        {
-          "outlet": "northumberlandnews.com",
-          "url": "https://www.northumberlandnews.com/news/critical-step-cleared-toward-construction-of-new-hospital/article_2bfb0b6e-bf11-53bf-b8a9-94c3b17ea11d.html",
+          "outlet": "butlereagle.com",
+          "url": "https://www.butlereagle.com/20261225/butler-churchs-christmas-pageant-sees-30-children-participate-this-year/",
           "kind": "news"
         }
       ]
@@ -236,16 +160,54 @@
       "status": "lead only - trace the original source",
       "outlets": 1,
       "country": "",
-      "title": "Dear India, Our 2026 Report Card Is In. These Are the Lives We Changed Together",
+      "title": "Can a Robot Move Like a Snake Through Rubble? We Asked NDRF and the Students Who Built One",
       "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-24T08:00:37+05:30",
-      "url": "https://thebetterindia.com/changemakers/the-better-india-impact-report-card-2026-12940472",
+      "seen": "2026-12-25T14:00:37+05:30",
+      "url": "https://thebetterindia.com/innovation/snake-inspired-rescue-robot-vasuki-noida-students-ndrf-12940437",
       "all_sources": [
         {
           "outlet": "The Better India",
-          "url": "https://thebetterindia.com/changemakers/the-better-india-impact-report-card-2026-12940472",
+          "url": "https://thebetterindia.com/innovation/snake-inspired-rescue-robot-vasuki-noida-students-ndrf-12940437",
           "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Ghana",
+      "title": "Carnival Calabar: the history, bands and politics of Nigeria Christmas festival – Ghanamma. com",
+      "source": "ghanamma.com",
+      "language": "English",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://www.ghanamma.com/2026/12/25/carnival-calabar-the-history-bands-and-politics-of-nigerias-christmas-festival-2/",
+      "all_sources": [
+        {
+          "outlet": "ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/25/carnival-calabar-the-history-bands-and-politics-of-nigerias-christmas-festival-2/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "China",
+      "title": "China - Pakistan cooperation gains new dimensions as ties mark 75th anniversary",
+      "source": "en.people.cn",
+      "language": "English",
+      "seen": "2026-12-25T12:00:00+00:00",
+      "url": "http://en.people.cn/n3/2026/1225/c90000-20533265.html",
+      "all_sources": [
+        {
+          "outlet": "en.people.cn",
+          "url": "http://en.people.cn/n3/2026/1225/c90000-20533265.html",
+          "kind": "news"
         }
       ]
     },
@@ -255,15 +217,34 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "United States",
-      "title": "Economic Watch: Chinese cities ease cost of startups going solo with AI",
-      "source": "bignewsnetwork.com",
+      "title": "Christmas Bureau helped bring joy to 12, 900 children this morning",
+      "source": "spokesman.com",
       "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "http://www.bignewsnetwork.com/news/279523141/economic-watch-chinese-cities-ease-cost-of-startups-going-solo-with-ai",
+      "seen": "2026-12-25T12:00:00+00:00",
+      "url": "https://www.spokesman.com/stories/2026/dec/25/christmas-bureau-helped-bring-joy-to-12900-childre/",
       "all_sources": [
         {
-          "outlet": "bignewsnetwork.com",
-          "url": "http://www.bignewsnetwork.com/news/279523141/economic-watch-chinese-cities-ease-cost-of-startups-going-solo-with-ai",
+          "outlet": "spokesman.com",
+          "url": "https://www.spokesman.com/stories/2026/dec/25/christmas-bureau-helped-bring-joy-to-12900-childre/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "India",
+      "title": "Christmas and New Year celebrations: Sustainable Christmas tree and global cuisines at Coimbatore The Residency Towers",
+      "source": "thehindu.com",
+      "language": "English",
+      "seen": "2026-12-25T12:00:00+00:00",
+      "url": "https://www.thehindu.com/food/sustainable-christmas-tree-and-global-cuisines-at-coimbatores-the-residency-towers/article71848064.ece",
+      "all_sources": [
+        {
+          "outlet": "thehindu.com",
+          "url": "https://www.thehindu.com/food/sustainable-christmas-tree-and-global-cuisines-at-coimbatores-the-residency-towers/article71848064.ece",
           "kind": "news"
         }
       ]
@@ -273,17 +254,169 @@
       "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "United Kingdom",
-      "title": "Everyone is invited - Droitwich vicar Christmas messageThe Droitwich Standard",
-      "source": "droitwichstandard.co.uk",
+      "country": "Grenada",
+      "title": "Christmas message from DPM Leader Peter David",
+      "source": "nowgrenada.com",
       "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://droitwichstandard.co.uk/news/everyone-is-invited-at-christmas-droitwich-vicars-festive-message/",
+      "seen": "2026-12-25T12:00:00+00:00",
+      "url": "https://nowgrenada.com/2026/12/christmas-message-from-dpm-leader-peter-david/",
       "all_sources": [
         {
-          "outlet": "droitwichstandard.co.uk",
-          "url": "https://droitwichstandard.co.uk/news/everyone-is-invited-at-christmas-droitwich-vicars-festive-message/",
+          "outlet": "nowgrenada.com",
+          "url": "https://nowgrenada.com/2026/12/christmas-message-from-dpm-leader-peter-david/",
           "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Niger",
+      "title": "Christmas: Matawalle donates N10m, 10 cows to Zamfara Christians – Daily Trust",
+      "source": "dailytrust.com",
+      "language": "English",
+      "seen": "2026-12-25T12:00:00+00:00",
+      "url": "https://dailytrust.com/christmas-matawalle-donates-n10m-10-cows-to-zamfara-christians/",
+      "all_sources": [
+        {
+          "outlet": "dailytrust.com",
+          "url": "https://dailytrust.com/christmas-matawalle-donates-n10m-10-cows-to-zamfara-christians/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "Community Alliance Church shares the good news of Christmas",
+      "source": "butlereagle.com",
+      "language": "English",
+      "seen": "2026-12-25T12:00:00+00:00",
+      "url": "https://www.butlereagle.com/20261225/community-alliance-church-shares-the-good-news-of-christmas/",
+      "all_sources": [
+        {
+          "outlet": "butlereagle.com",
+          "url": "https://www.butlereagle.com/20261225/community-alliance-church-shares-the-good-news-of-christmas/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Congo’s endangered gorillas get a ray of hope",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-25T09:22:07+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "East Tennessee Own WDVX The WDVX Blue Plate Special 1 / 13 Ella Hooper",
+      "source": "wdvx.com",
+      "language": "English",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://wdvx.com/event/the-wdvx-blue-plate-special-1-13-ella-hooper/",
+      "all_sources": [
+        {
+          "outlet": "wdvx.com",
+          "url": "https://wdvx.com/event/the-wdvx-blue-plate-special-1-13-ella-hooper/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-25T12:00:53+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "From Oscar buzz to orchestra strikes: Dayton biggest arts and entertainment stories of 2026 | Entertainment News",
+      "source": "daytondailynews.com",
+      "language": "English",
+      "seen": "2026-12-25T12:00:00+00:00",
+      "url": "https://www.daytondailynews.com/entertainment/from-oscar-buzz-to-orchestra-strikes-dayton-s-biggest-arts-and-entertainment-stories-of-2026/article_fcc7c5f9-2c63-5878-be36-6be83c4b5a72.html",
+      "all_sources": [
+        {
+          "outlet": "daytondailynews.com",
+          "url": "https://www.daytondailynews.com/entertainment/from-oscar-buzz-to-orchestra-strikes-dayton-s-biggest-arts-and-entertainment-stories-of-2026/article_fcc7c5f9-2c63-5878-be36-6be83c4b5a72.html",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+      "source": "Good News Network",
+      "language": "English",
+      "seen": "2026-12-25T19:00:31+00:00",
+      "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+      "all_sources": [
+        {
+          "outlet": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Giant dung beetles help chimpanzees regenerate rainforests",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-25T04:26:48+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+          "kind": "primary"
         }
       ]
     },
@@ -293,15 +426,15 @@
       "status": "lead only - trace the original source",
       "outlets": 1,
       "country": "",
-      "title": "Farming Beyond the Border Fence: How BSF Helps Punjab’s Farmers Reach Their Land",
+      "title": "How The Better India Readers Helped 2 Mumbai Mums Get 100 Orders for Their Lemon Peel Cleaners",
       "source": "The Better India",
       "language": "English",
-      "seen": "2026-12-24T12:00:38+05:30",
-      "url": "https://thebetterindia.com/governance/bsf-jawans-help-punjab-farmers-border-fence-12911539",
+      "seen": "2026-12-25T17:00:38+05:30",
+      "url": "https://thebetterindia.com/impact/sonia-farheen-mumbai-mothers-startup-urthy-lemon-peel-bioenzyme-cleaners-impact-12942981",
       "all_sources": [
         {
           "outlet": "The Better India",
-          "url": "https://thebetterindia.com/governance/bsf-jawans-help-punjab-farmers-border-fence-12911539",
+          "url": "https://thebetterindia.com/impact/sonia-farheen-mumbai-mothers-startup-urthy-lemon-peel-bioenzyme-cleaners-impact-12942981",
           "kind": "lead"
         }
       ]
@@ -312,72 +445,34 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
+      "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
       "source": "Mongabay",
       "language": "English",
-      "seen": "2026-12-23T15:14:20+00:00",
-      "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
+      "seen": "2026-12-25T04:37:44+00:00",
+      "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
       "all_sources": [
         {
           "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
+          "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
           "kind": "primary"
         }
       ]
     },
     {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United Kingdom",
-      "title": "Frankie Valli tribute show coming to Ipswich after his death",
-      "source": "ipswichstar.co.uk",
-      "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.ipswichstar.co.uk/news/26838848.frankie-valli-tribute-show-coming-ipswich-death/",
-      "all_sources": [
-        {
-          "outlet": "ipswichstar.co.uk",
-          "url": "https://www.ipswichstar.co.uk/news/26838848.frankie-valli-tribute-show-coming-ipswich-death/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
       "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "lead only - trace the original source",
-      "outlets": 1,
-      "country": "",
-      "title": "From Daily Wages to Stable Incomes: How One Foundation Is Changing the Lives of 1.5 Lakh Sanitation Workers",
-      "source": "The Better India",
-      "language": "English",
-      "seen": "2026-12-24T19:00:37+05:30",
-      "url": "https://thebetterindia.com/changemakers/kam-foundation-sanitation-workers-livelihoods-12939824",
-      "all_sources": [
-        {
-          "outlet": "The Better India",
-          "url": "https://thebetterindia.com/changemakers/kam-foundation-sanitation-workers-livelihoods-12939824",
-          "kind": "lead"
-        }
-      ]
-    },
-    {
-      "beat": "Yejin - Science, Tech & Medicine",
       "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "Ireland",
-      "title": "Gaoth Dobhair nursing home units given new names",
-      "source": "donegalnews.com",
+      "country": "Zimbabwe",
+      "title": "Israel Ambassador - designate Sharon Bar - li extends Christmas greetings",
+      "source": "zimbabwestar.com",
       "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://donegalnews.com/gaoth-dobhair-nursing-home-units-given-new-names/",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "http://www.zimbabwestar.com/news/279524424/israel-ambassador-designate-sharon-bar-li-extends-christmas-greetings",
       "all_sources": [
         {
-          "outlet": "donegalnews.com",
-          "url": "https://donegalnews.com/gaoth-dobhair-nursing-home-units-given-new-names/",
+          "outlet": "zimbabwestar.com",
+          "url": "http://www.zimbabwestar.com/news/279524424/israel-ambassador-designate-sharon-bar-li-extends-christmas-greetings",
           "kind": "news"
         }
       ]
@@ -388,203 +483,16 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Getting up close and personal with Tasmania’s tallest trees",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-24T01:10:14+00:00",
-      "url": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Gordon County First Responders Spread Christmas Cheer Through Annual Shop with a Hero Event",
-      "source": "coosavalleynews.com",
-      "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://coosavalleynews.com/2026/12/gordon-county-first-responders-spread-christmas-cheer-through-annual-shop-with-a-hero-event/",
-      "all_sources": [
-        {
-          "outlet": "coosavalleynews.com",
-          "url": "https://coosavalleynews.com/2026/12/gordon-county-first-responders-spread-christmas-cheer-through-annual-shop-with-a-hero-event/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Yejin - Science, Tech & Medicine",
-      "match": "strong",
-      "status": "same article in 8 outlets (one source) - needs a second source",
-      "outlets": 8,
-      "country": "Azerbaijan",
-      "title": "Gujarat CM Bhupendra Patel inaugurates Industrial Expo - 2026",
-      "source": "azerbaijannews.net",
-      "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "http://www.azerbaijannews.net/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026",
-      "all_sources": [
-        {
-          "outlet": "azerbaijannews.net",
-          "url": "http://www.azerbaijannews.net/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026",
-          "kind": "news"
-        },
-        {
-          "outlet": "israelherald.com",
-          "url": "http://www.israelherald.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026",
-          "kind": "news"
-        },
-        {
-          "outlet": "arabherald.com",
-          "url": "http://www.arabherald.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026",
-          "kind": "news"
-        },
-        {
-          "outlet": "iranherald.com",
-          "url": "http://www.iranherald.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026",
-          "kind": "news"
-        },
-        {
-          "outlet": "russiaherald.com",
-          "url": "http://www.russiaherald.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026",
-          "kind": "news"
-        },
-        {
-          "outlet": "parisguardian.com",
-          "url": "http://www.parisguardian.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026",
-          "kind": "news"
-        },
-        {
-          "outlet": "indiagazette.com",
-          "url": "http://www.indiagazette.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026",
-          "kind": "news"
-        },
-        {
-          "outlet": "irishsun.com",
-          "url": "http://www.irishsun.com/news/279522555/gujarat-cm-bhupendra-patel-inaugurates-industrial-expo-2026",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Holiday Reunion: Sheriff office grants inmate Christmas wish",
-      "source": "cdispatch.com",
-      "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://cdispatch.com/news/holiday-reunion-sheriffs-office-grants-inmates-christmas-wish/",
-      "all_sources": [
-        {
-          "outlet": "cdispatch.com",
-          "url": "https://cdispatch.com/news/holiday-reunion-sheriffs-office-grants-inmates-christmas-wish/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "lead only - trace the original source",
-      "outlets": 1,
-      "country": "",
-      "title": "How This Bengaluru Mother Gets Her Kids to Bake, Make Gifts & Celebrate a Greener Christmas",
-      "source": "The Better India",
-      "language": "English",
-      "seen": "2026-12-24T14:00:38+05:30",
-      "url": "https://thebetterindia.com/parenting/sustainable-christmas-decor-baking-ideas-bangalore-family-12942773",
-      "all_sources": [
-        {
-          "outlet": "The Better India",
-          "url": "https://thebetterindia.com/parenting/sustainable-christmas-decor-baking-ideas-bangalore-family-12942773",
-          "kind": "lead"
-        }
-      ]
-    },
-    {
-      "beat": "Yejin - Science, Tech & Medicine",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Human-made noise changes 80% of species studied, analysis finds",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-24T11:41:40+00:00",
-      "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United Kingdom",
-      "title": "King Charles makes change to Christmas King speech | Denbighshire Free Press",
-      "source": "denbighshirefreepress.co.uk",
-      "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.denbighshirefreepress.co.uk/news/26846757.king-charles-makes-change-christmas-kings-speech/",
-      "all_sources": [
-        {
-          "outlet": "denbighshirefreepress.co.uk",
-          "url": "https://www.denbighshirefreepress.co.uk/news/26846757.king-charles-makes-change-christmas-kings-speech/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+      "title": "Italian town votes on granting rights to bees as sentient beings in European first",
       "source": "Guardian Environment",
       "language": "English",
-      "seen": "2026-12-24T14:00:26+00:00",
-      "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+      "seen": "2026-12-25T14:00:56+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
       "all_sources": [
         {
           "outlet": "Guardian Environment",
-          "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
           "kind": "primary"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Last call to give local pet shelters a Silent Night for the holidays by fostering, adopting dogs, cats",
-      "source": "news4jax.com",
-      "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://www.news4jax.com/pets/2026/12/24/last-call-to-give-local-pet-shelters-a-silent-night-for-the-holidays-by-fostering-adopting/",
-      "all_sources": [
-        {
-          "outlet": "news4jax.com",
-          "url": "https://www.news4jax.com/pets/2026/12/24/last-call-to-give-local-pet-shelters-a-silent-night-for-the-holidays-by-fostering-adopting/",
-          "kind": "news"
         }
       ]
     },
@@ -594,16 +502,35 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "United States",
-      "title": "Logan Elm FFA Gives Back This Christmas",
-      "source": "circlevilleherald.com",
+      "title": "Lady Louise Windsor, 22, looks effortlessly elegant in blue coat as she joins brother James, Earl of Wessex, at Sandringham for Christmas",
+      "source": "dailymail.com",
       "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "http://www.circlevilleherald.com/community/logan-elm-ffa-gives-back-this-christmas/article_555c41d9-6e4e-4f91-aac7-41e2b3b38553.html",
+      "seen": "2026-12-25T12:00:00+00:00",
+      "url": "https://www.dailymail.com/news/royals/article-16393177/Lady-Louise-Windsor-22-looks-effortlessly-elegant-blue-coat-joins-royal-family-Sandringham-Christmas-rare-public-outing.html",
       "all_sources": [
         {
-          "outlet": "circlevilleherald.com",
-          "url": "http://www.circlevilleherald.com/community/logan-elm-ffa-gives-back-this-christmas/article_555c41d9-6e4e-4f91-aac7-41e2b3b38553.html",
+          "outlet": "dailymail.com",
+          "url": "https://www.dailymail.com/news/royals/article-16393177/Lady-Louise-Windsor-22-looks-effortlessly-elegant-blue-coat-joins-royal-family-Sandringham-Christmas-rare-public-outing.html",
           "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Unsorted",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-25T14:43:02+00:00",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+          "kind": "primary"
         }
       ]
     },
@@ -627,20 +554,39 @@
       ]
     },
     {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+      "source": "Guardian Environment",
+      "language": "English",
+      "seen": "2026-12-25T08:50:57+00:00",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+      "all_sources": [
+        {
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "beat": "Kiran - Human Spirit",
       "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "United States",
-      "title": "Mentorella: The Historic Italian Mountaintop Refuge Where Popes Go to Encounter Mary",
-      "source": "ncregister.com",
+      "country": "Malawi",
+      "title": "Malawi VP Ansah urges generosity as country faces hardship",
+      "source": "nyasatimes.com",
       "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.ncregister.com/news/mentorella-the-historic-italian-mountaintop-refuge-where-popes-go-to-encounter-mary",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://www.nyasatimes.com/malawis-vp-ansah-urges-generosity-as-country-faces-hardship/",
       "all_sources": [
         {
-          "outlet": "ncregister.com",
-          "url": "https://www.ncregister.com/news/mentorella-the-historic-italian-mountaintop-refuge-where-popes-go-to-encounter-mary",
+          "outlet": "nyasatimes.com",
+          "url": "https://www.nyasatimes.com/malawis-vp-ansah-urges-generosity-as-country-faces-hardship/",
           "kind": "news"
         }
       ]
@@ -654,17 +600,36 @@
       "title": "MoMo Accra Honours 107 Agents, Merchants – Ghanamma. com",
       "source": "ghanamma.com",
       "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://www.ghanamma.com/2026/12/24/momo-accra-honours-107-agents-merchants-3/",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://www.ghanamma.com/2026/12/25/momo-accra-honours-107-agents-merchants-76/",
       "all_sources": [
         {
           "outlet": "ghanamma.com",
-          "url": "https://www.ghanamma.com/2026/12/24/momo-accra-honours-107-agents-merchants-3/",
+          "url": "https://www.ghanamma.com/2026/12/25/momo-accra-honours-107-agents-merchants-76/",
           "kind": "news"
         },
         {
           "outlet": "ghanamma.com",
-          "url": "https://www.ghanamma.com/2026/12/24/momo-accra-honours-107-agents-merchants-6/",
+          "url": "https://www.ghanamma.com/2026/12/25/momo-accra-honours-107-agents-merchants-83/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United States",
+      "title": "NAMI Southeast Louisiana leaves Safe Haven campus | Business News",
+      "source": "nola.com",
+      "language": "English",
+      "seen": "2026-12-25T12:00:00+00:00",
+      "url": "https://www.nola.com/news/business/northshore-safe-haven-campus/article_7d896a39-2740-4f66-9d63-e4d8577dcf5f.html",
+      "all_sources": [
+        {
+          "outlet": "nola.com",
+          "url": "https://www.nola.com/news/business/northshore-safe-haven-campus/article_7d896a39-2740-4f66-9d63-e4d8577dcf5f.html",
           "kind": "news"
         }
       ]
@@ -674,16 +639,16 @@
       "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "Malawi",
-      "title": "NBM plc wraps up 12 Days of Christma initiative",
-      "source": "malawivoice.com",
+      "country": "United Kingdom",
+      "title": "Nearly £3, 000 raised for Weymouth and Portland good causes",
+      "source": "dorsetecho.co.uk",
       "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.malawivoice.com/2026/12/24/nbm-plc-wraps-up-12-days-of-christmas-initiative/",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://www.dorsetecho.co.uk/news/26845576.nearly-3-000-raised-weymouth-portland-good-causes/",
       "all_sources": [
         {
-          "outlet": "malawivoice.com",
-          "url": "https://www.malawivoice.com/2026/12/24/nbm-plc-wraps-up-12-days-of-christmas-initiative/",
+          "outlet": "dorsetecho.co.uk",
+          "url": "https://www.dorsetecho.co.uk/news/26845576.nearly-3-000-raised-weymouth-portland-good-causes/",
           "kind": "news"
         }
       ]
@@ -709,143 +674,76 @@
     },
     {
       "beat": "Kiran - Human Spirit",
-      "match": "strong",
+      "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "United Kingdom",
-      "title": "North East Wales Search and Rescue team thanks supporters | Denbighshire Free Press",
-      "source": "denbighshirefreepress.co.uk",
+      "country": "India",
+      "title": "Odisha moves closer to Uniform Civil Code; State law commission recommends Saman Nagarika Samhita Odisha Vidheyak",
+      "source": "calcuttanews.net",
       "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.denbighshirefreepress.co.uk/news/26846564.north-east-wales-search-rescue-team-thanks-supporters/",
+      "seen": "2026-12-25T12:00:00+00:00",
+      "url": "http://www.calcuttanews.net/news/279524502/odisha-moves-closer-to-uniform-civil-code-state-law-commission-recommends-saman-nagarika-samhita-odisha-vidheyak",
       "all_sources": [
         {
-          "outlet": "denbighshirefreepress.co.uk",
-          "url": "https://www.denbighshirefreepress.co.uk/news/26846564.north-east-wales-search-rescue-team-thanks-supporters/",
+          "outlet": "calcuttanews.net",
+          "url": "http://www.calcuttanews.net/news/279524502/odisha-moves-closer-to-uniform-civil-code-state-law-commission-recommends-saman-nagarika-samhita-odisha-vidheyak",
           "kind": "news"
         }
       ]
     },
     {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
+      "beat": "Caio - Society & Culture",
+      "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "Canada",
-      "title": "Northumberland OPP chips in to help with annual toy drive",
-      "source": "northumberlandnews.com",
+      "country": "India",
+      "title": "PM Modi To Focus On Focus On FTAs, State Finances At Conference Of Chief Secretaries On Dec 26 - 27",
+      "source": "freepressjournal.in",
       "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.northumberlandnews.com/news/northumberland-opp-chips-in-to-help-with-annual-toy-drive/article_867d4f30-5d8b-5e5d-ae93-af5d293a3d0b.html",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://www.freepressjournal.in/business/pm-modi-to-focus-on-focus-on-ftas-state-finances-at-conference-of-chief-secretaries-on-dec-26-27",
       "all_sources": [
         {
-          "outlet": "northumberlandnews.com",
-          "url": "https://www.northumberlandnews.com/news/northumberland-opp-chips-in-to-help-with-annual-toy-drive/article_867d4f30-5d8b-5e5d-ae93-af5d293a3d0b.html",
+          "outlet": "freepressjournal.in",
+          "url": "https://www.freepressjournal.in/business/pm-modi-to-focus-on-focus-on-ftas-state-finances-at-conference-of-chief-secretaries-on-dec-26-27",
           "kind": "news"
         }
       ]
     },
     {
-      "beat": "Makeda - Planet & Crisis",
+      "beat": "Yejin - Science, Tech & Medicine",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
       "country": "",
-      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-      "source": "ScienceDaily",
+      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "source": "Guardian Environment",
       "language": "English",
-      "seen": "2026-12-23T12:27:40-05:00",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+      "seen": "2026-12-25T05:00:46+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
       "all_sources": [
         {
-          "outlet": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+          "outlet": "Guardian Environment",
+          "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
           "kind": "primary"
         }
       ]
     },
     {
       "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "Philippines",
-      "title": "PSE secures SEC nod on Green Equity rules",
-      "source": "philstar.com",
-      "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.philstar.com/business/2026/12/25/2578956/pse-secures-sec-nod-green-equity-rules",
-      "all_sources": [
-        {
-          "outlet": "philstar.com",
-          "url": "https://www.philstar.com/business/2026/12/25/2578956/pse-secures-sec-nod-green-equity-rules",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "Ireland",
-      "title": "President Connolly Celebrates 1, 000 Bikes Restored By Mountjoy Inmates",
-      "source": "nova.ie",
+      "country": "Ghana",
+      "title": "SNF puts smiles on children faces with Christmas donation – Ghanamma. com",
+      "source": "ghanamma.com",
       "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://www.nova.ie/president-connolly-celebrates-1000-bikes-restored-by-mountjoy-inmates/",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://www.ghanamma.com/2026/12/25/snf-puts-smiles-on-childrens-faces-with-christmas-donation-30/",
       "all_sources": [
         {
-          "outlet": "nova.ie",
-          "url": "https://www.nova.ie/president-connolly-celebrates-1000-bikes-restored-by-mountjoy-inmates/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United Kingdom",
-      "title": "RSPCA looking for Suffolk home for lurcher puppy Parsnip",
-      "source": "ipswichstar.co.uk",
-      "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.ipswichstar.co.uk/news/26845923.rspca-looking-suffolk-home-lurcher-puppy-parsnip/",
-      "all_sources": [
-        {
-          "outlet": "ipswichstar.co.uk",
-          "url": "https://www.ipswichstar.co.uk/news/26845923.rspca-looking-suffolk-home-lurcher-puppy-parsnip/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "weak",
-      "status": "same article in 3 outlets (one source) - needs a second source",
-      "outlets": 3,
-      "country": "Canada",
-      "title": "Red Sea Global Brings Fairmont Legacy to Shura Island",
-      "source": "edmontonsun.com",
-      "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://edmontonsun.com/press-releases/business-wire/red-sea-global-brings-fairmonts-legacy-to-shura-island/",
-      "all_sources": [
-        {
-          "outlet": "edmontonsun.com",
-          "url": "https://edmontonsun.com/press-releases/business-wire/red-sea-global-brings-fairmonts-legacy-to-shura-island/",
-          "kind": "news"
-        },
-        {
-          "outlet": "saultstar.com",
-          "url": "https://www.saultstar.com/press-releases/business-wire/red-sea-global-brings-fairmonts-legacy-to-shura-island/",
-          "kind": "news"
-        },
-        {
-          "outlet": "standard-freeholder.com",
-          "url": "https://www.standard-freeholder.com/press-releases/business-wire/red-sea-global-brings-fairmonts-legacy-to-shura-island/",
+          "outlet": "ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/25/snf-puts-smiles-on-childrens-faces-with-christmas-donation-30/",
           "kind": "news"
         }
       ]
@@ -856,15 +754,15 @@
       "status": "needs a second source",
       "outlets": 1,
       "country": "United Kingdom",
-      "title": "Residents urged to stream George the station cat Xmas song",
-      "source": "stourbridgenews.co.uk",
+      "title": "Santa joins Memory Café for Christmas singing and dancing",
+      "source": "swindonadvertiser.co.uk",
       "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://www.stourbridgenews.co.uk/news/26847078.residents-urged-stream-george-station-cats-xmas-song/",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://www.swindonadvertiser.co.uk/news/26846400.santa-joins-memory-caf-christmas-singing-dancing/",
       "all_sources": [
         {
-          "outlet": "stourbridgenews.co.uk",
-          "url": "https://www.stourbridgenews.co.uk/news/26847078.residents-urged-stream-george-station-cats-xmas-song/",
+          "outlet": "swindonadvertiser.co.uk",
+          "url": "https://www.swindonadvertiser.co.uk/news/26846400.santa-joins-memory-caf-christmas-singing-dancing/",
           "kind": "news"
         }
       ]
@@ -872,18 +770,42 @@
     {
       "beat": "Kiran - Human Spirit",
       "match": "weak",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "Ghana",
+      "title": "Save Nations Foundation Extends Christmas Support To Orphanage In Accra – Ghanamma. com",
+      "source": "ghanamma.com",
+      "language": "English",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://www.ghanamma.com/2026/12/25/save-nations-foundation-extends-christmas-support-to-orphanage-in-accra-10/",
+      "all_sources": [
+        {
+          "outlet": "ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/25/save-nations-foundation-extends-christmas-support-to-orphanage-in-accra-10/",
+          "kind": "news"
+        },
+        {
+          "outlet": "ghanamma.com",
+          "url": "https://www.ghanamma.com/2026/12/25/save-nations-foundation-extends-christmas-support-to-orphanage-in-accra-17/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Rory - Planet through art",
+      "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
       "country": "United States",
-      "title": "Santa makes his rounds before the big night",
-      "source": "altoonamirror.com",
+      "title": "Schenectady Historical Society Festival of Trees hits 20 years | Events",
+      "source": "dailygazette.com",
       "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://www.altoonamirror.com/news/local-news/2026/12/blair-santaclaus-makes-local-rounds/",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://www.dailygazette.com/spotlightnews/news/events/schenectady-festival-of-trees-historical-society/article_5e7da89c-38c9-482c-b70d-a7ce281d8023.html",
       "all_sources": [
         {
-          "outlet": "altoonamirror.com",
-          "url": "https://www.altoonamirror.com/news/local-news/2026/12/blair-santaclaus-makes-local-rounds/",
+          "outlet": "dailygazette.com",
+          "url": "https://www.dailygazette.com/spotlightnews/news/events/schenectady-festival-of-trees-historical-society/article_5e7da89c-38c9-482c-b70d-a7ce281d8023.html",
           "kind": "news"
         }
       ]
@@ -908,21 +830,40 @@
       ]
     },
     {
-      "beat": "Yejin - Science, Tech & Medicine",
+      "beat": "Kiran - Human Spirit",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "",
-      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-      "source": "ScienceDaily",
+      "country": "United Kingdom",
+      "title": "Swindon council staff donate Christmas gifts to families",
+      "source": "swindonadvertiser.co.uk",
       "language": "English",
-      "seen": "2026-12-24T00:33:48-05:00",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://www.swindonadvertiser.co.uk/news/26846317.swindon-council-staff-donate-christmas-gifts-families/",
       "all_sources": [
         {
-          "outlet": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
-          "kind": "primary"
+          "outlet": "swindonadvertiser.co.uk",
+          "url": "https://www.swindonadvertiser.co.uk/news/26846317.swindon-council-staff-donate-christmas-gifts-families/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "beat": "Kiran - Human Spirit",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "United Kingdom",
+      "title": "Swindon council urges residents to volunteer in New Year",
+      "source": "swindonadvertiser.co.uk",
+      "language": "English",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://www.swindonadvertiser.co.uk/news/26846063.swindon-council-urges-residents-volunteer-new-year/",
+      "all_sources": [
+        {
+          "outlet": "swindonadvertiser.co.uk",
+          "url": "https://www.swindonadvertiser.co.uk/news/26846063.swindon-council-urges-residents-volunteer-new-year/",
+          "kind": "news"
         }
       ]
     },
@@ -931,36 +872,17 @@
       "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "United Kingdom",
-      "title": "Tenbury Regal panto stars praise magical Jack and the Beanstalk",
-      "source": "ludlowadvertiser.co.uk",
+      "country": "United States",
+      "title": "This Day in Rock History: December 25",
+      "source": "myq105.com",
       "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://www.ludlowadvertiser.co.uk/news/26835567.tenbury-regal-panto-stars-praise-magical-jack-beanstalk/",
+      "seen": "2026-12-25T12:00:00+00:00",
+      "url": "https://myq105.com/2026/12/25/this-day-in-rock-history-december-25-2/",
       "all_sources": [
         {
-          "outlet": "ludlowadvertiser.co.uk",
-          "url": "https://www.ludlowadvertiser.co.uk/news/26835567.tenbury-regal-panto-stars-praise-magical-jack-beanstalk/",
+          "outlet": "myq105.com",
+          "url": "https://myq105.com/2026/12/25/this-day-in-rock-history-december-25-2/",
           "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "strong",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "",
-      "title": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
-      "source": "Mongabay",
-      "language": "English",
-      "seen": "2026-12-24T05:44:08+00:00",
-      "url": "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find/",
-      "all_sources": [
-        {
-          "outlet": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find/",
-          "kind": "primary"
         }
       ]
     },
@@ -984,101 +906,20 @@
       ]
     },
     {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "Ghana",
-      "title": "Toyota to make Ghana regional hub, Meiji to open factory - Ablakwa reveals Japan deals",
-      "source": "myjoyonline.com",
-      "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.myjoyonline.com/toyota-to-make-ghana-regional-hub-meiji-to-open-factory-ablakwa-reveals-japan-deals/",
-      "all_sources": [
-        {
-          "outlet": "myjoyonline.com",
-          "url": "https://www.myjoyonline.com/toyota-to-make-ghana-regional-hub-meiji-to-open-factory-ablakwa-reveals-japan-deals/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
+      "beat": "Kiran - Human Spirit",
       "match": "strong",
       "status": "needs a second source",
       "outlets": 1,
       "country": "United States",
-      "title": "US Wildland Fire Service and US Forest Service share vision for modernizing wildfire technology",
-      "source": "montanaoutdoor.com",
+      "title": "Travis Scott Cactus Jack Foundation Gifts Houston Families",
+      "source": "wiznation.com",
       "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://www.montanaoutdoor.com/2026/12/us-wildland-fire-service-and-us-forest-service-share-vision-for-modernizing-wildfire-technology/",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "https://wiznation.com/4177626/travis-scotts-cactus-jack-foundation-winter-wonderland/",
       "all_sources": [
         {
-          "outlet": "montanaoutdoor.com",
-          "url": "https://www.montanaoutdoor.com/2026/12/us-wildland-fire-service-and-us-forest-service-share-vision-for-modernizing-wildfire-technology/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Makeda - Planet & Crisis",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "India",
-      "title": "Uttarakhand CM Dhami inaugurates, lays foundation stones for 17 projects worth Rs 984. 16 crore in Paui Garhwal",
-      "source": "indiagazette.com",
-      "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "http://www.indiagazette.com/news/279523077/uttarakhand-cm-dhami-inaugurates-lays-foundation-stones-for-17-projects-worth-rs-98416-crore-in-paui-garhwal",
-      "all_sources": [
-        {
-          "outlet": "indiagazette.com",
-          "url": "http://www.indiagazette.com/news/279523077/uttarakhand-cm-dhami-inaugurates-lays-foundation-stones-for-17-projects-worth-rs-98416-crore-in-paui-garhwal",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "What Happening, Dec. 24",
-      "source": "wyomingnews.com",
-      "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://www.wyomingnews.com/laramieboomerang/laramieboomerang/announcements/community_news/whats-happening-dec-24/article_517acaea-c50c-4feb-9034-4d969b7b84b5.html",
-      "all_sources": [
-        {
-          "outlet": "wyomingnews.com",
-          "url": "https://www.wyomingnews.com/laramieboomerang/laramieboomerang/announcements/community_news/whats-happening-dec-24/article_517acaea-c50c-4feb-9034-4d969b7b84b5.html",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "same article in 2 outlets (one source) - needs a second source",
-      "outlets": 2,
-      "country": "United States",
-      "title": "What ever happened to the leg lamp from A Christmas Story?",
-      "source": "wsbt.com",
-      "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://wsbt.com/news/entertainment/what-ever-happened-to-the-leg-lamp-from-a-christmas-story",
-      "all_sources": [
-        {
-          "outlet": "wsbt.com",
-          "url": "https://wsbt.com/news/entertainment/what-ever-happened-to-the-leg-lamp-from-a-christmas-story",
-          "kind": "news"
-        },
-        {
-          "outlet": "cnycentral.com",
-          "url": "https://cnycentral.com/news/entertainment/what-ever-happened-to-the-leg-lamp-from-a-christmas-story",
+          "outlet": "wiznation.com",
+          "url": "https://wiznation.com/4177626/travis-scotts-cactus-jack-foundation-winter-wonderland/",
           "kind": "news"
         }
       ]
@@ -1103,78 +944,59 @@
       ]
     },
     {
-      "beat": "Kiran - Human Spirit",
+      "beat": "Rory - Planet through art",
+      "match": "strong",
+      "status": "lead only - trace the original source",
+      "outlets": 1,
+      "country": "",
+      "title": "Who Was the Carnatic Singer Who Won Sarojini Naidu’s Admiration?",
+      "source": "The Better India",
+      "language": "English",
+      "seen": "2026-12-25T08:00:37+05:30",
+      "url": "https://thebetterindia.com/culture/ms-subbulakshmi-sarojini-naidu-nightingale-of-india-12943119",
+      "all_sources": [
+        {
+          "outlet": "The Better India",
+          "url": "https://thebetterindia.com/culture/ms-subbulakshmi-sarojini-naidu-nightingale-of-india-12943119",
+          "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Caio - Society & Culture",
       "match": "weak",
       "status": "needs a second source",
       "outlets": 1,
-      "country": "United Kingdom",
-      "title": "Where to get a free Christmas Day dinner in Pembrokeshire",
-      "source": "westerntelegraph.co.uk",
+      "country": "Pakistan",
+      "title": "Yearender: China - Pakistan cooperation gains new dimensions as ties mark 75th anniversary",
+      "source": "southeastasiapost.com",
       "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.westerntelegraph.co.uk/news/26846319.get-free-christmas-day-dinner-pembrokeshire/",
+      "seen": "2026-12-25T10:15:00+00:00",
+      "url": "http://www.southeastasiapost.com/news/279524405/yearender-china-pakistan-cooperation-gains-new-dimensions-as-ties-mark-75th-anniversary",
       "all_sources": [
         {
-          "outlet": "westerntelegraph.co.uk",
-          "url": "https://www.westerntelegraph.co.uk/news/26846319.get-free-christmas-day-dinner-pembrokeshire/",
+          "outlet": "southeastasiapost.com",
+          "url": "http://www.southeastasiapost.com/news/279524405/yearender-china-pakistan-cooperation-gains-new-dimensions-as-ties-mark-75th-anniversary",
           "kind": "news"
         }
       ]
     },
     {
       "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
+      "match": "strong",
+      "status": "lead only - trace the original source",
       "outlets": 1,
-      "country": "United Kingdom",
-      "title": "Why All Creatures Great and Small is a Christmas favourite | Bradford Telegraph and Argus",
-      "source": "thetelegraphandargus.co.uk",
+      "country": "",
+      "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+      "source": "Good News Network",
       "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://www.thetelegraphandargus.co.uk/news/26846672.creatures-great-small-christmas-favourite/",
+      "seen": "2026-12-25T13:00:43+00:00",
+      "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
       "all_sources": [
         {
-          "outlet": "thetelegraphandargus.co.uk",
-          "url": "https://www.thetelegraphandargus.co.uk/news/26846672.creatures-great-small-christmas-favourite/",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Worth noting, Dec. 24",
-      "source": "wyomingnews.com",
-      "language": "English",
-      "seen": "2026-12-24T16:00:00+00:00",
-      "url": "https://www.wyomingnews.com/laramieboomerang/laramieboomerang/announcements/community_news/worth-noting-dec-24/article_5a6d8fd8-83a7-4055-8b74-c22bd1fef47f.html",
-      "all_sources": [
-        {
-          "outlet": "wyomingnews.com",
-          "url": "https://www.wyomingnews.com/laramieboomerang/laramieboomerang/announcements/community_news/worth-noting-dec-24/article_5a6d8fd8-83a7-4055-8b74-c22bd1fef47f.html",
-          "kind": "news"
-        }
-      ]
-    },
-    {
-      "beat": "Kiran - Human Spirit",
-      "match": "weak",
-      "status": "needs a second source",
-      "outlets": 1,
-      "country": "United States",
-      "title": "Young Peruvian Recalls Pope Leo XIV Now - Viral Rendition of Feliz Navidad in 2014",
-      "source": "ncregister.com",
-      "language": "English",
-      "seen": "2026-12-24T16:45:00+00:00",
-      "url": "https://www.ncregister.com/news/young-peruvian-recalls-pope-leo-xiv-s-now-viral-rendition-of-feliz-navidad-in-2014-iy7i66yw",
-      "all_sources": [
-        {
-          "outlet": "ncregister.com",
-          "url": "https://www.ncregister.com/news/young-peruvian-recalls-pope-leo-xiv-s-now-viral-rendition-of-feliz-navidad-in-2014-iy7i66yw",
-          "kind": "news"
+          "outlet": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+          "kind": "lead"
         }
       ]
     },
@@ -1194,6 +1016,25 @@
           "outlet": "The Better India",
           "url": "https://thebetterindia.com/farming/pune-school-farming-lessons-nursery-class-8-kisan-diwas-12940449",
           "kind": "lead"
+        }
+      ]
+    },
+    {
+      "beat": "Makeda - Planet & Crisis",
+      "match": "strong",
+      "status": "needs a second source",
+      "outlets": 1,
+      "country": "",
+      "title": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
+      "source": "Mongabay",
+      "language": "English",
+      "seen": "2026-12-25T07:04:29+00:00",
+      "url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
+      "all_sources": [
+        {
+          "outlet": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
+          "kind": "primary"
         }
       ]
     }
