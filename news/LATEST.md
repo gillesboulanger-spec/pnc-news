@@ -1,288 +1,263 @@
-# PNC newsdesk - 2026-12-31
+# PNC newsdesk - 2027-01-01
 
-110 candidate stories from the last 24 h whose headline names a PNC topic, plus 97 weaker matches (GDELT tone > 3, plus RSS). Candidates only: two independent sources before anything airs.
+95 candidate stories from the last 24 h whose headline names a PNC topic, plus 115 weaker matches (GDELT tone > 3, plus RSS). Candidates only: two independent sources before anything airs.
 
-## Kiran - Human Spirit (46)
+## Kiran - Human Spirit (13)
 
-1. **American Red Cross volunteers in Oklahoma assist more than 5, 000 people in 2026** (United States) - _2 outlets - check they're independent_
-    - [ktul.com](https://ktul.com/news/local/american-red-cross-volunteers-in-oklahoma-assist-more-than-5000-people-in-2026-12-30-2026)
-    - [greatbendpost.com](https://greatbendpost.com/posts/cc6361a0-999c-4efb-a4da-5f16bea636b6)
-2. **L. A. Animal Services to Expand Weekend Shelter Hours Starting Saturday** (United States) - _2 outlets - check they're independent_
-    - [kfiam640.iheart.com](https://kfiam640.iheart.com/content/2026-12-30-la-animal-services-to-expand-weekend-shelter-hours-starting-saturday/)
-    - [nbclosangeles.com](https://www.nbclosangeles.com/news/local/la-animal-services-to-expand-weekend-shelter-hours-starting-saturday/3987401/)
-3. **Surfers rescue five after boat capsizes at Port Alfred** - _2 outlets - check they're independent_
-    - [dailydispatch.co.za](https://dailydispatch.co.za/news/2026-12-30-surfers-rescue-five-after-boat-capsizes-at-port-alfred/)
-    - [theherald.co.za](https://theherald.co.za/news/2026-12-30-surfers-rush-to-aid-five-after-boat-capsizes-in-port-alfred/)
-4. **1win Charity Reports Over $645, 000 in Global Charitable Contributions in 2026** (Canada) - _same article in 9 outlets (one source) - needs a second source_
-    - [thewhig.com](https://www.thewhig.com/press-releases/newsfile/1win-charity-reports-over-645000-in-global-charitable-contributions-in-2026/)
-    - [dailyadvance.com](http://www.dailyadvance.com/news/national/1win-charity-reports-over-645-000-in-global-charitable-contributions-in-2026/article_6331a3a5-be07-512b-b097-4a275bd0bc77.html)
-    - [vietnamnews.vn](https://vietnamnews.vn/media-outreach/1807556/1win-charity-reports-over-645-000-in-global-charitable-contributions-in-2026.html)
-    - [northernnews.ca](https://www.northernnews.ca/press-releases/newsfile/1win-charity-reports-over-645000-in-global-charitable-contributions-in-2026/)
-    - [stratfordbeaconherald.com](https://www.stratfordbeaconherald.com/press-releases/newsfile/1win-charity-reports-over-645000-in-global-charitable-contributions-in-2026/)
-5. **55 Rescued Hens Need Hudson Valley Homes for the New Year** (United States) - _same article in 3 outlets (one source) - needs a second source_
-    - [hudsonvalleycountry.com](https://hudsonvalleycountry.com/ixp/705/p/hens-rescued-catskill-sanctuary/)
-    - [wrrv.com](https://wrrv.com/ixp/705/p/hens-rescued-catskill-sanctuary/)
-    - [cnynews.com](https://cnynews.com/ixp/705/p/hens-rescued-catskill-sanctuary/)
-6. **Animal Rescue Cumbria seeks foster home for elderly dog Chippy** (United Kingdom) - _same article in 3 outlets (one source) - needs a second source_
-    - [timesandstar.co.uk](https://www.timesandstar.co.uk/news/26849444.animal-rescue-cumbria-seeks-foster-home-elderly-dog-chippy/)
-    - [thewestmorlandgazette.co.uk](https://www.thewestmorlandgazette.co.uk/news/26849444.animal-rescue-cumbria-seeks-foster-home-elderly-dog-chippy/)
-    - [nwemail.co.uk](https://www.nwemail.co.uk/news/26849444.animal-rescue-cumbria-seeks-foster-home-elderly-dog-chippy/)
-7. **Audrey Butterfly Effect spreads kindness across southern Denton County - Cross Timbers Gazette | Southern Denton County | Flower Mound** (United States) - _needs a second source_
-    - [crosstimbersgazette.com](https://www.crosstimbersgazette.com/2026/12/30/audreys-butterfly-effect-spreads-kindness-across-southern-denton-county/)
-8. **BHB donates Christmas gifts to seniors** (Bermuda) - _needs a second source_
-    - [royalgazette.com](https://www.royalgazette.com/health/news/article/20261230/bhb-donates-christmas-gifts-to-seniors/)
-9. **Blackburn volunteers plan New Year Day clean - up** (United Kingdom) - _needs a second source_
-    - [asianimage.co.uk](https://www.asianimage.co.uk/news/26841963.blackburn-muslim-volunteers-plan-new-years-day-clean-up/)
-10. **Blue Star Donut final donation to Portland non - profit will help feed thousands** (United States) - _needs a second source_
-    - [katu.com](https://katu.com/news/local/blue-star-donuts-final-donation-could-help-feed-thousands-in-portland-blanchet-house-james-smith-500-pounds-flour-eggs-sugar-ingredients-demand-in-need-portland-old-town)
-11. **Butterfly numbers booming in an 'unlikely spot'** - _needs a second source_
-    - [BBC Science & Environment](https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss)
-12. **Buying a Saree? Weavers Share 6 Simple Checks to Tell a Handloom From a Powerloom Copy** - _lead only - trace the original source_
-    - [The Better India](https://thebetterindia.com/culture/how-to-identify-handloom-saree-vs-powerloom-keyphrase-how-to-identify-handloom-saree-12940279)
-13. **DaBella Cares Donates $1, 000 to Oregon Humane Supporting Financial Assistance for Pet Owners in Portland, Oregon** (United States) - _same article in 2 outlets (one source) - needs a second source_
-    - [tennesseedaily.com](http://www.tennesseedaily.com/news/279534301/dabella-cares-donates-1000-to-oregon-humane-supporting-financial-assistance-for-pet-owners-in-portland-oregon)
-    - [hawaiitelegraph.com](http://www.hawaiitelegraph.com/news/279534301/dabella-cares-donates-1000-to-oregon-humane-supporting-financial-assistance-for-pet-owners-in-portland-oregon)
-14. **Discarded Christmas trees offer shelter and enrichment for wildlife sanctuary animals** (United States) - _needs a second source_
-    - [wcti12.com](https://wcti12.com/news/local/christmas-trees-find-a-second-life-at-enc-wildlife-sanctuaries)
-15. **Environment ministry rescues stranded sea turtle in northern beach** (Qatar) - _needs a second source_
-    - [qatar-tribune.com](https://www.qatar-tribune.com/article/272107/latest-news/environment-ministry-rescues-stranded-sea-turtle-in-northern-beach)
-16. **GFWC Northeastern Women Clubs donate to Gifts for Teens** (United States) - _needs a second source_
-    - [timesleader.com](https://www.timesleader.com/features/1773245/gfwc-northeastern-womens-clubs-donate-to-gifts-for-teens)
-17. **GIFT City treasury business sees 131 % surge; Bosch, AdaniConneX, NMDC join** (India) - _needs a second source_
-    - [thehindubusinessline.com](https://www.thehindubusinessline.com/markets/gift-citys-treasury-business-surges-131-in-a-year-bosch-adaniconnex-nmdc-among-fresh-entrants/article71871282.ece)
-18. **George is right here. He just grown a lot! Prince William hilarious response to well - wisher who couldnt spot young royal, 13, at Sandringham walkabout** (United States) - _needs a second source_
-    - [dailymail.com](https://www.dailymail.com/lifestyle/article-16401827/George-Prince-William-Sandringham-height-fan.html)
-19. **Giving Tree brings holiday gifts and joy to Marklund residents** (United States) - _needs a second source_
-    - [dailyherald.com](https://www.dailyherald.com/2026/12/30/giving-tree-brings-holiday-gifts-and-joy-to-marklund-residents/)
-20. **Honour for man who helped in search for April Jones and Thai cave rescue** (United Kingdom) - _needs a second source_
-    - [walesonline.co.uk](https://www.walesonline.co.uk/news/wales-news/honour-man-who-helped-search-35118400)
-21. **How to Grow Anjeer at Home in Pots & Gardens** - _lead only - trace the original source_
-    - [The Better India](https://thebetterindia.com/gardening/how-to-grow-figs-at-home-ajneer-backyard-terrace-12964312)
-    - [The Better India](https://thebetterindia.com/gardening/grow-winter-vegetables-at-home-container-gardening-tips-abhinav-yadav-instagram-12960579)
-22. **Joy & Kindness Arrive For 3 Zodiac Signs On December 31, 2026** (United States) - _needs a second source_
-    - [yourtango.com](https://www.yourtango.com/zodiac/joy-kindness-zodiac-signs-december-31-2026)
-23. **Kidnapped government official rescued in East Darfur El - Daein** (South Sudan) - _needs a second source_
-    - [radiotamazuj.org](https://www.radiotamazuj.org/en/news/article/kidnapped-government-official-rescued-in-east-darfurs-el-daein)
-24. **Kind Hearted Beings CEO brings Christmas cheer to children at Achimota Abofu** (Ghana) - _needs a second source_
-    - [myjoyonline.com](https://www.myjoyonline.com/kind-hearted-beings-ceo-brings-christmas-cheer-to-children-at-achimota-abofu/)
-25. **Korean government backs emergency water aid for Fiji families** (Fiji) - _needs a second source_
-    - [islandsbusiness.com](https://islandsbusiness.com/news-break/korean-government-backs-emergency-water-aid-for-fiji-families/)
-26. **Life on Mars could be hiding just millimeters beneath the surface** - _needs a second source_
+1. **Wildcats breed in English countryside for first time in more than a century** - _2 outlets - check they're independent_
+    - [Guardian Environment](https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century)
+    - [BBC Science & Environment](https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss)
+2. **10 Best Small Towns in Florida With Mom - and - Pop Businesses, Quiet Shorelines, and Laid - back Vibes** (United States) - _needs a second source_
+    - [aol.com](https://www.aol.com/articles/10-best-small-towns-florida-220000000.html)
+3. **2027: A year of hope and resolve** (India) - _needs a second source_
+    - [thenorthlines.com](https://thenorthlines.com/2027-a-year-of-hope-and-resolve/)
+4. **Bahamas National Trust Champions Saved Habitat for Thousands of Flamingos** (United States) - _needs a second source_
+    - [shockya.com](https://www.shockya.com/news/2026/12/30/bahamas-national-trust-champions-saved-habitat-for-thousands-of-flamingos/)
+5. **Flipping 4 Philanthropy Turns Home Renovation Into $50, 000 for Local Charities** (United States) - _needs a second source_
+    - [thecitizen.com](https://thecitizen.com/2026/12/31/flipping-4-philanthropy-turns-home-renovation-into-50000-for-local-charities/)
+6. **Indian farmers ask for permission to kill themselves after El Niño ruins crops** - _needs a second source_
+    - [Guardian Environment](https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops)
+7. **Life on Mars could be hiding just millimeters beneath the surface** - _needs a second source_
     - [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261230080907.htm)
-27. **Long Beach volunteers pack dry vegetarian meals for underserved communities.** (India) - _needs a second source_
-    - [indiawest.com](https://indiawest.com/long-beach-volunteers-prepare-10000-meals-distribute-holiday-toys/)
-28. **Miami biggest dog - friendly brunch returns with 15 top restaurants** (United States) - _needs a second source_
-    - [miaminewtimes.com](https://www.miaminewtimes.com/food-drink/miamis-biggest-dog-friendly-brunch-returns-with-15-top-restaurants-40606999/)
-29. **Oswego County TodayEJD Middle School hosts annual Polar Express gift - giving event** (United States) - _needs a second source_
-    - [oswegocountytoday.com](https://oswegocountytoday.com/community/ejd-middle-school-polar-express-event-2026/)
-30. **Over 650 Christmas gifts donated to Worcestershire hospitals** (United Kingdom) - _same article in 4 outlets (one source) - needs a second source_
-    - [eveshamjournal.co.uk](https://www.eveshamjournal.co.uk/news/26855969.650-christmas-gifts-donated-worcestershire-hospitals/)
-    - [worcesternews.co.uk](https://www.worcesternews.co.uk/news/26855969.650-christmas-gifts-donated-worcestershire-hospitals/)
-    - [redditchadvertiser.co.uk](https://www.redditchadvertiser.co.uk/news/26855439.650-christmas-gifts-donated-worcestershire-hospitals/)
-    - [kidderminstershuttle.co.uk](https://www.kidderminstershuttle.co.uk/news/26855439.650-christmas-gifts-donated-worcestershire-hospitals/)
-    _...and 16 more in latest.json._
+8. **Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman’s Beloved Dog Home** - _lead only - trace the original source_
+    - [Good News Network](https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/)
+9. **Maasai women are cleaning up a Kenyan river, but the biggest threats lie beyond their reach** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/2026/12/maasai-women-are-cleaning-up-a-kenyan-river-but-the-biggest-threats-lie-beyond-their-reach/)
+10. **Shropshire charity founder leads county King New Year Honours** (United Kingdom) - _needs a second source_
+    - [shropshirelive.com](https://www.shropshirelive.com/news/2026/12/31/shropshire-charity-founder-leads-countys-kings-new-year-honours/)
+11. **The Bahamas Created a Vast Shark Sanctuary by Banning Commercial Shark Fishing in 2011** (United States) - _needs a second source_
+    - [shockya.com](https://www.shockya.com/news/2026/12/31/the-bahamas-created-a-vast-shark-sanctuary-by-banning-commercial-shark-fishing-in-2011/)
+12. **The Year People Showed Up: 10 Stories of Kindness From 2026** - _lead only - trace the original source_
+    - [Good News Network](https://www.goodnewsnetwork.org/kindness-stories-2026-year-people-showed-up/)
+13. **Watch: Rose Parade volunteers react to historic postponement due to weather** - _needs a second source_
+    - [BBC Science & Environment](https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss)
 
-## Makeda - Planet & Crisis (34)
+## Makeda - Planet & Crisis (38)
 
-1. **Oman: Oman inaugurates three renewable energy projects with combined capacity of 327MW** (United States) - _2 outlets - check they're independent_
-    - [gdnonline.com](https://www.gdnonline.com:443/Details/1417242/Oman-inaugurates-three-renewable-energy-projects-with-combined-capacity-of-327MW)
-    - [tradearabia.com](https://tradearabia.com:443/News/491968/Oman-launches-327-MW-renewable-energy-projects-worth-$286m/OGN)
-    - [tradearabia.com](https://tradearabia.com:443/News/491968/Oman-launches-327-MW-renewable-energy-projects-worth-$286m)
-2. **1911 NYC Footage Restored With Custom Colorization Software** (United States) - _needs a second source_
-    - [laughingsquid.com](https://laughingsquid.com/restored-1911-new-york-city-footage/)
-3. **A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford** - _needs a second source_
-    - [Guardian Environment](https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times)
-4. **ACEN bags deals for Australian solar, wind projects** (Philippines) - _needs a second source_
-    - [philstar.com](https://www.philstar.com/business/2026/12/31/2580031/acen-bags-deals-australian-solar-wind-projects)
-5. **Bihar Cabinet goes on - Site in Vaishali; clears 5, 000 - crore farm credit and mega infra push** (United States) - _same article in 2 outlets (one source) - needs a second source_
-    - [bignewsnetwork.com](http://www.bignewsnetwork.com/news/279533353/bihar-cabinet-goes-on-site-in-vaishali-clears-5000-crore-farm-credit-and-mega-infra-push)
-    - [indiagazette.com](http://www.indiagazette.com/news/279533353/bihar-cabinet-goes-on-site-in-vaishali-clears-5000-crore-farm-credit-and-mega-infra-push)
-6. **California’s most scenic highway is crumbling into the Pacific. Can it survive?** - _needs a second source_
-    - [Guardian Environment](https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate)
-7. **Coughton Court tickets £40 for cream tea conservation tour** (United Kingdom) - _same article in 2 outlets (one source) - needs a second source_
-    - [malverngazette.co.uk](https://www.malverngazette.co.uk/news/26852295.coughton-court-tickets-40-cream-tea-conservation-tour/)
-    - [eveshamjournal.co.uk](https://www.eveshamjournal.co.uk/news/26852295.coughton-court-tickets-40-cream-tea-conservation-tour/)
-8. **Cozy Game Restoration Takes Players Back To The Cartridge Era** (United States) - _needs a second source_
-    - [bleedingcool.com](https://bleedingcool.com/games/cozy-game-restoration-takes-players-back-to-the-cartridge-era/)
-9. **Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans** - _needs a second source_
-    - [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261217201322.htm)
-10. **Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026** - _lead only - trace the original source_
-    - [Good News Network](https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/)
-11. **EU antideforestation law goes into effect — finally** - _needs a second source_
-    - [Mongabay](https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/)
-12. **Endangered Malayan tapirs fall through the cracks in Indonesia’s conservation planning** - _needs a second source_
-    - [Mongabay](https://news.mongabay.com/2026/12/endangered-malayan-tapirs-fall-through-the-cracks-in-indonesias-conservation-planning/)
-13. **Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026** - _needs a second source_
+1. **15 Nature Experiences Across 5 Cities to Make Your First Weekend of 2027 Special** - _lead only - trace the original source_
+    - [The Better India](https://thebetterindia.com/conservation/nature/new-year-2027-nature-experiences-india-12970374)
+2. **Bizarre crocodiles ruled Australia for 50 million years. What happened to them?** - _needs a second source_
+    - [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261222065132.htm)
+3. **Brevard Zoo Restore Our Shores Reef Building Projects Help Improve the IRL** (United States) - _needs a second source_
+    - [wfit.org](https://www.wfit.org/podcast/coastal-connection/2026-12-31/brevard-zoos-restore-our-shores-reef-building-projects-help-improve-the-irl)
+4. **Climate change puts migratory animals, ecosystems and local economies at risk** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/2026/12/climate-change-puts-migratory-animals-ecosystems-and-local-economies-at-risk/)
+5. **Conservationists optimistic Florida flamingos can flourish after long absence** - _needs a second source_
+    - [Guardian Environment](https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding)
+6. **Critical systems restored at Orlando Health after cyberattack** (United States) - _needs a second source_
+    - [wesh.com](https://www.wesh.com/article/critical-systems-restored-orlando-health-cyberattack/74823827)
+7. **Cẩm Kim farmers begin new organic rice crop** (Vietnam) - _needs a second source_
+    - [vietnamnews.vn](https://vietnamnews.vn/life-style/1807631/cam-kim-farmers-begin-new-organic-rice-crop.html)
+8. **Dominica Morne Trois Pitons Protects Rainforests Around Five Volcanoes** (United States) - _needs a second source_
+    - [shockya.com](https://www.shockya.com/news/2026/12/31/dominicas-morne-trois-pitons-protects-rainforests-around-five-volcanoes/)
+9. **Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026** - _needs a second source_
     - [Mongabay](https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026/)
-14. **Europe is closing its doors to deforestation. Whether the world can catch up remains unclear** - _needs a second source_
-    - [Mongabay](https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/)
-15. **FedEx Inspires Young Sustainability Advocates in Tay Ninh** (United States) - _needs a second source_
-    - [webwire.com](https://www.webwire.com/ViewPressRel.asp?aId=365976)
-16. **From Tết envelopes to clean water, young artists make a difference** (Vietnam) - _needs a second source_
-    - [vietnamnews.vn](https://vietnamnews.vn/society/1807553/from-tet-envelopes-to-clean-water-young-artists-make-a-difference.html)
-17. **Hundreds of manatees take refuge from cold snap in waters of Florida state park** - _needs a second source_
+10. **Epping Forest 150 anniversary celebrations planned for 2027** (United Kingdom) - _needs a second source_
+    - [eppingforestguardian.co.uk](https://www.eppingforestguardian.co.uk/news/26835335.epping-forest-150-anniversary-celebrations-planned-2027/)
+11. **Essex Wildlife Trust reveals volunteer huge impact** (United Kingdom) - _same article in 6 outlets (one source) - needs a second source_
+    - [echo-news.co.uk](https://www.echo-news.co.uk/news/26851444.essex-wildlife-trust-reveals-volunteers-huge-impact/)
+    - [maldonandburnhamstandard.co.uk](https://www.maldonandburnhamstandard.co.uk/news/26851444.essex-wildlife-trust-reveals-volunteers-huge-impact/)
+    - [braintreeandwithamtimes.co.uk](https://www.braintreeandwithamtimes.co.uk/news/26851444.essex-wildlife-trust-reveals-volunteers-huge-impact/)
+    - [halsteadgazette.co.uk](https://www.halsteadgazette.co.uk/news/26851444.essex-wildlife-trust-reveals-volunteers-huge-impact/)
+    - [harwichandmanningtreestandard.co.uk](https://www.harwichandmanningtreestandard.co.uk/news/26851444.essex-wildlife-trust-reveals-volunteers-huge-impact/)
+12. **Every Pop, Country & Rock Act at Climate Pledge Arena in 2027** - _same article in 2 outlets (one source) - needs a second source_
+    - [kw3.com](https://kw3.com/ixp/138/p/music-acts-climate-pledge-seattle-2027/)
+    - [keyw.com](https://keyw.com/ixp/138/p/music-acts-climate-pledge-seattle-2027/)
+13. **How Bar-Headed Geese Fly Over the Himalayas With So Little Oxygen** - _lead only - trace the original source_
+    - [The Better India](https://thebetterindia.com/wildlife/bar-headed-goose-himalayan-migration-india-12967631)
+14. **How European Retailers Are Incorporating Sustainability** (United Kingdom) - _needs a second source_
+    - [esmmagazine.com](https://www.esmmagazine.com/features/advancing-a-sustainability-agenda-how-european-retailers-are-driving-change-329122)
+15. **How STINAPA Conservationists Won Bonaire Its First Protected Parks** (United States) - _needs a second source_
+    - [shockya.com](https://www.shockya.com/news/2026/12/31/how-stinapas-conservationists-won-bonaire-its-first-protected-parks/)
+16. **Hundreds of manatees take refuge from cold snap in waters of Florida state park** - _needs a second source_
     - [Guardian Environment](https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park)
+17. **In the Comoros, reforestation takes root when farmers pick the trees** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/)
 18. **Indonesia court rules strategic projects cannot override environmental, community protections** - _needs a second source_
     - [Mongabay](https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections/)
-19. **Ladakh Photographer Captured an Unlikely Friendship Between Two Wild Species** - _lead only - trace the original source_
-    - [The Better India](https://thebetterindia.com/wildlife/himalayan-brown-bear-dogs-ladakh-karamjeet-singh-12965215)
-20. **Lea County responds to court order pausing Project Rancho transactions** (United States) - _same article in 2 outlets (one source) - needs a second source_
-    - [kcbd.com](https://www.kcbd.com/2026/12/30/lea-county-responds-court-order-pausing-project-rancho-transactions/)
-    - [firstalert7.com](https://www.firstalert7.com/2026/12/30/lea-county-responds-court-order-pausing-project-rancho-transactions/)
-21. **Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada** - _needs a second source_
-    - [Mongabay](https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/)
-22. **Mongabay’s most-read Southeast Asia stories of 2026** - _needs a second source_
-    - [Mongabay](https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/)
-23. **Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep** - _needs a second source_
-    - [Mongabay](https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/)
-24. **One of Britain rarest butterflies thriving at unlikely wildlife hotspot in Dorset** (United Kingdom) - _needs a second source_
-    - [mirror.co.uk](https://www.mirror.co.uk/news/uk-news/butterflies-swanage-dorset-national-trust-38024680)
-25. **Over 400 hectares of natural habitat now protected in Victoria County, N. S.** (Canada) - _needs a second source_
-    - [wellandtribune.ca](https://www.wellandtribune.ca/news/canada/over-400-hectares-of-natural-habitat-now-protected-in-victoria-county-n-s/article_0e2b5324-411f-5fe4-ba43-4dc7a750e741.html)
-26. **ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert** - _lead only - trace the original source_
+19. **Nigeria solar revolution gathers steam under Tinubu, Abdullahi** - _needs a second source_
+    - [thesun.ng](https://thesun.ng/nigerias-solar-revolution-gathers-steam-under-tinubu-abdullahi/)
+20. **North Florida Wildlife Center unveils 10 - year expansion plan** (United States) - _needs a second source_
+    - [wtxl.com](https://www.wtxl.com/news/local-news/in-your-neighborhood/jefferson-county/north-florida-wildlife-center-unveils-10-year-expansion-plan)
+21. **Officially declared extinct in 2026: A look back at some of the species we lost** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/short-article/2026/12/officially-declared-extinct-in-2026-a-look-back-at-some-of-the-species-we-lost/)
+22. **Orlando Health, Baptist Health successfully restore electronic health record** (United States) - _needs a second source_
+    - [mountaineagle.com](https://www.mountaineagle.com/news/orlando-health-baptist-health-successfully-restore-electronic-health-record/article_cee35419-5f5c-503b-b23d-a1751426134c.html)
+23. **Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation** - _lead only - trace the original source_
+    - [Good News Network](https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/)
+24. **ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert** - _lead only - trace the original source_
     - [Good News Network](https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/)
-27. **Superfresh Growers Closes Out 2026 With a Year of Sustainability Milestones** (United States) - _needs a second source_
-    - [perishablenews.com](https://perishablenews.com/produce/superfresh-growers-closes-out-2026-with-a-year-of-sustainability-milestones/)
-28. **The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom** - _needs a second source_
-    - [Mongabay](https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/)
-29. **The EUDR is set to commence. Here’s what it will do.** - _needs a second source_
-    - [Mongabay](https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do/)
-30. **TotalEnergies seeks bigger renewables tie - up** (Oman) - _needs a second source_
-    - [omanobserver.om](https://www.omanobserver.om/article/1201838/business/energy/totalenergies-seeks-bigger-renewables-tie-up)
-    _...and 4 more in latest.json._
+25. **Rock dust could remove millions of tonnes of CO2 from UK every year** - _needs a second source_
+    - [Guardian Environment](https://www.theguardian.com/news/2026/dec/31/enhanced-rock-weathering-co2-carbon-capture)
+26. **Satellites are getting better at telling forests from plantations** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations/)
+27. **Shimla Winter Carnival concludes; Governor Kavinder Gupta calls for environmental conservation in New Year** (India) - _same article in 2 outlets (one source) - needs a second source_
+    - [news.webindia123.com](https://news.webindia123.com/news/Articles/India/20270101/4539154.html)
+    - [mexicostar.com](http://www.mexicostar.com/news/279536149/shimla-winter-carnival-concludes-governor-kavinder-gupta-calls-for-environmental-conservation-in-new-year)
+28. **Sunny side up: Spain goes all out for solar as it keeps electricity prices low** - _needs a second source_
+    - [Guardian Environment](https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low)
+29. **Taiwan’s wind energy ambition collides with island’s endangered white dolphins** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/)
+30. **Tamil Nadu drought relief package: Farmers to get 12 - month moratorium on agricultural loan repayment** (India) - _needs a second source_
+    - [thehindu.com](https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-drought-relief-package-farmers-to-get-12-month-moratorium-on-agricultural-loan-repayment/article71875420.ece)
+    _...and 8 more in latest.json._
 
-## Rory - Planet through art (8)
+## Rory - Planet through art (24)
 
-1. **Original Doctor Doom actor Joseph Culp calls for release of shelved 1994 Fantastic Four film** (Singapore) - _3 outlets - check they're independent_
-    - [asiaone.com](https://www.asiaone.com:443/entertainment/original-doctor-doom-actor-joseph-culp-calls-release-shelved-1994-fantastic-four-film)
-    - [femalefirst.co.uk](http://www.femalefirst.co.uk/movies/movie-news/joseph-culp-wants-1994s-fantastic-four-finally-released-1455831.html)
-    - [enstarz.com](https://www.enstarz.com/articles/247325/20261230/joseph-culp-1994-fantastic-four-release.htm)
-2. **Aethos Lisbon – reimagining a period villa in the heart of Lisbon • Hotel Designs** (United Kingdom) - _needs a second source_
-    - [hoteldesigns.net](https://hoteldesigns.net/industry-news/aethos-lisbon-reimagining-a-period-villa-in-the-heart-of-lisbon/)
-3. **Cosmic rockin around the Christmas tree | Experimental music** (United Kingdom) - _needs a second source_
-    - [theguardian.com](https://www.theguardian.com/music/2026/dec/30/cosmic-rockin-around-the-christmas-tree)
-4. **Last - minute deal secures future of Plymouth Art Deco cinema** (United Kingdom) - _needs a second source_
-    - [plymouthherald.co.uk](https://www.plymouthherald.co.uk/news/plymouth-news/last-minute-deal-secures-future-11296537)
-5. **Sculpture exhibition draws on stranded whales to highlight polluted oceans** - _needs a second source_
-    - [Guardian Environment](https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans)
-6. **The Post - Ozempic Beauty Industry: Dr. Mikhail Kordas on Endolift, Sculptra and Radiesse** (United States) - _needs a second source_
-    - [prurgent.com](https://www.prurgent.com/2026-12-30/pressrelease476955.htm)
-7. **Trump Signs Bipartisan Health Care Law To Lower Costs** (United States) - _same article in 10 outlets (one source) - needs a second source_
-    - [945wpti.iheart.com](https://945wpti.iheart.com/content/2026-12-29-trump-signs-bipartisan-health-care-law-to-lower-costs/)
-    - [woodradio.iheart.com](https://woodradio.iheart.com/content/2026-12-29-trump-signs-bipartisan-health-care-law-to-lower-costs/)
-    - [talk1200boston.iheart.com](https://talk1200boston.iheart.com/content/2026-12-29-trump-signs-bipartisan-health-care-law-to-lower-costs/)
-    - [1360kktx.iheart.com](https://1360kktx.iheart.com/content/2026-12-29-trump-signs-bipartisan-health-care-law-to-lower-costs/)
-    - [wbhpam.iheart.com](https://wbhpam.iheart.com/content/2026-12-29-trump-signs-bipartisan-health-care-law-to-lower-costs/)
-8. **Walmart shoppers are rushing to snag Tineco wet dry vacuum mop 62 % off** (United States) - _needs a second source_
-    - [lehighvalleylive.com](https://www.lehighvalleylive.com/shopping/2026/12/walmart-shoppers-are-rushing-to-snag-tinecos-wet-dry-vacuum-mop-62-off.html)
+1. **2027 Art Preview: Shows, Museum Openings, and Biennials to Visit** (United States) - _needs a second source_
+    - [artnews.com](https://www.artnews.com/list/art-news/news/2027-art-preview-openings-exhibitions-biennials-1234811624/)
+2. **Art Beat | Tempo | taosnews. com** (United States) - _needs a second source_
+    - [taosnews.com](https://www.taosnews.com/tempo/art-beat/article_ed4f6696-9604-591d-9e7b-f2dd16cb382c.html)
+3. **Art and Technology Take Root at Royal Botanical Garden Winter Wonders** (Canada) - _same article in 3 outlets (one source) - needs a second source_
+    - [niagarafallsreview.ca](https://www.niagarafallsreview.ca/news/canada/art-and-technology-take-root-at-royal-botanical-gardens-winter-wonders/article_f8b0af0d-f357-50ff-872a-5d8cb3c9f533.html)
+    - [pentictonherald.ca](https://www.pentictonherald.ca/spare_news/article_f4aa23c9-5cea-5b06-8fcb-9e183bb5858d.html)
+    - [wellandtribune.ca](https://www.wellandtribune.ca/news/canada/art-and-technology-take-root-at-royal-botanical-gardens-winter-wonders/article_a210d58c-9826-53f4-b04b-72cd93cefdd4.html)
+4. **Artistic directors share their New Year resolutions** (United Kingdom) - _needs a second source_
+    - [whatsonstage.com](https://www.whatsonstage.com/news/artistic-directors-share-their-new-years-resolutions_1738884/)
+5. **BAFTA to Oscars: 27 Indian films that made waves globally in 2026** (India) - _needs a second source_
+    - [siasat.com](https://www.siasat.com/bafta-to-oscars-27-indian-films-that-made-waves-globally-in-2026-3599156/)
+6. **BYOB art classes + more Texas travel ideas to kick off 2027** (United States) - _needs a second source_
+    - [austin.culturemap.com](https://austin.culturemap.com/news/travel/texas-travel-ideas-january-2027/)
+7. **Birders will soar by Morro Bay for a big and birdful festival** (United States) - _needs a second source_
+    - [nbclosangeles.com](https://www.nbclosangeles.com/worth-the-trip/morro-bay-bird-festival/3986998/)
+8. **Build it out of Lego and they will come... Brick History exhibition a success** (United Kingdom) - _needs a second source_
+    - [guernseypress.com](https://guernseypress.com/news/2026/12/31/build-it-out-of-lego-and-they-will-come-brick-history-exhibition-a-success)
+9. **Hogan: Fresh art - focused resolutions for 2027 - Charleston City Paper** (United States) - _needs a second source_
+    - [charlestoncitypaper.com](https://charlestoncitypaper.com/2026/12/31/hogan-fresh-art-focused-resolutions-for-2027/)
+10. **Japan Art and Tsukioka Kōgyo (Beyond Noh) – Modern Tokyo Times** (Japan) - _needs a second source_
+    - [moderntokyotimes.com](https://moderntokyotimes.com/japan-art-and-tsukioka-kogyo-beyond-noh/)
+11. **Khumtai Flower Festival 2026 – 27 Opens in Golaghat, Four - Day Celebration Begins** (India) - _needs a second source_
+    - [sentinelassam.com](https://www.sentinelassam.com/north-east-india-news/assam-news/khumtai-flower-festival-202627-opens-in-golaghat-four-day-celebration-begins)
+12. **Korean Artist Park Inju Creates Ethereal Illustrations That Explore the Hidden Universe Within the Human Body** (United States) - _needs a second source_
+    - [designyoutrust.com](https://designyoutrust.com/2026/12/korean-artist-park-inju-creates-ethereal-illustrations-that-explore-the-hidden-universe-within-the-human-body/)
+13. **Midsumma Festival 2027: Melbourne & Victoria events and guide** (Australia) - _needs a second source_
+    - [racv.com.au](http://www.racv.com.au/royalauto/lifestyle-home/entertainment/midsumma-event-guide.html)
+14. **Moons, trees and birds: Inside Greenfield artist Karen Gaudette exhibit of winter landscapes** (United States) - _needs a second source_
+    - [recorder.com](https://recorder.com/2026/12/31/moons-trees-and-birds-inside-greenfield-artist-karen-gaudettes-exhibit-of-winter-landscapes/)
+15. **Mount Exhibition of Student Work impresses** (United States) - _needs a second source_
+    - [sentinelandenterprise.com](https://www.sentinelandenterprise.com/2026/12/31/mount-exhibition-of-student-work-impresses/)
+16. **Mumbai Loses 69 Art Deco Buildings As Architectural Heritage Faces Growing Threat; NGMA Exhibition To Showcase A Decade Of Research** (India) - _needs a second source_
+    - [freepressjournal.in](https://www.freepressjournal.in/mumbai/mumbai-loses-69-art-deco-buildings-as-architectural-heritage-faces-growing-threat-ngma-exhibition-to-showcase-a-decade-of-research)
+17. **PL Q & A: Kent Ford on New Kayaking History Exhibit at John Wesley Powell River History Museum in Green River, Utah** - _needs a second source_
+    - [paddlinglife.com](https://paddlinglife.com/competition/kent-ford-new-kayaking-history-exhibit-at-john-wesley-powell-river-history-museum-in-green-river-utah/)
+18. **Rowan Atkinson returns, Quentin Tarantino take to the stage and Ewan McGregor meets Alan Cumming: theatre, dance and comedy in 2027** (United Kingdom) - _needs a second source_
+    - [theguardian.com](https://www.theguardian.com/stage/2026/dec/31/theatre-dance-and-comedy-in-2027)
+19. **Salisbury sculptor dies after receiving MBE as family pays tribute** (United Kingdom) - _needs a second source_
+    - [salisburyjournal.co.uk](https://www.salisburyjournal.co.uk/news/26857492.salisbury-sculptor-dies-receiving-mbe-family-pays-tribute/)
+20. **Second Cần Thơ River Culture Festival opens with special art show** (Vietnam) - _needs a second source_
+    - [vietnamnews.vn](https://vietnamnews.vn/life-style/1807626/second-can-tho-river-culture-festival-opens-with-special-art-show.html)
+21. **Start 2027 with 5 free Baton Rouge family activities | Entertainment / Life** (United States) - _needs a second source_
+    - [theadvocate.com](https://www.theadvocate.com/baton_rouge/entertainment_life/free-family-friendly-events-to-start-the-new-year-in-baton-rouge/article_cc9c2c1e-e703-4148-914f-60ef9bf53a46.html)
+22. **Stratford Literary Festival founder honoured with an MBE** (United Kingdom) - _needs a second source_
+    - [leamingtonobserver.co.uk](https://leamingtonobserver.co.uk/news/stratford-literary-festival-founder-honoured-with-an-mbe-66999/)
+23. **Welcome to Muscat 2027 kicks off across five venues with music, culture, and adventure** (Oman) - _needs a second source_
+    - [omanobserver.om](https://www.omanobserver.om/article/1201915/oman/welcome-to-muscat-2027-kicks-off-across-five-venues-with-music-culture-and-adventure)
+24. **West Columbia mural honors late artist Chris Truett** (United States) - _needs a second source_
+    - [postandcourier.com](https://www.postandcourier.com/columbia/news/west-columbia-mural-honors-chris-truett/article_5f37feb4-43c8-46be-b767-457a741e62c9.html)
 
-## Caio - Society & Culture (16)
+## Caio - Society & Culture (13)
 
-1. **Union Budget 2027: Assam CM Himanta Biswa Sarma Meets Finance Minister Nirmala Sitharaman, Discusses State Development Priorities** (India) - _2 outlets - check they're independent_
-    - [freepressjournal.in](https://www.freepressjournal.in/business/union-budget-2027-assam-cm-himanta-biswa-sarma-meets-finance-minister-nirmala-sitharaman-discusses-states-development-priorities)
-    - [prokerala.com](https://www.prokerala.com/news/articles/a1855320.html)
-2. **A community fighting over lithium mining in Portugal is using social media to gain new allies** - _needs a second source_
-    - [Global Voices](https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/)
-3. **Astumbo Middle School, NCTS Guam bring holiday joy to students** (Guam) - _needs a second source_
-    - [guampdn.com](https://www.guampdn.com/lifestyle/astumbo-middle-school-ncts-guam-bring-holiday-joy-to-students/article_3b374f3d-0312-43c4-a2e7-e405706b0d3c.html)
-4. **Cal Poly Pomona Rose Parade float focuses on flight, inclusivity – Daily News** (United States) - _needs a second source_
-    - [dailynews.com](https://www.dailynews.com/2026/12/23/cal-polys-rose-parade-float-focuses-on-flight-inclusivity/)
-5. **Congo Energy & Investment Forum (CEIF) 2027: Accessing Congo Next Wave of Energy Investment &...** (Ghana) - _needs a second source_
-    - [businessghana.com](http://www.businessghana.com/site/news/business/362138/Congo-Energy-&amp)
-6. **Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community** - _lead only - trace the original source_
-    - [Good News Network](https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/)
-7. **How raising cows taught city school kids about their food** - _needs a second source_
-    - [BBC Science & Environment](https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss)
-8. **I love my customer | Jacksonville woman retires, celebrated after 45 years at Moncrief Winn - Dixie – Action News Jax** (United States) - _needs a second source_
-    - [actionnewsjax.com](https://www.actionnewsjax.com/news/local/i-love-my-customers-jacksonville-woman-retires-celebrated-after-45-years-moncrief-winn-dixie/BMJ6DU2OTRC2NMSEV3INIJEVIY/)
-9. **Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards** - _lead only - trace the original source_
-    - [Good News Network](https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/)
-10. **Narsingh Das Public School, Taraori, organises alumni reunion** (India) - _needs a second source_
-    - [tribuneindia.com](https://www.tribuneindia.com/news/schools/narsingh-das-public-school-taraori-organises-alumni-reunion/)
-11. **Nigeria: Akpabio Urges Collaboration to Deliver 2027 Budget, Improve Nigerian Welfare** (Nigeria) - _needs a second source_
-    - [allafrica.com](https://allafrica.com/stories/202612300070.html)
-12. **We want youth to become job creators, not just job seekers: Uttarakhand CM Dhami announces Home Guard benefits, 2027 Kumbh Mela deployment plan** (India) - _needs a second source_
-    - [news.webindia123.com](https://news.webindia123.com/news/Articles/India/20261230/4538436.html)
-13. **When Did Your Child Last See a Sparrow? This Tamil Nadu Man Is Helping 80+ Schools Change That** - _lead only - trace the original source_
-    - [The Better India](https://thebetterindia.com/web-stories/sustainability/house-sparrow-conservation-schools-india-koodugal-trust-12960938)
-14. **Year - End Review for 2026 – Department of School Education & Literacy, Union Ministry of Education** (India) - _needs a second source_
-    - [orissadiary.com](https://orissadiary.com/year-end-review-for-2026-department-of-school-education-literacy-union-ministry-of-education/)
-15. **Young woman who drowned in Mayo river named locally: Rest in heavenly peace** (Ireland) - _needs a second source_
-    - [irishmirror.ie](https://www.irishmirror.ie/news/irish-news/young-woman-who-drowned-mayo-38023245)
-16. **Youth Christmas program honors late missionary as Valdosta church marks 41 years** (United States) - _needs a second source_
-    - [valdostadailytimes.com](https://valdostadailytimes.com/2026/12/30/youth-christmas-program-honors-late-missionary-as-valdosta-church-marks-41-years/)
+1. **Astronaut wants to inspire more girls into space** - _needs a second source_
+    - [BBC Science & Environment](https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss)
+2. **Cần Thơ hosts colourful áo bà ba parade of 1, 000 women** (Vietnam) - _needs a second source_
+    - [vietnamnews.vn](https://vietnamnews.vn/life-style/1807645/can-tho-hosts-colourful-ao-ba-ba-parade-of-1-000-women.html)
+3. **Dell Laptop at Over 60 % Off Is Here, With the 14 - Inch Latitude 5420 Going for Budget Tablet Prices** (United States) - _needs a second source_
+    - [gizmodo.com](https://gizmodo.com/dell-laptop-at-over-60-off-is-here-with-the-14-inch-latitude-5420-going-for-budget-tablet-prices-2000859080)
+4. **Enfield youth organization partners with NFL FLAG to launch regional league** (United States) - _needs a second source_
+    - [rrdailyherald.com](https://www.rrdailyherald.com/news/local/enfield-youth-organization-partners-with-nfl-flag-to-launch-regional-league/article_214db3e7-bb39-5ece-923f-43eed8dae9e4.html)
+5. **How a Kutch Artisan Turned Traditional Soof Embroidery Into a Rs 12 Lakh Business** - _lead only - trace the original source_
+    - [The Better India](https://thebetterindia.com/culture/kutch-soof-embroidery-laxmi-puwar-women-artisan-business-12965025)
+6. **Lee County Commissioner Kevin Ruane donates county salary to Community Cooperative - SANIBEL - CAPTIVA** (United States) - _needs a second source_
+    - [captivasanibel.com](https://www.captivasanibel.com/news/2026/12/lee-county-commissioner-kevin-ruane-donates-county-salary-to-community-cooperative/)
+7. **New year honours list includes names from the co - op sector** (United Kingdom) - _needs a second source_
+    - [thenews.coop](https://www.thenews.coop/new-years-honours-list-includes-names-from-the-co-op-sector/)
+8. **Newton - le - Willows charity gets community garden approval** (United Kingdom) - _needs a second source_
+    - [sthelensstar.co.uk](https://www.sthelensstar.co.uk/news/26854636.newton-le-willows-charity-gets-community-garden-approval/)
+9. **Nzika Gold Mining Ltd establishes 5 Cooperatives in Balaka** (Malawi) - _needs a second source_
+    - [maravipost.com](https://www.maravipost.com/nzika-gold-mining-ltd-establishes-5-cooperatives-in-balaka/)
+10. **Quake - affected villagers celebrate New Year at resettlement sites in China Gansu - Xinhua** - _needs a second source_
+    - [english.news.cn](https://english.news.cn/20261231/32fee78c3f11434ea2822047ca3d6635/c.html)
+11. **This Himachal Dad’s Chat With His Son About Women’s Clothes Is the Talk Every Boy Needs** - _lead only - trace the original source_
+    - [The Better India](https://thebetterindia.com/parenting/dad-son-discussion-about-women-awkward-questions-from-parents-content-creator-anuj-paul-12968490)
+12. **UN Women allocates $2. 5 million to support 191 women - led organisations in Afghanistan - Shafaqna English** (Saudi Arabia) - _needs a second source_
+    - [en.shafaqna.com](https://en.shafaqna.com/503992/un-women-allocates-2-5-million-to-support-191-women-led-organisations-in-afghanistan/)
+13. **World of Humanity Is a Temple of Blessings for Millions of Persons with Disabilities: Pramod Samar** (India) - _needs a second source_
+    - [pressnote.in](https://pressnote.in/worldofhumanityisatempleofblessingsformillionsofpersonswithdisabili_547628.html)
 
-## Yejin - Science, Tech & Medicine (4)
+## Yejin - Science, Tech & Medicine (5)
 
-1. **Forest-Fresh Greens, Wild Mushroom Curries & Millet Rotis: A Food Lover’s Guide to Jharkhand** - _lead only - trace the original source_
-    - [The Better India](https://thebetterindia.com/food/jharkhand-indigenous-foods-koinaar-mandua-rugra-12964850)
-2. **King Lynn Queen Elizabeth Hospital healthcare assistant Val Fisher recognised for dedication to service with award** (United Kingdom) - _needs a second source_
-    - [lynnnews.co.uk](https://www.lynnnews.co.uk/news/compassionate-val-receives-award-after-going-above-and-be-9497303/)
-3. **Polluted soils release arsenic into water at old mine site on Indigenous lands in Canada’s north** - _needs a second source_
-    - [Mongabay](https://news.mongabay.com/2026/12/polluted-soils-release-arsenic-into-water-at-old-mine-site-on-northern-canadas-indigenous-lands/)
-4. **Zelenskyy instructs Cabinet to increase salaries for healthcare workers** (Ukraine) - _needs a second source_
-    - [en.interfax.com.ua](https://en.interfax.com.ua/news/general/1260185.html)
+1. **Our favorite concerts of 2026** (United States) - _2 outlets - check they're independent_
+    - [dailycollegian.com](https://dailycollegian.com/2026/12/our-favorite-concerts-of-2026/)
+    - [elle.com](https://www.elle.com/beauty/hair/a74666760/best-beauty-treatments-2026-editors-picks/)
+2. **A grad student’s “crazy” idea led to a major breakthrough in aging research** - _needs a second source_
+    - [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261221080228.htm)
+3. **A tiny shrew, a spotted cat and 2026's other animal discoveries** - _needs a second source_
+    - [NPR Science](https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries)
+4. **This month in Goa, I discovered the north side best - kept secret; Aldona!** (India) - _needs a second source_
+    - [hindustantimes.com](https://www.hindustantimes.com/lifestyle/travel/this-month-in-goa-i-discovered-the-north-sides-best-kept-secret-aldona-101798718983547.html)
+5. **This mysterious “blind snake” has been hiding in plain sight for over 120 years** - _needs a second source_
+    - [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261216074032.htm)
 
 ## Unsorted (2)
 
-1. **Long-Abandoned Mines May Finally Get Cleaned Up Under New EPA Program** - _lead only - trace the original source_
-    - [YES! Magazine](https://www.yesmagazine.org/environmental-justice/2026/12/29/long-abandoned-mines-may-finally-get-cleaned-up-under-new-epa-program)
-2. **Piecing Taiwan into the world, one puzzle at a time** - _needs a second source_
-    - [Global Voices](https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/)
+1. **As Dal Lake changes, Kashmir’s lotus harvesters face a shrinking livelihood** - _needs a second source_
+    - [Mongabay](https://news.mongabay.com/2026/12/as-dal-lake-changes-kashmirs-lotus-harvesters-face-a-shrinking-livelihood/)
+2. **He’s 100 & Still Practising Law: Meet the Guinness World Record Holder With a Rare Honour** - _lead only - trace the original source_
+    - [The Better India](https://thebetterindia.com/senior-citizens/pbalasubramanian-menon-100-year-old-lawyer-guinness-record-12965106)
 
-## Weaker matches (97)
+## Weaker matches (115)
 
 _Positive articles that matched a search somewhere in their text, but whose headline doesn't name the topic. Skim only._
 
-1. [Six RNLI lifesavers recognised by His Majesty The King in New Year Honours](https://www.yachtsandyachting.com/news/302553/New-Year-Honours-for-six-RNLI-lifesavers) - yachtsandyachting.com
-2. [Tata Power Strategic Push Into India Data Centre Market](https://www.rediff.com/business/report/tata-powers-38-gw-data-centre-pipeline-by-2027/20261230.htm) - rediff.com
-3. [National Grid seeking rate hike for 28](https://www.post-journal.com/news/local-news/2026/12/national-grid-seeking-rate-hike-for-28/) - post-journal.com
-4. [$3 billion hydroelectric deal includes majority stake in Holtwood and Safe Harbor plants](https://lancasteronline.com/business/local_business/3-billion-hydroelectric-deal-includes-majority-stake-in-holtwood-and-safe-harbor-plants/article_e04fdfdf-7958-46c5-9adf-a3acc6465ea6.html) - lancasteronline.com
-5. [15th JCC opens new chapter in CPEC high - quality development](https://pakobserver.net/15th-jcc-opens-new-chapter-in-cpecs-high-quality-development/) - pakobserver.net
-6. [2026: Vingroup Takes Vietnam Multi - Sector Ecosystem to the Global Stage](https://www.ibtimes.co.uk/vingroup-global-expansion-vietnam-private-sector-1841893) - ibtimes.co.uk
-7. [2027 George Polk Award](https://abcnews.com/Awards/2027-george-polk-award/story?id=139268010) - abcnews.com
-8. [AFG Law on supporting vulnerable loved ones this winter](https://www.messengernewspapers.co.uk/news/26804062.afg-law-supporting-vulnerable-loved-ones-winter/) - messengernewspapers.co.uk
-9. [AP Advances Major Infrastructure and Technology Projects](https://www.telugupeople.com/news/news.asp?newsID=110232) - telugupeople.com
-10. [Aldi, Lidl and M & S give away a week worth of food in one day](https://retailtimes.co.uk/aldi-lidl-and-ms-give-away-a-weeks-worth-of-food-in-one-day/) - retailtimes.co.uk
-11. [All aboard! Middletown has railroad station again after 60 years](https://www.winchesterstar.com/winchester_star/all-aboard-middletown-has-railroad-station-again-after-60-years/article_efcac188-1659-5f02-8269-3719e2fbbb50.html) - winchesterstar.com
-12. [All content creator wants for Christmas is to surprise man with a new bicycle](https://www.asiaone.com:443/singapore/content-creator-aimrun-imran-gifts-new-bicycle-stranger-christmas) - asiaone.com
-13. [American Beef Shipments To China Show Renewed Momentum](https://www.rfdtv.com/american-beef-shipments-to-china-show-renewed-momentum) - rfdtv.com
-14. [Andhra Pradesh Expands Gold and Rare - Earth Mineral Plans](https://www.telugupeople.com/news/news.asp?newsID=110230) - telugupeople.com
-15. [Antwerp celebrates 450 years of Peter Paul Rubens with an ambitious cultural program](https://artdaily.com/news/300110/antwerp-celebrates-450-years-of-peter-paul-rubens-with-an-ambitious-cultural-program) - artdaily.com
-16. [ArcLight and North Carolina Investment Authority acquire interest in US hydropower portfolio](https://www.energyglobal.com/other-renewables/30122026/arclight-and-north-carolina-investment-authority-acquire-interest-in-us-hydropower-portfolio/) - energyglobal.com
-17. [Azerbaijani parliament to issue an appeal on World Azerbaijanis Solidarity Day](https://en.apa.az/domestic-policy/azerbaijani-parliament-to-issue-an-appeal-on-world-azerbaijanis-solidarity-day-updated-545392) - en.apa.az
-18. [Barker Road Methodist Church Unites Multi - Site Worship With Sennheiser Spectera](https://en.antaranews.com/news/452000/barker-road-methodist-church-unites-multi-site-worship-with-sennheiser-spectera) - en.antaranews.com
-19. [Beyond borders: Britam expanding African footprint](https://www.ghafla.co.ke/beyond-borders-britams-expanding-african-footprint/) - ghafla.co.ke
-20. [Billerica honors veterans at Wreaths Across America observance](https://www.lowellsun.com/2026/12/30/billerica-honors-veterans-at-wreaths-across-america-observance/) - lowellsun.com
-21. [Breaking News Easy Reader & Peninsula](https://www.easyreadernews.com/category/breaking-news) - easyreadernews.com
-22. [Breaking down the 2026 Honolulu Charter Amendment](https://kaleo.org/76093/news/breaking-down-the-2026-honolulu-charter-amendment/) - kaleo.org
-23. [Breathtaking European island with £17 flights in January and £1. 70 pints](https://www.walesonline.co.uk/whats-on/travel/breathtaking-european-island-17-flights-35085160) - walesonline.co.uk
-24. [Brightlingsea family lose belongings in Tower Street fire | Clacton and Frinton Gazette](https://www.clactonandfrintongazette.co.uk/news/26852159.brightlingsea-family-lose-belongings-tower-street-fire/) - clactonandfrintongazette.co.uk
-25. [CVH Foundation Delivers Holiday Joy To Seniors And Their Pets](https://www.newtownbee.com/12302026/cvh-foundation-delivers-holiday-joy-to-seniors-and-their-pets/) - newtownbee.com
-26. [Chennai Police launch digital app for Kaaval Karangal scheme](https://www.thehindu.com/news/cities/chennai/chennai-police-launch-digital-app-for-kaaval-karangal-scheme/article71872269.ece) - thehindu.com
-27. [Collegio alla Querce in Florence is an elegant lesson in Tuscan hospitality](https://www.wallpaper.com/travel/hotels/collegio-alla-querce-florence-italy-review) - wallpaper.com
-28. [Death notices and funeral announcements from the Hull Daily Mail](https://www.hulldailymail.co.uk/news/hull-east-yorkshire-news/death-notices-funeral-announcements-hull-11293021) - hulldailymail.co.uk
-29. [December 29 recap: La Crosse news you may have missed today](https://lacrossetribune.com/news/local/collection_07769820-fcb3-57cd-b3fc-8a5b93b513bb.html) - lacrossetribune.com
-30. [Dr. Faruk G. Patel Shares Five Bhagavad Gita - Inspired Leadership Lessons with IIM Ahmedabad Students](https://www.newsx.com/business/dr-faruk-g-patel-shares-five-bhagavad-gita-inspired-leadership-lessons-with-iim-ahmedabad-students-2-301682/) - newsx.com
-31. [Dunfermline Poundstretcher at risk as firm files for administration](https://www.dunfermlinepress.com/news/26855387.dunfermline-poundstretcher-risk-firm-files-administration/) - dunfermlinepress.com
-32. [Durham police chief Rachel Bacon receives King Police Medal](https://www.thenorthernecho.co.uk/news/26855141.durham-police-chief-rachel-bacon-receives-kings-police-medal/) - thenorthernecho.co.uk
-33. [Eight major regional milestones in 2026](https://www.erewashsound.com/news/eight-major-regional-milestones-in-2026/) - erewashsound.com
-34. [Find your rhythm at Steinbach Warehouse Cycle Studio - SteinbachOnline. com - Local news, Weather, Sports, Free Classifieds and Job Listings for Steinbach, Manitoba](https://steinbachonline.com/articles/find-your-rhythm-at-steinbachs-warehouse-cycle-studio) - steinbachonline.com
-35. [First Minister hails Scotland 2026](https://theedinburghreporter.co.uk/2026/12/first-minister-hails-scotlands-2026/) - theedinburghreporter.co.uk
-36. [Francesca Eastwood shares last photo of dad Clint Eastwood](https://ottawasun.com/entertainment/movies-tv/francesca-eastwood-last-photo-dad-clint-eastwood/) - ottawasun.com
-37. [Harry Potter TV series: Five core values the makers want to bring back](https://www.thenews.com.pk/latest/1429692-harry-potter-tv-series-five-core-values-the-makers-want-to-bring-back) - thenews.com.pk
-38. [Harvest the Sun – Localflavormagazine](https://localflavormagazine.com/harvest-the-sun/) - localflavormagazine.com
-39. [Heartbroken dad of tragic Mayo drowning teen says his perfect daughter loved life](https://www.irishmirror.ie/news/irish-news/heartbroken-dad-tragic-mayo-drowning-38023756) - irishmirror.ie
-40. [Historic funding, community growth highlight Yorkton 2026, says mayor | GX94 Radio - Now That Country!](https://www.gx94radio.com/2026/12/30/historic-funding-community-growth-highlight-yorktons-2026-says-mayor/) - gx94radio.com
-    _...and 57 more in latest.json._
+1. [IPC Applauds the Signing of Landmark Pharmacy Payment Reforms into...](https://www.pr-inside.com/ipc-applauds-the-signing-of-landmark-pharmacy-payment-reforms-into-r5258800.htm) - pr-inside.com
+2. [India GDP growth to reach 7. 8 %, exports to hit USD 1. 25 trillion in FY28: ASSOCHAM](https://news.webindia123.com/news/Articles/Business/20261231/4538993.html) - news.webindia123.com
+3. [TWO RECOGNISED FOR SERVICE TO ANTIGUA AND BARBUDA IN KING 2027 NEW YEAR HONOURS](https://antiguaobserver.com/two-recognised-for-service-to-antigua-and-barbuda-in-kings-2027-new-year-honours/) - antiguaobserver.com
+4. [Things to do in the Chattanooga area this weekend include New Year Eve parties, First Day hikes](https://www.timesfreepress.com/news/2026/dec/30/things-to-do-in-the-chattanooga-area-this-weekend-include-new-years-eve-parties-first-day-hikes/) - timesfreepress.com
+5. [100 January Trivia Questions to Jazz Up the First Month of the Year](https://www.mentalfloss.com/random-facts/january-trivia-questions) - mentalfloss.com
+6. [26 photos of birds in Kathmandu from 2026](https://kathmandupost.com/visual-stories/2026/12/31/26-photos-of-birds-in-kathmandu-from-2026) - kathmandupost.com
+7. [A Detailed Look at Burberry 2026 Turnaround Game Plan](https://wwd.com/business-news/marketing-promotion/burberry-2026-170th-anniversary-turnaround-game-plan-1239514428/) - wwd.com
+8. [A Free Cuba Could Become the Las Vegas of the Caribbean - Again](https://www.worldpropertyjournal.com/real-estate-news/cuba/havana/president-trump-attacks-cuba-december-2026-secretary-of-state-marco-rubio-comments-on-cuba-attack-in-2026-cuba-tourism-data-14926.php) - worldpropertyjournal.com
+9. [AROUND BATON ROUGE](https://www.theadvocate.com/baton_rouge/entertainment_life/around-baton-rouge/article_4d7fc2c6-03d6-473c-87ec-41f22ac4e366.html) - theadvocate.com
+10. [Adani Wind MWL - 185 5 MW Turbine Added To MNRE ALMM - Wind Approved List](https://www.oneindia.com/india/adani-wind-mwl-185-5mw-turbine-added-to-mnre-almm-wind-list-012-8304805.html) - oneindia.com
+11. [Adani Wind new 5 MW turbine generator platform secures place on govt approved list](https://www.prokerala.com/news/articles/a1855686.html) - prokerala.com
+12. [AltaSea Board of Trustees Adds Poustie, Minazad and Kellman](https://www.latimes.com/b2b/consumer-goods-retail/story/2026-12-31/altasea-board-trustees-poustie-minazad-kellman) - latimes.com
+13. [Alyssa McElheny, top female finisher at Reeds Lake Resolution Run](https://www.fox17online.com/news/local-news/east-grand-rapids-ada-cascade/alyssa-mcelheny-reigning-hyrox-world-champion-top-female-finisher-at-reeds-lake-resolution-run) - fox17online.com
+14. [Amprod Expands Strafford, Missouri, Manufacturing Operations](https://www.areadevelopment.com/newsItems/12-31-2026/amprod-strafford-missouri.shtml) - areadevelopment.com
+15. [Annual Sioux City cardboard sled race set for Jan. 16](https://www.ktiv.com/2026/12/31/annual-sioux-city-cardboard-sled-race-set-jan-16/) - ktiv.com
+16. [Around Town Dec. 31 - ChaddsFordLive. com](https://chaddsfordlive.com/2026/12/around-town-dec-31-3/) - chaddsfordlive.com
+17. [Arts 2026 end of year special issue](https://dailycollegian.com/2026/12/arts-2026-end-of-year-special-issue/) - dailycollegian.com
+18. [As 2026 Comes to a Close, Six Travel Writers Share the Hotels They Cant Stop Thinking About](https://carrollspaper.com/news/national/as-2026-comes-to-a-close-six-travel-writers-share-the-hotels-they-cant-stop/article_33bcfafc-9bae-53dd-9024-17fd00a478fd.html) - carrollspaper.com
+19. [Aurora Energy Services in Inverness strengthens leadership team](https://www.inverness-courier.co.uk/news/firm-strengthens-leadership-team-to-support-international-gr-453738/) - inverness-courier.co.uk
+20. [Azerbaijan, united kingdom intend to expand cooperation next year – ambassador (VIDEO)](https://www.trend.az/azerbaijan/4263191.html) - trend.az
+21. [Bank Holiday: New Year Eve or New Year Day, When Are Banks Taking A Break? Check RBI StateWise List](https://www.jagranjosh.com/general-knowledge/bank-holiday-new-years-eve-or-new-year-day-when-are-banks-taking-a-break-check-rbi-statewise-list-1-january-31-december-sbi-hdfc-icici-banks-1820015413-1) - jagranjosh.com
+22. [Belmont County Board of Commissioners President Jerry Echemann says hello to retirement](https://www.timesleaderonline.com/news/local-news/2026/12/belmont-county-board-of-commissioners-president-jerry-echemann-says-hello-to-retirement/) - timesleaderonline.com
+23. [Best Cartier Boutique in Hawaii | Honolulu Shopping Guide](https://pursuitist.com/best-cartier-boutique-hawaii/) - pursuitist.com
+24. [Between Fairy Tales and Dark Fantasy: The Ethereal and Atmospheric Illustrations of Noc4urne](https://designyoutrust.com/2026/12/between-fairy-tales-and-dark-fantasy-the-ethereal-and-atmospheric-illustrations-of-noc4urne/) - designyoutrust.com
+25. [Black Horse near Easingwold reopens after year - long closure | Darlington and Stockton Times](https://www.darlingtonandstocktontimes.co.uk/eatingout/26853878.black-horse-pub-near-york-reopens-year-long-closure/) - darlingtonandstocktontimes.co.uk
+26. [CAIT, IACCIA sign MoU to boost trade, investment ties between India and 22 Arab countries](http://www.indiagazette.com/news/279535040/cait-iaccia-sign-mou-to-boost-trade-investment-ties-between-india-and-22-arab-countries) - indiagazette.com
+27. [CHECKING BACK 2026: East Gwillimbury new HALP Park](https://www.yorkregion.com/news/checking-back-2026-east-gwillimbury-s-new-halp-park/article_d37df5fe-50c1-542c-b0fc-081db0218793.html) - yorkregion.com
+28. [Carole Pope, Irwin Cotler among 79 Order of Canada honourees](https://theprovince.com/news/canada/carole-pope-irwin-cotler-order-of-canada-honourees/) - theprovince.com
+29. [China - Egypt partnership opens new horizons in landmark year](http://en.people.cn/n3/2026/1231/c90000-20534781.html) - en.people.cn
+30. [China backs Pakistan counterterrorism drive, eyes deeper CPEC cooperation](https://tribune.com.pk/story/2648301/china-backs-pakistans-counterterrorism-drive-eyes-deeper-cpec-cooperation) - tribune.com.pk
+31. [China strength in playing a leading role as a major country](http://www.philippinetimes.com/news/279535221/china-strength-in-playing-a-leading-role-as-a-major-country) - philippinetimes.com
+32. [Christie Brinkley Kids: All About Alexa, Jack and Sailor](https://www.today.com/parents/christie-brinkley-kids-rcna617238) - today.com
+33. [Clint Eastwood final resting place and who will keep his ashes confirmed](https://www.hellomagazine.com/us/943849/clint-eastwood-final-resting-place-confirmed-ashes/) - hellomagazine.com
+34. [Cllr Andreas Kirsch reflects on Kingston 2026 achievements](https://www.yourlocalguardian.co.uk/news/26854474.cllr-andreas-kirsch-reflects-kingston-2026-achievements/) - yourlocalguardian.co.uk
+35. [Community news: Compton, Shawford, Twyford, Otterbourne, Colden Common](https://www.hampshirechronicle.co.uk/news/26849843.community-news-compton-shawford-twyford-otterbourne-colden-common/) - hampshirechronicle.co.uk
+36. [Cosenza, the fault in the water main in via Siniscalchi has been repaired](https://www.odnako.org/cosenza-the-fault-in-the-water-main-in-via-siniscalchi-has-been-repaired/) - odnako.org
+37. [Defining UAE 2026: Stunning Visuals of Landmark Events and Everyday Life](https://gulfnews.com/uae/uae-2026-in-pictures-gulf-news-visual-journalists-capture-the-years-defining-moments-1.500800923) - gulfnews.com
+38. [Dr. Maulana Karenga, creator of Kwanzaa, shares insight and reflection on 60th anniversary of the Global Cultural Holiday](https://www.insightnews.com/news/dr-maulana-karenga-creator-of-kwanzaa-shares-insight-and-reflection-on-60th-anniversary-of-the/article_77b08ff7-1f2e-405a-8f51-a81431146555.html) - insightnews.com
+39. [Easy getaways from Bengaluru to plan in 2027](https://www.thehindu.com/news/cities/bangalore/easy-getaways-from-bengaluru-to-plan-in-2027/article71849066.ece) - thehindu.com
+40. [Enter the Whimsical World of Gelli Haha | Holiday Hootenanny 26](https://ktru.org/enter-the-whimsical-world-of-gelli-haha-holiday-hootenanny-26/) - ktru.org
+    _...and 75 more in latest.json._
 
 ## Source problems
 
-- GDELT search for Rory - Planet through art failed twice: HTTP Error 429: Too Many Requests ((artist OR musician OR filmmaker OR mural OR documentary OR )
-- GDELT search for Caio - Society & Culture failed twice: HTTP Error 429: Too Many Requests ((permaculture OR cooperative OR "community garden" OR "food )
+- GDELT search for Kiran - Human Spirit failed twice: HTTP Error 429: Too Many Requests ((rescued OR rescue OR volunteers OR kindness OR donated OR r)
 - GDELT search for Yejin - Science, Tech & Medicine failed twice: HTTP Error 429: Too Many Requests (("clinical trial" OR breakthrough OR "new therapy" OR alzhei)
 - Feed Positive News failed: HTTP Error 403: Forbidden
 - Feed Reasons to be Cheerful: nothing new on our beats in the last 36 h
 - Feed Fix the News: nothing new on our beats in the last 36 h
+- Feed YES! Magazine: nothing new on our beats in the last 36 h
 - Feed Shareable: nothing new on our beats in the last 36 h
-- Feed NPR Science: nothing new on our beats in the last 36 h
+- Feed Global Voices failed: <urlopen error timed out>
